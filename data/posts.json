@@ -1,5 +1,208 @@
 [
   {
+    "id": "briefing-news-2026-11-29",
+    "slug": "daily-briefing-29-november-2026",
+    "kind": "briefing",
+    "category": "briefing",
+    "title": "Daily Briefing: 3 stories to know on 29 November 2026",
+    "description": "Your 29 November 2026 news briefing: Trump-backed World Liberty token drops 50% overnight; UK pensions and benefits services remain offline after cyber…",
+    "quick": "Top stories on 29 November 2026: Trump-backed World Liberty token drops 50% overnight; UK pensions and benefits services remain offline after cyber incident; EPA finds no elevated lead in Iowa water after explosion.",
+    "points": [
+      "Trump-backed World Liberty token drops 50% overnight",
+      "UK pensions and benefits services remain offline after cyber incident",
+      "EPA finds no elevated lead in Iowa water after explosion"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "trump-backed-world-liberty-token-drops-50-overnight",
+        "title": "Trump-backed World Liberty token drops 50% overnight",
+        "description": "World Liberty crypto token backed by Trump falls to $0.018 from $0.039, losing half its value overnight and over 90% since September 2025 launch.",
+        "category": "business"
+      },
+      {
+        "slug": "uk-pensions-and-benefits-services-remain-offline-after-cyber-incident",
+        "title": "UK pensions and benefits services remain offline after cyber incident",
+        "description": "Department for Work and Pensions systems still down following cyber incident; former CTO suggests possible hack but government has not confirmed.",
+        "category": "technology"
+      },
+      {
+        "slug": "epa-finds-no-elevated-lead-in-iowa-water-after-explosion",
+        "title": "EPA finds no elevated lead in Iowa water after explosion",
+        "description": "The EPA found no elevated lead levels in drinking water after an explosion in Iowa, an event that had been paused several times amid legal challenges.",
+        "category": "science"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top news stories on 29 November 2026?",
+        "a": "The top stories on 29 November 2026 are: Trump-backed World Liberty token drops 50% overnight; UK pensions and benefits services remain offline after cyber incident; EPA finds no elevated lead in Iowa water after explosion."
+      },
+      {
+        "q": "When is the daily briefing published?",
+        "a": "The ThunderStudy News daily briefing is published every morning at 6:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "daily news briefing",
+      "today headlines",
+      "india news today",
+      "top stories"
+    ],
+    "date": "2026-11-29T01:47:12.963Z",
+    "updated": "2026-11-29T01:47:12.963Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "9fbf1d23f5",
+    "slug": "trump-backed-world-liberty-token-drops-50-overnight",
+    "kind": "news",
+    "category": "business",
+    "title": "Trump-backed World Liberty token drops 50% overnight",
+    "description": "World Liberty crypto token backed by Trump falls to $0.018 from $0.039, losing half its value overnight and over 90% since September 2025 launch.",
+    "quick": "The Trump-backed World Liberty cryptocurrency token lost about half its value overnight, dropping to $0.018 from $0.039 the previous day. Since its September 2025 launch, the token has declined more than 90%, according to Reuters data cited by Mint.",
+    "points": [
+      "Token fell 50% overnight to $0.018",
+      "Down from $0.039 a day earlier",
+      "Lost over 90% since September 2025 launch",
+      "Backed by Donald Trump",
+      "Data reported by Reuters"
+    ],
+    "body": [
+      "The World Liberty cryptocurrency token, which is backed by Donald Trump, saw its value cut roughly in half overnight. On Saturday morning the token traded around $0.018, compared with $0.039 a day earlier.",
+      "Since the token began trading in September 2025 it has lost more than 90% of its value. The price figures were reported by Reuters and published by Mint on November 29, 2026."
+    ],
+    "faq": [
+      {
+        "q": "How much did the World Liberty token drop overnight?",
+        "a": "The token fell about 50%, from $0.039 to $0.018."
+      },
+      {
+        "q": "What is the token's total decline since launch?",
+        "a": "It has lost more than 90% of its value since it started trading in September 2025."
+      }
+    ],
+    "keywords": [
+      "world liberty token",
+      "trump crypto",
+      "cryptocurrency price drop",
+      "reuters report"
+    ],
+    "date": "2026-11-29T01:47:11.963Z",
+    "updated": "2026-11-29T01:47:11.963Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "Mint",
+      "url": "https://www.livemint.com/companies/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-what-we-know-so-far-11795914486833.html",
+      "title": "Trump-backed World Liberty crypto token falls around 50% overnight: What we know so far",
+      "published": "2026-11-29T01:13:17.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "12e93693f2",
+    "slug": "uk-pensions-and-benefits-services-remain-offline-after-cyber-incident",
+    "kind": "news",
+    "category": "technology",
+    "title": "UK pensions and benefits services remain offline after cyber incident",
+    "description": "Department for Work and Pensions systems still down following cyber incident; former CTO suggests possible hack but government has not confirmed.",
+    "quick": "UK pension and benefit services remain unavailable after a cyber incident. The former chief technology officer said the Department for Work and Pensions may have been targeted by hackers, though the government has not confirmed this.",
+    "points": [
+      "Pension and benefit services still offline",
+      "Incident described as cyber incident",
+      "Former UK CTO suggests possible hack",
+      "Government has not confirmed hacker involvement"
+    ],
+    "body": [
+      "Pension and benefit services operated by the UK Department for Work and Pensions remain unavailable following a cyber incident reported earlier. The disruption continues to affect systems used for payments and claims.",
+      "The UK's former chief technology officer stated the department may have been targeted by hackers. However, the government has not officially confirmed whether the incident was a deliberate attack or provided details on the cause."
+    ],
+    "faq": [
+      {
+        "q": "Are UK pension payments affected by the cyber incident?",
+        "a": "Yes, pensions and benefits services are still down after the cyber incident, according to the BBC report."
+      },
+      {
+        "q": "Has the UK government confirmed a hack on the DWP?",
+        "a": "No, the government has not confirmed that hackers were responsible, though the former chief technology officer suggested it as a possibility."
+      }
+    ],
+    "keywords": [
+      "uk pensions",
+      "cyber incident",
+      "dwp",
+      "benefits services",
+      "government systems"
+    ],
+    "date": "2026-11-29T01:46:11.963Z",
+    "updated": "2026-11-29T01:46:11.963Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "published": "2026-11-28T16:01:09.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "47dc43f6f1",
+    "slug": "epa-finds-no-elevated-lead-in-iowa-water-after-explosion",
+    "kind": "news",
+    "category": "science",
+    "title": "EPA finds no elevated lead in Iowa water after explosion",
+    "description": "The EPA found no elevated lead levels in drinking water after an explosion in Iowa, an event that had been paused several times amid legal challenges.",
+    "quick": "The US Environmental Protection Agency found no elevated lead levels in drinking water following an explosion in Iowa. The source reports the explosion had been paused several times before the blast, after public outcry and legal challenges over fears of health and environmental dangers. No further details were given.",
+    "points": [
+      "The EPA found no elevated lead levels in drinking water after an explosion in Iowa.",
+      "The explosion was paused several times before the blast, according to the source.",
+      "Public outcry and legal challenges came before those pauses, over health and environmental fears.",
+      "The source did not give a date, exact location or casualty details."
+    ],
+    "body": [
+      "The Environmental Protection Agency has found no elevated lead levels in drinking water following an explosion in Iowa. The finding was reported by BBC News on 28 November 2026.",
+      "According to the source, the explosion was paused several times before the blast. Those pauses followed public outcry and legal challenges over fears of health and environmental dangers.",
+      "The report does not give a date for the blast, a specific location within Iowa, or any details on damage or injuries. It focuses only on the EPA's finding about lead in drinking water.",
+      "Checks on drinking water quality are closely watched after incidents that raise environmental concerns, since readers in the affected area look to official findings to judge whether their water is safe."
+    ],
+    "faq": [
+      {
+        "q": "Did the Iowa explosion raise lead levels in drinking water?",
+        "a": "No. The EPA found no elevated lead levels in drinking water following the explosion, according to the source."
+      },
+      {
+        "q": "Why was the explosion paused before it happened?",
+        "a": "The source says it was paused several times following public outcry and legal challenges over fears of health and environmental dangers."
+      },
+      {
+        "q": "Where in Iowa did the explosion happen?",
+        "a": "The source does not specify a location within Iowa, nor does it give a date for the blast."
+      }
+    ],
+    "keywords": [
+      "epa",
+      "lead levels",
+      "drinking water",
+      "iowa explosion",
+      "water safety"
+    ],
+    "date": "2026-11-29T01:45:11.963Z",
+    "updated": "2026-11-29T01:45:11.963Z",
+    "readMins": 2,
+    "model": "particle-ai/particle-1:free",
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+      "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "published": "2026-11-28T21:24:22.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-study-2026-11-28",
     "slug": "study-briefing-28-november-2026",
     "kind": "briefing",

@@ -1,49 +1,35 @@
 {
-  "at": "2026-11-28T04:27:36.901Z",
-  "section": "study",
-  "sectionName": "Study News",
-  "time": "9:00 AM IST",
-  "added": 5,
-  "sectionUrl": "https://news.thunderstudy.online/study/",
-  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-28-november-2026/",
+  "at": "2026-11-29T01:51:17.986Z",
+  "section": "news",
+  "sectionName": "News",
+  "time": "6:00 AM IST",
+  "added": 3,
+  "sectionUrl": "https://news.thunderstudy.online/",
+  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-29-november-2026/",
   "items": [
     {
-      "title": "IBPS: Scores of Online Main Examination for CRP-PO/MT-XVI",
-      "url": "https://news.thunderstudy.online/study/ibps-scores-of-online-main-examination-for-crp-po-mt-xvi/",
-      "category": "Banking",
-      "official": true
-    },
-    {
-      "title": "IBPS: IEB Direct Recruitment Drive for Management Trainees and Managers…",
-      "url": "https://news.thunderstudy.online/study/ibps-ieb-direct-recruitment-drive-for-management-trainees-and-managers/",
-      "category": "Banking",
-      "official": true
-    },
-    {
-      "title": "IBPS: BMC Promotion for the post of Senior Inspector (Licence) Qualified…",
-      "url": "https://news.thunderstudy.online/study/ibps-bmc-promotion-for-the-post-of-senior-inspector-licence-qualified/",
-      "category": "Banking",
-      "official": true
-    },
-    {
-      "title": "RBI Issues Final Rules on Money Mule Accounts for Banks",
-      "url": "https://news.thunderstudy.online/study/rbi-issues-final-rules-on-money-mule-accounts-for-banks/",
-      "category": "Banking",
+      "title": "Trump-backed World Liberty token drops 50% overnight",
+      "url": "https://news.thunderstudy.online/news/trump-backed-world-liberty-token-drops-50-overnight/",
+      "category": "Business",
       "official": false
     },
     {
-      "title": "CBSE releases CTET December 2026 city intimation slip on ctet.nic.in",
-      "url": "https://news.thunderstudy.online/study/cbse-releases-ctet-december-2026-city-intimation-slip-on-ctet-nic-in/",
-      "category": "CBSE",
+      "title": "UK pensions and benefits services remain offline after cyber incident",
+      "url": "https://news.thunderstudy.online/news/uk-pensions-and-benefits-services-remain-offline-after-cyber-incident/",
+      "category": "Technology",
+      "official": false
+    },
+    {
+      "title": "EPA finds no elevated lead in Iowa water after explosion",
+      "url": "https://news.thunderstudy.online/news/epa-finds-no-elevated-lead-in-iowa-water-after-explosion/",
+      "category": "Science",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/ibps-scores-of-online-main-examination-for-crp-po-mt-xvi/",
-    "https://news.thunderstudy.online/study/ibps-ieb-direct-recruitment-drive-for-management-trainees-and-managers/",
-    "https://news.thunderstudy.online/study/ibps-bmc-promotion-for-the-post-of-senior-inspector-licence-qualified/",
-    "https://news.thunderstudy.online/study/rbi-issues-final-rules-on-money-mule-accounts-for-banks/",
-    "https://news.thunderstudy.online/study/cbse-releases-ctet-december-2026-city-intimation-slip-on-ctet-nic-in/",
+    "https://news.thunderstudy.online/news/trump-backed-world-liberty-token-drops-50-overnight/",
+    "https://news.thunderstudy.online/news/uk-pensions-and-benefits-services-remain-offline-after-cyber-incident/",
+    "https://news.thunderstudy.online/news/epa-finds-no-elevated-lead-in-iowa-water-after-explosion/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",

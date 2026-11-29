@@ -1,5 +1,52 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Daily Briefing: 3 stories to know on 29 November 2026
+URL: https://news.thunderstudy.online/news/daily-briefing-29-november-2026/
+Published: 2026-11-29T01:47:12.963Z
+Topic: Daily Briefing
+Quick answer: Top stories on 29 November 2026: Trump-backed World Liberty token drops 50% overnight; UK pensions and benefits services remain offline after cyber incident; EPA finds no elevated lead in Iowa water after explosion.
+Key points:
+- Trump-backed World Liberty token drops 50% overnight
+- UK pensions and benefits services remain offline after cyber incident
+- EPA finds no elevated lead in Iowa water after explosion
+
+## Trump-backed World Liberty token drops 50% overnight
+URL: https://news.thunderstudy.online/news/trump-backed-world-liberty-token-drops-50-overnight/
+Published: 2026-11-29T01:47:11.963Z
+Topic: Business
+Quick answer: The Trump-backed World Liberty cryptocurrency token lost about half its value overnight, dropping to $0.018 from $0.039 the previous day. Since its September 2025 launch, the token has declined more than 90%, according to Reuters data cited by Mint.
+Key points:
+- Token fell 50% overnight to $0.018
+- Down from $0.039 a day earlier
+- Lost over 90% since September 2025 launch
+- Backed by Donald Trump
+- Data reported by Reuters
+Original source: Mint - https://www.livemint.com/companies/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-what-we-know-so-far-11795914486833.html
+
+## UK pensions and benefits services remain offline after cyber incident
+URL: https://news.thunderstudy.online/news/uk-pensions-and-benefits-services-remain-offline-after-cyber-incident/
+Published: 2026-11-29T01:46:11.963Z
+Topic: Technology
+Quick answer: UK pension and benefit services remain unavailable after a cyber incident. The former chief technology officer said the Department for Work and Pensions may have been targeted by hackers, though the government has not confirmed this.
+Key points:
+- Pension and benefit services still offline
+- Incident described as cyber incident
+- Former UK CTO suggests possible hack
+- Government has not confirmed hacker involvement
+Original source: BBC News - https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss
+
+## EPA finds no elevated lead in Iowa water after explosion
+URL: https://news.thunderstudy.online/news/epa-finds-no-elevated-lead-in-iowa-water-after-explosion/
+Published: 2026-11-29T01:45:11.963Z
+Topic: Science
+Quick answer: The US Environmental Protection Agency found no elevated lead levels in drinking water following an explosion in Iowa. The source reports the explosion had been paused several times before the blast, after public outcry and legal challenges over fears of health and environmental dangers. No further details were given.
+Key points:
+- The EPA found no elevated lead levels in drinking water after an explosion in Iowa.
+- The explosion was paused several times before the blast, according to the source.
+- Public outcry and legal challenges came before those pauses, over health and environmental fears.
+- The source did not give a date, exact location or casualty details.
+Original source: BBC News - https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss
+
 ## Study Briefing: 5 exam and job updates for 28 November 2026
 URL: https://news.thunderstudy.online/study/study-briefing-28-november-2026/
 Published: 2026-11-28T04:25:59.804Z
@@ -633,47 +680,3 @@ Key points:
 - Notice title: PRELIMINARY EXAM RESULT
 - Always confirm dates, eligibility and fees on the official website.
 Original source: SBI Careers - https://sbi.bank.in/web/careers/japre-results-2026
-
-## SBI Careers: DOWNLOAD MAINS EXAMINATION CALL LETTER
-URL: https://news.thunderstudy.online/study/sbi-careers-download-mains-examination-call-letter/
-Published: 2026-11-19T04:24:40.893Z
-Topic: Banking
-Quick answer: SBI Careers has posted a new official notice titled "DOWNLOAD MAINS EXAMINATION CALL LETTER". This page links to the official source so you can read the full details.
-Key points:
-- Issued by: SBI Careers
-- Notice title: DOWNLOAD MAINS EXAMINATION CALL LETTER
-- Always confirm dates, eligibility and fees on the official website.
-Original source: SBI Careers - https://ibpsreg.ibps.in/sbijajul26/oecla_nov26/login.php?appid=2b36e1e3caeb9de9629bb324f39e78e5
-
-## NEET SS 2026 registration closes today; exam in December
-URL: https://news.thunderstudy.online/study/neet-ss-2026-registration-closes-today-exam-in-december/
-Published: 2026-11-19T04:21:40.893Z
-Topic: NEET
-Quick answer: Registration for NEET SS 2026 closes on November 18, the last date to apply. Candidates can submit applications at nbe.edu.in. The examination is scheduled to be held in December 2026. The source did not give further details on eligibility, fees or the exact exam date.
-Key points:
-- November 18 is the last date to register for NEET SS 2026.
-- Applications are submitted on the National Board of Examinations website, nbe.edu.in.
-- The examination is scheduled to be held in December 2026.
-- The source did not specify the exact exam date or eligibility details.
-Original source: Hindustan Times - https://www.hindustantimes.com/education/competitive-exams/neet-ss-2026-last-date-today-to-apply-at-nbe-edu-in-exam-to-be-held-in-december-101794980766287.html
-
-## Daily Briefing: 2 stories to know on 19 November 2026
-URL: https://news.thunderstudy.online/news/daily-briefing-19-november-2026/
-Published: 2026-11-19T01:45:02.895Z
-Topic: Daily Briefing
-Quick answer: Top stories on 19 November 2026: Xi, Trump and Putin exchange greetings ahead of China summit; Anthropic raises $81.3 billion in IPO despite $104 billion loss.
-Key points:
-- Xi, Trump and Putin exchange greetings ahead of China summit
-- Anthropic raises $81.3 billion in IPO despite $104 billion loss
-
-## Xi, Trump and Putin exchange greetings ahead of China summit
-URL: https://news.thunderstudy.online/news/xi-trump-and-putin-exchange-greetings-ahead-of-china-summit/
-Published: 2026-11-19T01:42:01.895Z
-Topic: World
-Quick answer: The leaders of China, the United States and Russia, Xi Jinping, Donald Trump and Vladimir Putin, exchanged greetings ahead of a historic summit in China on November 19. The agenda of the meeting was not clear, and it has raised fears of a carve-up into new spheres of influence.
-Key points:
-- Xi Jinping, Donald Trump and Vladimir Putin exchanged greetings before a summit in China.
-- The meeting was described as historic and was scheduled for November 19.
-- The agenda for the meeting was unclear, according to the source.
-- The summit has raised fears of a carve-up into new spheres of influence.
-Original source: The Hindu - https://www.thehindu.com/news/international/xi-trump-putin-exchange-greetings-before-historic-china-summit/article71718490.ece
