@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://news.thunderstudy.online/</loc><lastmod>2026-11-29T01:47:12.963Z</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://news.thunderstudy.online/study/</loc><lastmod>2026-11-28T04:25:59.804Z</lastmod><changefreq>hourly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://news.thunderstudy.online/study/</loc><lastmod>2026-11-29T04:27:04.135Z</lastmod><changefreq>hourly</changefreq><priority>0.9</priority></url>
   <url><loc>https://news.thunderstudy.online/category/india/</loc><lastmod>2026-11-24T01:43:00.030Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/world/</loc><lastmod>2026-11-28T01:47:43.629Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/business/</loc><lastmod>2026-11-29T01:47:11.963Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -11,19 +11,22 @@
   <url><loc>https://news.thunderstudy.online/category/briefing/</loc><lastmod>2026-11-29T01:47:12.963Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/cbse/</loc><lastmod>2026-11-28T04:20:58.804Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/jee/</loc><lastmod>2026-11-27T04:30:47.331Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://news.thunderstudy.online/category/neet/</loc><lastmod>2026-11-19T04:21:40.893Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://news.thunderstudy.online/category/neet/</loc><lastmod>2026-11-29T04:26:03.135Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/ssc/</loc><lastmod>2026-11-25T04:31:44.978Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://news.thunderstudy.online/category/banking/</loc><lastmod>2026-11-28T04:25:58.804Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://news.thunderstudy.online/category/banking/</loc><lastmod>2026-11-29T04:27:03.135Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/mp/</loc><lastmod>2026-11-17T04:21:31.161Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/more/</loc><lastmod>2026-11-26T04:32:20.358Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://news.thunderstudy.online/category/study-briefing/</loc><lastmod>2026-11-28T04:25:59.804Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://news.thunderstudy.online/archive/</loc><lastmod>2026-11-29T01:47:12.963Z</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://news.thunderstudy.online/about/</loc><lastmod>2026-11-29T01:47:12.963Z</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://news.thunderstudy.online/contact/</loc><lastmod>2026-11-29T01:47:12.963Z</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://news.thunderstudy.online/privacy/</loc><lastmod>2026-11-29T01:47:12.963Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://news.thunderstudy.online/terms/</loc><lastmod>2026-11-29T01:47:12.963Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://news.thunderstudy.online/disclaimer/</loc><lastmod>2026-11-29T01:47:12.963Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://news.thunderstudy.online/corrections/</loc><lastmod>2026-11-29T01:47:12.963Z</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://news.thunderstudy.online/category/study-briefing/</loc><lastmod>2026-11-29T04:27:04.135Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://news.thunderstudy.online/archive/</loc><lastmod>2026-11-29T04:27:04.135Z</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://news.thunderstudy.online/about/</loc><lastmod>2026-11-29T04:27:04.135Z</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://news.thunderstudy.online/contact/</loc><lastmod>2026-11-29T04:27:04.135Z</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://news.thunderstudy.online/privacy/</loc><lastmod>2026-11-29T04:27:04.135Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://news.thunderstudy.online/terms/</loc><lastmod>2026-11-29T04:27:04.135Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://news.thunderstudy.online/disclaimer/</loc><lastmod>2026-11-29T04:27:04.135Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://news.thunderstudy.online/corrections/</loc><lastmod>2026-11-29T04:27:04.135Z</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://news.thunderstudy.online/study/study-briefing-29-november-2026/</loc><lastmod>2026-11-29T04:27:04.135Z</lastmod><changefreq>never</changefreq><priority>0.6</priority><image:image><image:loc>https://news.thunderstudy.online/og/study-briefing-29-november-2026.png</image:loc><image:title>Study Briefing: 2 exam and job updates for 29 November 2026</image:title></image:image></url>
+  <url><loc>https://news.thunderstudy.online/study/ibps-sidbi-recruitment-of-officers-registration-from-21-nov-2026/</loc><lastmod>2026-11-29T04:27:03.135Z</lastmod><changefreq>never</changefreq><priority>0.7</priority><image:image><image:loc>https://news.thunderstudy.online/og/ibps-sidbi-recruitment-of-officers-registration-from-21-nov-2026.png</image:loc><image:title>IBPS: SIDBI Recruitment of Officers Registration From 21-Nov-2026</image:title></image:image></url>
+  <url><loc>https://news.thunderstudy.online/study/neet-required-for-allied-health-courses-check-ncahp-portal/</loc><lastmod>2026-11-29T04:26:03.135Z</lastmod><changefreq>never</changefreq><priority>0.7</priority><image:image><image:loc>https://news.thunderstudy.online/og/neet-required-for-allied-health-courses-check-ncahp-portal.png</image:loc><image:title>NEET required for Allied Health courses; check NCAHP portal</image:title></image:image></url>
   <url><loc>https://news.thunderstudy.online/news/daily-briefing-29-november-2026/</loc><lastmod>2026-11-29T01:47:12.963Z</lastmod><changefreq>never</changefreq><priority>0.6</priority><image:image><image:loc>https://news.thunderstudy.online/og/daily-briefing-29-november-2026.png</image:loc><image:title>Daily Briefing: 3 stories to know on 29 November 2026</image:title></image:image></url>
   <url><loc>https://news.thunderstudy.online/news/trump-backed-world-liberty-token-drops-50-overnight/</loc><lastmod>2026-11-29T01:47:11.963Z</lastmod><changefreq>never</changefreq><priority>0.7</priority><image:image><image:loc>https://news.thunderstudy.online/og/trump-backed-world-liberty-token-drops-50-overnight.png</image:loc><image:title>Trump-backed World Liberty token drops 50% overnight</image:title></image:image></url>
   <url><loc>https://news.thunderstudy.online/news/uk-pensions-and-benefits-services-remain-offline-after-cyber-incident/</loc><lastmod>2026-11-29T01:46:11.963Z</lastmod><changefreq>never</changefreq><priority>0.7</priority><image:image><image:loc>https://news.thunderstudy.online/og/uk-pensions-and-benefits-services-remain-offline-after-cyber-incident.png</image:loc><image:title>UK pensions and benefits services remain offline after cyber incident</image:title></image:image></url>

@@ -1,35 +1,28 @@
 {
-  "at": "2026-11-29T01:51:17.986Z",
-  "section": "news",
-  "sectionName": "News",
-  "time": "6:00 AM IST",
-  "added": 3,
-  "sectionUrl": "https://news.thunderstudy.online/",
-  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-29-november-2026/",
+  "at": "2026-11-29T04:31:29.262Z",
+  "section": "study",
+  "sectionName": "Study News",
+  "time": "9:00 AM IST",
+  "added": 2,
+  "sectionUrl": "https://news.thunderstudy.online/study/",
+  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-29-november-2026/",
   "items": [
     {
-      "title": "Trump-backed World Liberty token drops 50% overnight",
-      "url": "https://news.thunderstudy.online/news/trump-backed-world-liberty-token-drops-50-overnight/",
-      "category": "Business",
-      "official": false
+      "title": "IBPS: SIDBI Recruitment of Officers Registration From 21-Nov-2026",
+      "url": "https://news.thunderstudy.online/study/ibps-sidbi-recruitment-of-officers-registration-from-21-nov-2026/",
+      "category": "Banking",
+      "official": true
     },
     {
-      "title": "UK pensions and benefits services remain offline after cyber incident",
-      "url": "https://news.thunderstudy.online/news/uk-pensions-and-benefits-services-remain-offline-after-cyber-incident/",
-      "category": "Technology",
-      "official": false
-    },
-    {
-      "title": "EPA finds no elevated lead in Iowa water after explosion",
-      "url": "https://news.thunderstudy.online/news/epa-finds-no-elevated-lead-in-iowa-water-after-explosion/",
-      "category": "Science",
+      "title": "NEET required for Allied Health courses; check NCAHP portal",
+      "url": "https://news.thunderstudy.online/study/neet-required-for-allied-health-courses-check-ncahp-portal/",
+      "category": "NEET",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/news/trump-backed-world-liberty-token-drops-50-overnight/",
-    "https://news.thunderstudy.online/news/uk-pensions-and-benefits-services-remain-offline-after-cyber-incident/",
-    "https://news.thunderstudy.online/news/epa-finds-no-elevated-lead-in-iowa-water-after-explosion/",
+    "https://news.thunderstudy.online/study/ibps-sidbi-recruitment-of-officers-registration-from-21-nov-2026/",
+    "https://news.thunderstudy.online/study/neet-required-for-allied-health-courses-check-ncahp-portal/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",

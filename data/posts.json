@@ -1,5 +1,147 @@
 [
   {
+    "id": "briefing-study-2026-11-29",
+    "slug": "study-briefing-29-november-2026",
+    "kind": "briefing",
+    "category": "study-briefing",
+    "title": "Study Briefing: 2 exam and job updates for 29 November 2026",
+    "description": "Your 29 November 2026 study briefing: IBPS: SIDBI Recruitment of Officers Registration From 21-Nov-2026; NEET required for Allied Health courses; check…",
+    "quick": "Exam and job updates on 29 November 2026: IBPS: SIDBI Recruitment of Officers Registration From 21-Nov-2026; NEET required for Allied Health courses; check NCAHP portal.",
+    "points": [
+      "IBPS: SIDBI Recruitment of Officers Registration From 21-Nov-2026",
+      "NEET required for Allied Health courses; check NCAHP portal"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "ibps-sidbi-recruitment-of-officers-registration-from-21-nov-2026",
+        "title": "IBPS: SIDBI Recruitment of Officers Registration From 21-Nov-2026",
+        "description": "IBPS has published a new notice: SIDBI Recruitment of Officers Registration From 21-Nov-2026. Check the official notice for dates, eligibility and how to…",
+        "category": "banking"
+      },
+      {
+        "slug": "neet-required-for-allied-health-courses-check-ncahp-portal",
+        "title": "NEET required for Allied Health courses; check NCAHP portal",
+        "description": "Students seeking Allied Health admission must consult the NCAHP portal for course-specific curriculum notifications and NEET requirements.",
+        "category": "neet"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top exam and job updates on 29 November 2026?",
+        "a": "The top exam and job updates on 29 November 2026 are: IBPS: SIDBI Recruitment of Officers Registration From 21-Nov-2026; NEET required for Allied Health courses; check NCAHP portal."
+      },
+      {
+        "q": "When is the study briefing published?",
+        "a": "The ThunderStudy News study briefing is published every morning at 9:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "study news",
+      "exam updates today",
+      "govt exam notices",
+      "study briefing"
+    ],
+    "date": "2026-11-29T04:27:04.135Z",
+    "updated": "2026-11-29T04:27:04.135Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "9ea5ac1b28",
+    "slug": "ibps-sidbi-recruitment-of-officers-registration-from-21-nov-2026",
+    "kind": "notice",
+    "category": "banking",
+    "title": "IBPS: SIDBI Recruitment of Officers Registration From 21-Nov-2026",
+    "description": "IBPS has published a new notice: SIDBI Recruitment of Officers Registration From 21-Nov-2026. Check the official notice for dates, eligibility and how to…",
+    "quick": "IBPS has posted a new official notice titled \"SIDBI Recruitment of Officers Registration From 21-Nov-2026\". This page links to the official source so you can read the full details.",
+    "points": [
+      "Issued by: IBPS",
+      "Notice title: SIDBI Recruitment of Officers Registration From 21-Nov-2026",
+      "Always confirm dates, eligibility and fees on the official website."
+    ],
+    "body": [
+      "IBPS has published a new update on its official website: \"SIDBI Recruitment of Officers Registration From 21-Nov-2026\".",
+      "Candidates should open the official notice for complete details such as dates, eligibility and the application process. Exam and recruitment details can change, so check the official website regularly."
+    ],
+    "faq": [
+      {
+        "q": "Where can I read the official IBPS notice?",
+        "a": "Use the official source link on this page to open the notice on the IBPS website."
+      },
+      {
+        "q": "Who should check this IBPS notice?",
+        "a": "Students and candidates following IBPS exams or recruitment should read the notice, because it may affect dates, applications or results."
+      }
+    ],
+    "keywords": [
+      "banking",
+      "ibps",
+      "official notice",
+      "exam update"
+    ],
+    "date": "2026-11-29T04:27:03.135Z",
+    "updated": "2026-11-29T04:27:03.135Z",
+    "readMins": 1,
+    "model": "official-notice",
+    "source": {
+      "name": "IBPS",
+      "url": "https://ibpsreg.ibps.in/sidbimay26/",
+      "title": "SIDBI Recruitment of Officers Registration From 21-Nov-2026",
+      "published": null,
+      "official": true
+    }
+  },
+  {
+    "id": "0a86f03d40",
+    "slug": "neet-required-for-allied-health-courses-check-ncahp-portal",
+    "kind": "news",
+    "category": "neet",
+    "title": "NEET required for Allied Health courses; check NCAHP portal",
+    "description": "Students seeking Allied Health admission must consult the NCAHP portal for course-specific curriculum notifications and NEET requirements.",
+    "quick": "Students applying for Allied Health programmes should monitor the NCAHP portal for curriculum notifications specific to their intended course, as NEET is required for admission.",
+    "points": [
+      "NEET mandatory for Allied Health admissions",
+      "Check NCAHP portal for curriculum notifications",
+      "Notifications vary by specific course",
+      "The Hindu reported this on November 29, 2026"
+    ],
+    "body": [
+      "The National Commission for Allied and Healthcare Professions (NCAHP) requires NEET scores for admission into Allied Health programmes. Students must track curriculum notifications for their specific course directly on the NCAHP portal.",
+      "The Hindu reported that course-specific details are published on the portal, and applicants should monitor updates for their intended programme."
+    ],
+    "faq": [
+      {
+        "q": "Is NEET required for Allied Health programmes?",
+        "a": "Yes, NEET is required for admission into Allied Health programmes."
+      },
+      {
+        "q": "Where can students find curriculum notifications?",
+        "a": "Students should check the NCAHP portal for course-specific curriculum notifications."
+      }
+    ],
+    "keywords": [
+      "neet",
+      "allied health",
+      "ncahp",
+      "admission",
+      "curriculum",
+      "students"
+    ],
+    "date": "2026-11-29T04:26:03.135Z",
+    "updated": "2026-11-29T04:26:03.135Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/education/what-the-neet-requirement-for-allied-health-programmes-means-for-students/article71723857.ece",
+      "title": "What the NEET requirement for Allied Health programmes means for students",
+      "published": "2026-11-29T03:30:16.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-news-2026-11-29",
     "slug": "daily-briefing-29-november-2026",
     "kind": "briefing",
