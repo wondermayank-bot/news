@@ -1,5 +1,209 @@
 [
   {
+    "id": "briefing-news-2026-11-30",
+    "slug": "daily-briefing-30-november-2026",
+    "kind": "briefing",
+    "category": "briefing",
+    "title": "Daily Briefing: 3 stories to know on 30 November 2026",
+    "description": "Your 30 November 2026 news briefing: Smartphone prices up about 17% in 12 months, laptops and tablets also rise; Special Parliament session on delimitation…",
+    "quick": "Top stories on 30 November 2026: Smartphone prices up about 17% in 12 months, laptops and tablets also rise; Special Parliament session on delimitation; amendment bill likely today; Saudi coalition and Houthis exchange strikes after warnings.",
+    "points": [
+      "Smartphone prices up about 17% in 12 months, laptops and tablets also rise",
+      "Special Parliament session on delimitation; amendment bill likely today",
+      "Saudi coalition and Houthis exchange strikes after warnings"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "smartphone-prices-up-about-17-in-12-months-laptops-and-tablets-also-rise",
+        "title": "Smartphone prices up about 17% in 12 months, laptops and tablets also rise",
+        "description": "Smartphone prices rose around 17% over the past year, with laptops up 13.5% and tablets 13.3%, as memory supply is projected to stay tight through 2030.",
+        "category": "technology"
+      },
+      {
+        "slug": "special-parliament-session-on-delimitation-amendment-bill-likely-today",
+        "title": "Special Parliament session on delimitation; amendment bill likely today",
+        "description": "Government sources say NDA confident of 371 votes for Constitutional Amendment Bill on delimitation tabled in special Parliament session.",
+        "category": "india"
+      },
+      {
+        "slug": "saudi-coalition-and-houthis-exchange-strikes-after-warnings",
+        "title": "Saudi coalition and Houthis exchange strikes after warnings",
+        "description": "Houthi attacks on Saudi ports and military sites prompt coalition retaliation on Yemen's Ras Isa port, escalating regional tensions after evacuation warnings.",
+        "category": "world"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top news stories on 30 November 2026?",
+        "a": "The top stories on 30 November 2026 are: Smartphone prices up about 17% in 12 months, laptops and tablets also rise; Special Parliament session on delimitation; amendment bill likely today; Saudi coalition and Houthis exchange strikes after warnings."
+      },
+      {
+        "q": "When is the daily briefing published?",
+        "a": "The ThunderStudy News daily briefing is published every morning at 6:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "daily news briefing",
+      "today headlines",
+      "india news today",
+      "top stories"
+    ],
+    "date": "2026-11-30T01:52:49.592Z",
+    "updated": "2026-11-30T01:52:49.592Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "092b103098",
+    "slug": "smartphone-prices-up-about-17-in-12-months-laptops-and-tablets-also-rise",
+    "kind": "news",
+    "category": "technology",
+    "title": "Smartphone prices up about 17% in 12 months, laptops and tablets also rise",
+    "description": "Smartphone prices rose around 17% over the past year, with laptops up 13.5% and tablets 13.3%, as memory supply is projected to stay tight through 2030.",
+    "quick": "Smartphone prices climbed around 17% in the last 12 months, while laptops and tablets rose 13.5% and 13.3% respectively. Chipmaker SK hynix expects memory demand to exceed supply through 2030, and research firm Techarc expects cost pressures on memory-intensive electronics to continue through 2027.",
+    "points": [
+      "Smartphone prices increased around 17% over the last 12 months.",
+      "Laptop prices rose 13.5% and tablet prices 13.3% in the same period.",
+      "SK hynix projects memory demand will exceed supply through 2030.",
+      "Techarc expects cost pressures on memory-intensive electronics to persist through 2027."
+    ],
+    "body": [
+      "Prices of smartphones rose around 17% in the last 12 months, according to figures reported by The Hindu. Laptops and tablets also became costlier, with prices up 13.5% and 13.3% respectively over the same period.",
+      "The report links the trend to memory supply conditions. Chipmaker SK hynix has projected that demand for memory will exceed supply through 2030.",
+      "Research firm Techarc expects cost pressures on memory-intensive electronics to persist through 2027. That suggests devices that depend heavily on memory components may stay expensive for buyers in the coming years."
+    ],
+    "faq": [
+      {
+        "q": "How much did smartphone prices rise in the last 12 months?",
+        "a": "Smartphone prices surged around 17% over the last 12 months, according to the report."
+      },
+      {
+        "q": "Did laptop and tablet prices also increase?",
+        "a": "Yes. Laptop prices rose 13.5% and tablet prices rose 13.3% over the same period."
+      },
+      {
+        "q": "Why are electronics prices rising?",
+        "a": "The report points to memory supply conditions. SK hynix projects memory demand will exceed supply through 2030, and Techarc expects cost pressures on memory-intensive electronics to persist through 2027."
+      }
+    ],
+    "keywords": [
+      "smartphone prices",
+      "laptop prices",
+      "tablet prices",
+      "memory supply",
+      "sk hynix",
+      "techarc"
+    ],
+    "date": "2026-11-30T01:52:48.592Z",
+    "updated": "2026-11-30T01:52:48.592Z",
+    "readMins": 1,
+    "model": "particle-ai/particle-1:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/technology/smartphone-prices-surged-around-17-in-last-12-months-laptops-and-tablets-rose-135-and-133/article71753854.ece",
+      "title": "Smartphone prices surged around 17% in last 12 months, laptops and tablets rose 13.5% and 13.3%",
+      "published": "2026-11-29T10:30:50.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "db507fd1fa",
+    "slug": "special-parliament-session-on-delimitation-amendment-bill-likely-today",
+    "kind": "news",
+    "category": "india",
+    "title": "Special Parliament session on delimitation; amendment bill likely today",
+    "description": "Government sources say NDA confident of 371 votes for Constitutional Amendment Bill on delimitation tabled in special Parliament session.",
+    "quick": "A special parliamentary session on delimitation began today with the government likely to table a Constitutional Amendment Bill. Official sources say the ruling NDA is confident of securing 371 votes in favour of the legislation.",
+    "points": [
+      "Special Parliament session on delimitation convened",
+      "Constitutional Amendment Bill expected to be tabled today",
+      "Government sources claim NDA has 371 votes for the bill",
+      "Session held on November 30, 2026"
+    ],
+    "body": [
+      "A special session of Parliament focused on delimitation commenced on November 30, 2026. The government is expected to introduce a Constitutional Amendment Bill during the sitting.",
+      "According to government sources, the ruling National Democratic Alliance is confident of gathering 371 votes in support of the proposed legislation. The figure suggests a comfortable majority for the bill's passage.",
+      "The delimitation exercise will redraw constituency boundaries and could affect political representation across states. The bill's progress will be closely watched for its impact on future elections."
+    ],
+    "faq": [
+      {
+        "q": "What is the special parliamentary session about?",
+        "a": "The session focuses on delimitation and a Constitutional Amendment Bill likely to be tabled."
+      },
+      {
+        "q": "How many votes does the NDA expect for the bill?",
+        "a": "Government sources say the NDA is confident of securing 371 votes in favour."
+      }
+    ],
+    "keywords": [
+      "delimitation",
+      "parliament",
+      "constitutional amendment",
+      "nda",
+      "special session"
+    ],
+    "date": "2026-11-30T01:49:48.592Z",
+    "updated": "2026-11-30T01:49:48.592Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece",
+      "title": "Special Parliamentary session on Delimitation LIVE: Constitutional Amendment Bill likely to be tabled today",
+      "published": "2026-11-30T01:44:26.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "bb168910df",
+    "slug": "saudi-coalition-and-houthis-exchange-strikes-after-warnings",
+    "kind": "news",
+    "category": "world",
+    "title": "Saudi coalition and Houthis exchange strikes after warnings",
+    "description": "Houthi attacks on Saudi ports and military sites prompt coalition retaliation on Yemen's Ras Isa port, escalating regional tensions after evacuation warnings.",
+    "quick": "The Houthis said they targeted the port in Jeddah as well as gas and military targets across Saudi Arabia, leading the Saudi-led coalition to respond by striking the Houthi-held port of Ras Isa in Yemen after evacuation warnings.",
+    "points": [
+      "Houthis targeted Jeddah port and Saudi military sites",
+      "Saudi coalition struck Ras Isa port in Yemen",
+      "Exchange followed evacuation warnings",
+      "Both sides confirmed their respective strikes"
+    ],
+    "body": [
+      "The Houthis said they launched attacks against the port in Jeddah as well as gas and military targets across Saudi Arabia. The Saudi-led coalition responded by striking the Houthi-controlled port of Ras Isa in Yemen.",
+      "This exchange of fire came after evacuation warnings were issued, though the source does not specify who issued them or for which areas. Both sides have acknowledged carrying out their respective strikes."
+    ],
+    "faq": [
+      {
+        "q": "What targets did the Houthis attack in Saudi Arabia?",
+        "a": "The Houthis said they targeted the port in Jeddah as well as gas and military targets across the kingdom."
+      },
+      {
+        "q": "How did the Saudi-led coalition respond?",
+        "a": "The coalition struck the Houthi-held port of Ras Isa in Yemen."
+      }
+    ],
+    "keywords": [
+      "saudi coalition",
+      "houthis",
+      "jeddah port",
+      "ras isa",
+      "yemen conflict"
+    ],
+    "date": "2026-11-30T01:48:48.592Z",
+    "updated": "2026-11-30T01:48:48.592Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings/article71758870.ece",
+      "title": "Saudi coalition, Houthis trade strikes after evacuation warnings",
+      "published": "2026-11-29T23:36:29.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-study-2026-11-29",
     "slug": "study-briefing-29-november-2026",
     "kind": "briefing",

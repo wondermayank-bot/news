@@ -9,6 +9,81 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/news/daily-briefing-30-november-2026/",
+      "url": "https://news.thunderstudy.online/news/daily-briefing-30-november-2026/",
+      "title": "Daily Briefing: 3 stories to know on 30 November 2026",
+      "summary": "Your 30 November 2026 news briefing: Smartphone prices up about 17% in 12 months, laptops and tablets also rise; Special Parliament session on delimitation…",
+      "content_text": "Top stories on 30 November 2026: Smartphone prices up about 17% in 12 months, laptops and tablets also rise; Special Parliament session on delimitation; amendment bill likely today; Saudi coalition and Houthis exchange strikes after warnings.\n- Smartphone prices up about 17% in 12 months, laptops and tablets also rise\n- Special Parliament session on delimitation; amendment bill likely today\n- Saudi coalition and Houthis exchange strikes after warnings",
+      "date_published": "2026-11-30T01:52:49.592Z",
+      "date_modified": "2026-11-30T01:52:49.592Z",
+      "tags": [
+        "Daily Briefing",
+        "daily news briefing",
+        "today headlines",
+        "india news today",
+        "top stories"
+      ],
+      "image": "https://news.thunderstudy.online/og/daily-briefing-30-november-2026.png"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/smartphone-prices-up-about-17-in-12-months-laptops-and-tablets-also-rise/",
+      "url": "https://news.thunderstudy.online/news/smartphone-prices-up-about-17-in-12-months-laptops-and-tablets-also-rise/",
+      "title": "Smartphone prices up about 17% in 12 months, laptops and tablets also rise",
+      "summary": "Smartphone prices rose around 17% over the past year, with laptops up 13.5% and tablets 13.3%, as memory supply is projected to stay tight through 2030.",
+      "content_text": "Smartphone prices climbed around 17% in the last 12 months, while laptops and tablets rose 13.5% and 13.3% respectively. Chipmaker SK hynix expects memory demand to exceed supply through 2030, and research firm Techarc expects cost pressures on memory-intensive electronics to continue through 2027.\n- Smartphone prices increased around 17% over the last 12 months.\n- Laptop prices rose 13.5% and tablet prices 13.3% in the same period.\n- SK hynix projects memory demand will exceed supply through 2030.\n- Techarc expects cost pressures on memory-intensive electronics to persist through 2027.",
+      "date_published": "2026-11-30T01:52:48.592Z",
+      "date_modified": "2026-11-30T01:52:48.592Z",
+      "tags": [
+        "Technology",
+        "smartphone prices",
+        "laptop prices",
+        "tablet prices",
+        "memory supply",
+        "sk hynix",
+        "techarc"
+      ],
+      "image": "https://news.thunderstudy.online/og/smartphone-prices-up-about-17-in-12-months-laptops-and-tablets-also-rise.png",
+      "external_url": "https://www.thehindu.com/sci-tech/technology/smartphone-prices-surged-around-17-in-last-12-months-laptops-and-tablets-rose-135-and-133/article71753854.ece"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/special-parliament-session-on-delimitation-amendment-bill-likely-today/",
+      "url": "https://news.thunderstudy.online/news/special-parliament-session-on-delimitation-amendment-bill-likely-today/",
+      "title": "Special Parliament session on delimitation; amendment bill likely today",
+      "summary": "Government sources say NDA confident of 371 votes for Constitutional Amendment Bill on delimitation tabled in special Parliament session.",
+      "content_text": "A special parliamentary session on delimitation began today with the government likely to table a Constitutional Amendment Bill. Official sources say the ruling NDA is confident of securing 371 votes in favour of the legislation.\n- Special Parliament session on delimitation convened\n- Constitutional Amendment Bill expected to be tabled today\n- Government sources claim NDA has 371 votes for the bill\n- Session held on November 30, 2026",
+      "date_published": "2026-11-30T01:49:48.592Z",
+      "date_modified": "2026-11-30T01:49:48.592Z",
+      "tags": [
+        "India",
+        "delimitation",
+        "parliament",
+        "constitutional amendment",
+        "nda",
+        "special session"
+      ],
+      "image": "https://news.thunderstudy.online/og/special-parliament-session-on-delimitation-amendment-bill-likely-today.png",
+      "external_url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/saudi-coalition-and-houthis-exchange-strikes-after-warnings/",
+      "url": "https://news.thunderstudy.online/news/saudi-coalition-and-houthis-exchange-strikes-after-warnings/",
+      "title": "Saudi coalition and Houthis exchange strikes after warnings",
+      "summary": "Houthi attacks on Saudi ports and military sites prompt coalition retaliation on Yemen's Ras Isa port, escalating regional tensions after evacuation warnings.",
+      "content_text": "The Houthis said they targeted the port in Jeddah as well as gas and military targets across Saudi Arabia, leading the Saudi-led coalition to respond by striking the Houthi-held port of Ras Isa in Yemen after evacuation warnings.\n- Houthis targeted Jeddah port and Saudi military sites\n- Saudi coalition struck Ras Isa port in Yemen\n- Exchange followed evacuation warnings\n- Both sides confirmed their respective strikes",
+      "date_published": "2026-11-30T01:48:48.592Z",
+      "date_modified": "2026-11-30T01:48:48.592Z",
+      "tags": [
+        "World",
+        "saudi coalition",
+        "houthis",
+        "jeddah port",
+        "ras isa",
+        "yemen conflict"
+      ],
+      "image": "https://news.thunderstudy.online/og/saudi-coalition-and-houthis-exchange-strikes-after-warnings.png",
+      "external_url": "https://www.thehindu.com/news/international/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings/article71758870.ece"
+    },
+    {
       "id": "https://news.thunderstudy.online/study/study-briefing-29-november-2026/",
       "url": "https://news.thunderstudy.online/study/study-briefing-29-november-2026/",
       "title": "Study Briefing: 2 exam and job updates for 29 November 2026",
@@ -670,83 +745,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/trump-orders-pause-on-iowa-lead-explosives-detonation.png",
       "external_url": "https://www.thehindu.com/news/international/trump-orders-us-army-to-pause-detonation-of-lead-explosives-in-iowa/article71737035.ece"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/vinuh-app-offers-three-minute-telugu-audio-lessons-for-classes-8-10/",
-      "url": "https://news.thunderstudy.online/study/vinuh-app-offers-three-minute-telugu-audio-lessons-for-classes-8-10/",
-      "title": "Vinuh app offers three-minute Telugu audio lessons for Classes 8-10",
-      "summary": "Vinuh, a free app from Vertical Seed Studios, gives Classes 8 to 10 three-minute Telugu audio lessons covering regional and CBSE curricula.",
-      "content_text": "Vinuh, a free micro-tutorial audio app, was launched at Alluri Vignana Kendram in Visakhapatnam on Sunday. It offers three-minute lessons explained in simple Telugu for students of Classes 8 to 10, and covers both regional and CBSE curricula. The app was developed by Vertical Seed Studios Pvt. Ltd.\n- Vinuh is a free audio app with three-minute lessons for Classes 8 to 10.\n- Lessons are explained in simple Telugu, according to the publisher.\n- It covers both regional and CBSE curricula.\n- The app was launched in Visakhapatnam on Sunday.\n- It was developed by Vertical Seed Studios Pvt. Ltd.",
-      "date_published": "2026-11-23T04:36:36.583Z",
-      "date_modified": "2026-11-23T04:36:36.583Z",
-      "tags": [
-        "CBSE",
-        "vinuh app",
-        "telugu audio lessons",
-        "classes 8 to 10",
-        "cbse",
-        "visakhapatnam",
-        "free learning app"
-      ],
-      "image": "https://news.thunderstudy.online/og/vinuh-app-offers-three-minute-telugu-audio-lessons-for-classes-8-10.png",
-      "external_url": "https://www.thehindu.com/news/national/andhra-pradesh/new-app-offers-three-minute-telugu-audio-lessons-for-school-students/article71731912.ece"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/daily-briefing-23-november-2026/",
-      "url": "https://news.thunderstudy.online/news/daily-briefing-23-november-2026/",
-      "title": "Daily Briefing: 3 stories to know on 23 November 2026",
-      "summary": "Your 23 November 2026 news briefing: Foundation Future cuts health benefits after missing payroll; India take two wickets before lunch on day five against…",
-      "content_text": "Top stories on 23 November 2026: Foundation Future cuts health benefits after missing payroll; India take two wickets before lunch on day five against New Zealand; West Bengal BJP chief calls for protest over attacks on Hindus in Bangladesh.\n- Foundation Future cuts health benefits after missing payroll\n- India take two wickets before lunch on day five against New Zealand\n- West Bengal BJP chief calls for protest over attacks on Hindus in Bangladesh",
-      "date_published": "2026-11-23T01:47:42.490Z",
-      "date_modified": "2026-11-23T01:47:42.490Z",
-      "tags": [
-        "Daily Briefing",
-        "daily news briefing",
-        "today headlines",
-        "india news today",
-        "top stories"
-      ],
-      "image": "https://news.thunderstudy.online/og/daily-briefing-23-november-2026.png"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/foundation-future-cuts-health-benefits-after-missing-payroll/",
-      "url": "https://news.thunderstudy.online/news/foundation-future-cuts-health-benefits-after-missing-payroll/",
-      "title": "Foundation Future cuts health benefits after missing payroll",
-      "summary": "Robotics startup Foundation Future ends employee health coverage amid cash crisis after October payroll miss, CEO blames delayed South Korean funding",
-      "content_text": "Foundation Future, a robotic soldier startup led by Indian-origin CEO Sankaet Pathak and backed by Eric Trump, has terminated employee health benefits after missing October payroll. The company cites cash-flow issues from delayed funding by South Korean investor Base Group and will offer COBRA coverage.\n- Foundation Future missed October payroll\n- Health benefits terminated for employees\n- COBRA coverage will be offered\n- CEO blames delayed Base Group funding\n- Startup backed by Eric Trump",
-      "date_published": "2026-11-23T01:47:41.490Z",
-      "date_modified": "2026-11-23T01:47:41.490Z",
-      "tags": [
-        "Business",
-        "foundation future",
-        "sankaet pathak",
-        "eric trump",
-        "base group",
-        "robotics startup",
-        "health benefits"
-      ],
-      "image": "https://news.thunderstudy.online/og/foundation-future-cuts-health-benefits-after-missing-payroll.png",
-      "external_url": "https://www.livemint.com/companies/news/after-missing-salary-employees-at-indian-origin-ceos-robotic-soldier-startup-backed-by-eric-trump-lose-health-benefits-11795396927193.html"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/india-take-two-wickets-before-lunch-on-day-five-against-new-zealand/",
-      "url": "https://news.thunderstudy.online/news/india-take-two-wickets-before-lunch-on-day-five-against-new-zealand/",
-      "title": "India take two wickets before lunch on day five against New Zealand",
-      "summary": "Washington Sundar and Prasidh Krishna struck before lunch on day five as New Zealand reached 157 for four in the first Test against India.",
-      "content_text": "On day five of the first Test between India and New Zealand, Washington Sundar and Prasidh Krishna took two wickets before lunch. The wickets removed the two New Zealand batters who had been unbeaten overnight, and New Zealand went to lunch at 157 for four, with India's victory hopes still alive.\n- New Zealand went to lunch on day five at 157 for four in the first Test.\n- Washington Sundar and Prasidh Krishna were the two wicket-takers before lunch.\n- The two wickets removed New Zealand's overnight unbeaten batters.\n- India's victory hopes stayed alive with the two strikes.",
-      "date_published": "2026-11-23T01:44:41.490Z",
-      "date_modified": "2026-11-23T01:44:41.490Z",
-      "tags": [
-        "Sports",
-        "india vs new zealand",
-        "first test",
-        "day five",
-        "washington sundar",
-        "prasidh krishna",
-        "lunch"
-      ],
-      "image": "https://news.thunderstudy.online/og/india-take-two-wickets-before-lunch-on-day-five-against-new-zealand.png",
-      "external_url": "https://www.thehindu.com/sport/cricket/india-vs-new-zealand-first-test-day-5-updates-november-23-2026/article71733174.ece"
     }
   ]
 }
