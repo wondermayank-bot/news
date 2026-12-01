@@ -1,35 +1,21 @@
 {
-  "at": "2026-11-30T01:56:48.618Z",
-  "section": "news",
-  "sectionName": "News",
-  "time": "6:00 AM IST",
-  "added": 3,
-  "sectionUrl": "https://news.thunderstudy.online/",
-  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-30-november-2026/",
+  "at": "2026-12-01T05:38:29.506Z",
+  "section": "study",
+  "sectionName": "Study News",
+  "time": "9:00 AM IST",
+  "added": 1,
+  "sectionUrl": "https://news.thunderstudy.online/study/",
+  "briefingUrl": null,
   "items": [
     {
-      "title": "Smartphone prices up about 17% in 12 months, laptops and tablets also rise",
-      "url": "https://news.thunderstudy.online/news/smartphone-prices-up-about-17-in-12-months-laptops-and-tablets-also-rise/",
-      "category": "Technology",
-      "official": false
-    },
-    {
-      "title": "Special Parliament session on delimitation; amendment bill likely today",
-      "url": "https://news.thunderstudy.online/news/special-parliament-session-on-delimitation-amendment-bill-likely-today/",
-      "category": "India",
-      "official": false
-    },
-    {
-      "title": "Saudi coalition and Houthis exchange strikes after warnings",
-      "url": "https://news.thunderstudy.online/news/saudi-coalition-and-houthis-exchange-strikes-after-warnings/",
-      "category": "World",
-      "official": false
+      "title": "SBI Careers: APPLY ONLINE (30.11.2026 TO 20.12.2026)",
+      "url": "https://news.thunderstudy.online/study/sbi-careers-apply-online-30-11-2026-to-20-12-2026/",
+      "category": "Banking",
+      "official": true
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/news/smartphone-prices-up-about-17-in-12-months-laptops-and-tablets-also-rise/",
-    "https://news.thunderstudy.online/news/special-parliament-session-on-delimitation-amendment-bill-likely-today/",
-    "https://news.thunderstudy.online/news/saudi-coalition-and-houthis-exchange-strikes-after-warnings/",
+    "https://news.thunderstudy.online/study/sbi-careers-apply-online-30-11-2026-to-20-12-2026/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",
