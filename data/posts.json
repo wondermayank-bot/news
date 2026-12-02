@@ -1,5 +1,52 @@
 [
   {
+    "id": "31b0061cd3",
+    "slug": "republican-chairs-criticize-nvidia-ceo-after-congress-hearing",
+    "kind": "news",
+    "category": "world",
+    "title": "Republican chairs criticize Nvidia CEO after Congress hearing",
+    "description": "Two Republican committee chairs accused Nvidia's chief of willful blindness, differing from President Trump's continued support for Huang.",
+    "quick": "Two Republican committee chairmen accused Nvidia CEO Jensen Huang of willful blindness following a congressional grilling. Their criticism contrasts with President Donald Trump, who has continued to support Huang throughout the situation.",
+    "points": [
+      "Republican chairs accuse Nvidia CEO of willful blindness",
+      "Criticism follows congressional hearing",
+      "Trump maintains support for Huang",
+      "Chairs' stance differs from president's position"
+    ],
+    "body": [
+      "Two Republican committee chairmen criticized Nvidia chief executive Jensen Huang after a congressional hearing, accusing him of willful blindness. The lawmakers' remarks came during or after a grilling of Huang by U.S. Congress.",
+      "The chairmen's position contrasts with that of President Donald Trump, who has stood by Huang throughout the crisis. Trump's continued support for the Nvidia leader highlights a split between the president and some congressional Republicans."
+    ],
+    "faq": [
+      {
+        "q": "What did Republican chairs say about Nvidia CEO?",
+        "a": "Two Republican committee chairmen accused Nvidia CEO Jensen Huang of willful blindness following a congressional hearing."
+      },
+      {
+        "q": "How does Trump's stance differ?",
+        "a": "President Donald Trump has stood by Huang throughout the crisis, contrasting with the Republican chairs' criticism."
+      }
+    ],
+    "keywords": [
+      "nvidia",
+      "jensen huang",
+      "congress",
+      "republican",
+      "trump"
+    ],
+    "date": "2026-12-02T02:46:49.731Z",
+    "updated": "2026-12-02T02:46:49.731Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/nvidia-chief-accused-of-willful-blindness-after-us-congress-grilling/article71767697.ece",
+      "title": "Nvidia chief accused of ‘willful blindness’ after U.S. Congress grilling",
+      "published": "2026-12-02T02:39:15.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "e195e0a611",
     "slug": "sbi-careers-apply-online-30-11-2026-to-20-12-2026",
     "kind": "notice",

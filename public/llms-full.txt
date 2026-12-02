@@ -1,5 +1,17 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Republican chairs criticize Nvidia CEO after Congress hearing
+URL: https://news.thunderstudy.online/news/republican-chairs-criticize-nvidia-ceo-after-congress-hearing/
+Published: 2026-12-02T02:46:49.731Z
+Topic: World
+Quick answer: Two Republican committee chairmen accused Nvidia CEO Jensen Huang of willful blindness following a congressional grilling. Their criticism contrasts with President Donald Trump, who has continued to support Huang throughout the situation.
+Key points:
+- Republican chairs accuse Nvidia CEO of willful blindness
+- Criticism follows congressional hearing
+- Trump maintains support for Huang
+- Chairs' stance differs from president's position
+Original source: The Hindu - https://www.thehindu.com/news/international/nvidia-chief-accused-of-willful-blindness-after-us-congress-grilling/article71767697.ece
+
 ## SBI Careers: APPLY ONLINE (30.11.2026 TO 20.12.2026)
 URL: https://news.thunderstudy.online/study/sbi-careers-apply-online-30-11-2026-to-20-12-2026/
 Published: 2026-12-01T05:34:39.327Z
@@ -668,14 +680,3 @@ Key points:
 - Hundreds of young birds rescued
 - Foie gras under animal welfare scrutiny
 Original source: BBC News - https://www.bbc.co.uk/news/articles/cq4gn0dg9194o?at_medium=RSS&at_campaign=rss
-
-## Study Briefing: 4 exam and job updates for 20 November 2026
-URL: https://news.thunderstudy.online/study/study-briefing-20-november-2026/
-Published: 2026-11-20T04:22:31.221Z
-Topic: Study Briefing
-Quick answer: Exam and job updates on 20 November 2026: IBPS: Indian Bank Engagement of Apprentices Registration From 05-Nov-2026; SBI Careers: APPLY ONLINE (19.11.2026 TO 03.12.2026); SBI Careers: DEPUTY CTO (ENTERPRISE ARCHITECTURE)- INTERVIEW SCHEDULE; UP assistant teacher recruitment exam to proceed as scheduled.
-Key points:
-- IBPS: Indian Bank Engagement of Apprentices Registration From 05-Nov-2026
-- SBI Careers: APPLY ONLINE (19.11.2026 TO 03.12.2026)
-- SBI Careers: DEPUTY CTO (ENTERPRISE ARCHITECTURE)- INTERVIEW SCHEDULE
-- UP assistant teacher recruitment exam to proceed as scheduled

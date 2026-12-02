@@ -9,6 +9,25 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/news/republican-chairs-criticize-nvidia-ceo-after-congress-hearing/",
+      "url": "https://news.thunderstudy.online/news/republican-chairs-criticize-nvidia-ceo-after-congress-hearing/",
+      "title": "Republican chairs criticize Nvidia CEO after Congress hearing",
+      "summary": "Two Republican committee chairs accused Nvidia's chief of willful blindness, differing from President Trump's continued support for Huang.",
+      "content_text": "Two Republican committee chairmen accused Nvidia CEO Jensen Huang of willful blindness following a congressional grilling. Their criticism contrasts with President Donald Trump, who has continued to support Huang throughout the situation.\n- Republican chairs accuse Nvidia CEO of willful blindness\n- Criticism follows congressional hearing\n- Trump maintains support for Huang\n- Chairs' stance differs from president's position",
+      "date_published": "2026-12-02T02:46:49.731Z",
+      "date_modified": "2026-12-02T02:46:49.731Z",
+      "tags": [
+        "World",
+        "nvidia",
+        "jensen huang",
+        "congress",
+        "republican",
+        "trump"
+      ],
+      "image": "https://news.thunderstudy.online/og/republican-chairs-criticize-nvidia-ceo-after-congress-hearing.png",
+      "external_url": "https://www.thehindu.com/news/international/nvidia-chief-accused-of-willful-blindness-after-us-congress-grilling/article71767697.ece"
+    },
+    {
       "id": "https://news.thunderstudy.online/study/sbi-careers-apply-online-30-11-2026-to-20-12-2026/",
       "url": "https://news.thunderstudy.online/study/sbi-careers-apply-online-30-11-2026-to-20-12-2026/",
       "title": "SBI Careers: APPLY ONLINE (30.11.2026 TO 20.12.2026)",
@@ -724,25 +743,6 @@
         "top stories"
       ],
       "image": "https://news.thunderstudy.online/og/daily-briefing-24-november-2026.png"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/sp-congress-begin-seat-sharing-talks-for-uttar-pradesh-polls/",
-      "url": "https://news.thunderstudy.online/news/sp-congress-begin-seat-sharing-talks-for-uttar-pradesh-polls/",
-      "title": "SP, Congress begin seat-sharing talks for Uttar Pradesh polls",
-      "summary": "Samajwadi Party and Congress hold initial seat-sharing meeting in Delhi for upcoming Uttar Pradesh elections, with further talks scheduled.",
-      "content_text": "Samajwadi Party and Congress leaders met at Congress MP Pramod Tiwari's Delhi residence for about 20 minutes to discuss seat-sharing arrangements for the Uttar Pradesh elections. The parties plan to meet again on November 24 to continue negotiations.\n- SP and Congress held first seat-sharing meeting in Delhi\n- Meeting at Pramod Tiwari's residence lasted 20 minutes\n- Parties likely to meet again November 24\n- Talks concern Uttar Pradesh election seat allocation",
-      "date_published": "2026-11-24T01:43:00.030Z",
-      "date_modified": "2026-11-24T01:43:00.030Z",
-      "tags": [
-        "India",
-        "uttar pradesh elections",
-        "seat sharing",
-        "samajwadi party",
-        "congress",
-        "opposition alliance"
-      ],
-      "image": "https://news.thunderstudy.online/og/sp-congress-begin-seat-sharing-talks-for-uttar-pradesh-polls.png",
-      "external_url": "https://www.thehindu.com/news/national/uttar-pradesh/congress-sp-seat-sharing-discussions-to-continue-on-november-24/article71734959.ece"
     }
   ]
 }

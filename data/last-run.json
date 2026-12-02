@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-01T05:38:29.506Z",
-  "section": "study",
-  "sectionName": "Study News",
-  "time": "9:00 AM IST",
+  "at": "2026-12-02T02:54:15.154Z",
+  "section": "news",
+  "sectionName": "News",
+  "time": "6:00 AM IST",
   "added": 1,
-  "sectionUrl": "https://news.thunderstudy.online/study/",
+  "sectionUrl": "https://news.thunderstudy.online/",
   "briefingUrl": null,
   "items": [
     {
-      "title": "SBI Careers: APPLY ONLINE (30.11.2026 TO 20.12.2026)",
-      "url": "https://news.thunderstudy.online/study/sbi-careers-apply-online-30-11-2026-to-20-12-2026/",
-      "category": "Banking",
-      "official": true
+      "title": "Republican chairs criticize Nvidia CEO after Congress hearing",
+      "url": "https://news.thunderstudy.online/news/republican-chairs-criticize-nvidia-ceo-after-congress-hearing/",
+      "category": "World",
+      "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/sbi-careers-apply-online-30-11-2026-to-20-12-2026/",
+    "https://news.thunderstudy.online/news/republican-chairs-criticize-nvidia-ceo-after-congress-hearing/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",
