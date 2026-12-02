@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-02T02:54:15.154Z",
-  "section": "news",
-  "sectionName": "News",
-  "time": "6:00 AM IST",
+  "at": "2026-12-02T05:40:40.872Z",
+  "section": "study",
+  "sectionName": "Study News",
+  "time": "9:00 AM IST",
   "added": 1,
-  "sectionUrl": "https://news.thunderstudy.online/",
+  "sectionUrl": "https://news.thunderstudy.online/study/",
   "briefingUrl": null,
   "items": [
     {
-      "title": "Republican chairs criticize Nvidia CEO after Congress hearing",
-      "url": "https://news.thunderstudy.online/news/republican-chairs-criticize-nvidia-ceo-after-congress-hearing/",
-      "category": "World",
-      "official": false
+      "title": "IBPS: Link for Selecting Examination Centre for Direct Recruitment of Server…",
+      "url": "https://news.thunderstudy.online/study/ibps-link-for-selecting-examination-centre-for-direct-recruitment-of/",
+      "category": "Banking",
+      "official": true
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/news/republican-chairs-criticize-nvidia-ceo-after-congress-hearing/",
+    "https://news.thunderstudy.online/study/ibps-link-for-selecting-examination-centre-for-direct-recruitment-of/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",
