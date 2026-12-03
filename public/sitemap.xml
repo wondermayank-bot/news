@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://news.thunderstudy.online/</loc><lastmod>2026-12-02T02:46:49.731Z</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://news.thunderstudy.online/</loc><lastmod>2026-12-03T02:58:55.323Z</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
   <url><loc>https://news.thunderstudy.online/study/</loc><lastmod>2026-12-02T05:35:45.420Z</lastmod><changefreq>hourly</changefreq><priority>0.9</priority></url>
   <url><loc>https://news.thunderstudy.online/category/india/</loc><lastmod>2026-11-30T01:49:48.592Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/world/</loc><lastmod>2026-12-02T02:46:49.731Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://news.thunderstudy.online/category/business/</loc><lastmod>2026-11-29T01:47:11.963Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://news.thunderstudy.online/category/business/</loc><lastmod>2026-12-03T02:58:55.323Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/technology/</loc><lastmod>2026-11-30T01:52:48.592Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/science/</loc><lastmod>2026-11-29T01:45:11.963Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/sports/</loc><lastmod>2026-11-26T01:50:09.500Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -17,13 +17,14 @@
   <url><loc>https://news.thunderstudy.online/category/mp/</loc><lastmod>2026-11-17T04:21:31.161Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/more/</loc><lastmod>2026-11-26T04:32:20.358Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/study-briefing/</loc><lastmod>2026-11-29T04:27:04.135Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://news.thunderstudy.online/archive/</loc><lastmod>2026-12-02T05:35:45.420Z</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://news.thunderstudy.online/about/</loc><lastmod>2026-12-02T05:35:45.420Z</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://news.thunderstudy.online/contact/</loc><lastmod>2026-12-02T05:35:45.420Z</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://news.thunderstudy.online/privacy/</loc><lastmod>2026-12-02T05:35:45.420Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://news.thunderstudy.online/terms/</loc><lastmod>2026-12-02T05:35:45.420Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://news.thunderstudy.online/disclaimer/</loc><lastmod>2026-12-02T05:35:45.420Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://news.thunderstudy.online/corrections/</loc><lastmod>2026-12-02T05:35:45.420Z</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://news.thunderstudy.online/archive/</loc><lastmod>2026-12-03T02:58:55.323Z</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://news.thunderstudy.online/about/</loc><lastmod>2026-12-03T02:58:55.323Z</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://news.thunderstudy.online/contact/</loc><lastmod>2026-12-03T02:58:55.323Z</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://news.thunderstudy.online/privacy/</loc><lastmod>2026-12-03T02:58:55.323Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://news.thunderstudy.online/terms/</loc><lastmod>2026-12-03T02:58:55.323Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://news.thunderstudy.online/disclaimer/</loc><lastmod>2026-12-03T02:58:55.323Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://news.thunderstudy.online/corrections/</loc><lastmod>2026-12-03T02:58:55.323Z</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://news.thunderstudy.online/news/nvidia-counsel-testifies-on-huang-affair-security-probe/</loc><lastmod>2026-12-03T02:58:55.323Z</lastmod><changefreq>never</changefreq><priority>0.7</priority><image:image><image:loc>https://news.thunderstudy.online/og/nvidia-counsel-testifies-on-huang-affair-security-probe.png</image:loc><image:title>Nvidia counsel testifies on Huang affair security probe</image:title></image:image></url>
   <url><loc>https://news.thunderstudy.online/study/ibps-link-for-selecting-examination-centre-for-direct-recruitment-of/</loc><lastmod>2026-12-02T05:35:45.420Z</lastmod><changefreq>never</changefreq><priority>0.7</priority><image:image><image:loc>https://news.thunderstudy.online/og/ibps-link-for-selecting-examination-centre-for-direct-recruitment-of.png</image:loc><image:title>IBPS: Link for Selecting Examination Centre for Direct Recruitment of Server…</image:title></image:image></url>
   <url><loc>https://news.thunderstudy.online/news/republican-chairs-criticize-nvidia-ceo-after-congress-hearing/</loc><lastmod>2026-12-02T02:46:49.731Z</lastmod><changefreq>never</changefreq><priority>0.7</priority><image:image><image:loc>https://news.thunderstudy.online/og/republican-chairs-criticize-nvidia-ceo-after-congress-hearing.png</image:loc><image:title>Republican chairs criticize Nvidia CEO after Congress hearing</image:title></image:image></url>
   <url><loc>https://news.thunderstudy.online/study/sbi-careers-apply-online-30-11-2026-to-20-12-2026/</loc><lastmod>2026-12-01T05:34:39.327Z</lastmod><changefreq>never</changefreq><priority>0.7</priority><image:image><image:loc>https://news.thunderstudy.online/og/sbi-careers-apply-online-30-11-2026-to-20-12-2026.png</image:loc><image:title>SBI Careers: APPLY ONLINE (30.11.2026 TO 20.12.2026)</image:title></image:image></url>

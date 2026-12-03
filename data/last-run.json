@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-02T05:40:40.872Z",
-  "section": "study",
-  "sectionName": "Study News",
-  "time": "9:00 AM IST",
+  "at": "2026-12-03T03:08:25.699Z",
+  "section": "news",
+  "sectionName": "News",
+  "time": "6:00 AM IST",
   "added": 1,
-  "sectionUrl": "https://news.thunderstudy.online/study/",
+  "sectionUrl": "https://news.thunderstudy.online/",
   "briefingUrl": null,
   "items": [
     {
-      "title": "IBPS: Link for Selecting Examination Centre for Direct Recruitment of Server…",
-      "url": "https://news.thunderstudy.online/study/ibps-link-for-selecting-examination-centre-for-direct-recruitment-of/",
-      "category": "Banking",
-      "official": true
+      "title": "Nvidia counsel testifies on Huang affair security probe",
+      "url": "https://news.thunderstudy.online/news/nvidia-counsel-testifies-on-huang-affair-security-probe/",
+      "category": "Business",
+      "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/ibps-link-for-selecting-examination-centre-for-direct-recruitment-of/",
+    "https://news.thunderstudy.online/news/nvidia-counsel-testifies-on-huang-affair-security-probe/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",

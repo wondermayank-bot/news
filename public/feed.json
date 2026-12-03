@@ -9,6 +9,26 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/news/nvidia-counsel-testifies-on-huang-affair-security-probe/",
+      "url": "https://news.thunderstudy.online/news/nvidia-counsel-testifies-on-huang-affair-security-probe/",
+      "title": "Nvidia counsel testifies on Huang affair security probe",
+      "summary": "Nvidia general counsel Tim Teter appeared before House committees in a closed-door session examining national security concerns linked to CEO Jensen Huang's…",
+      "content_text": "Nvidia's general counsel Tim Teter testified behind closed doors to House committees investigating potential national security risks stemming from CEO Jensen Huang's affair with a businesswoman. Representative Meeks disclosed that a person described as a Chinese spy had sought employment from Huang.\n- Tim Teter testified in closed-door House interview\n- Probe examines national security risks from Huang affair\n- Rep Meeks revealed alleged Chinese spy sought job from Huang\n- Session lasted a full day",
+      "date_published": "2026-12-03T02:58:55.323Z",
+      "date_modified": "2026-12-03T02:58:55.323Z",
+      "tags": [
+        "Business",
+        "nvidia",
+        "tim teter",
+        "jensen huang",
+        "congress",
+        "national security",
+        "house committees"
+      ],
+      "image": "https://news.thunderstudy.online/og/nvidia-counsel-testifies-on-huang-affair-security-probe.png",
+      "external_url": "https://www.livemint.com/companies/news/chinese-spy-asked-jensen-huang-for-job-what-nvidias-tim-teter-told-us-lawmakers-during-testimony-rep-meeks-reveals-11796265184602.html"
+    },
+    {
       "id": "https://news.thunderstudy.online/study/ibps-link-for-selecting-examination-centre-for-direct-recruitment-of/",
       "url": "https://news.thunderstudy.online/study/ibps-link-for-selecting-examination-centre-for-direct-recruitment-of/",
       "title": "IBPS: Link for Selecting Examination Centre for Direct Recruitment of Server…",
@@ -724,26 +744,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/ugc-net-2026-exam-city-slip-release-postponed.png",
       "external_url": "https://www.hindustantimes.com/education/competitive-exams/ugc-net-exam-city-slip-2026-release-date-postponed-check-new-date-here-101795492507724.html"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/maharashtra-cm-meets-nilekani-somanath-on-exam-reforms/",
-      "url": "https://news.thunderstudy.online/study/maharashtra-cm-meets-nilekani-somanath-on-exam-reforms/",
-      "title": "Maharashtra CM meets Nilekani, Somanath on exam reforms",
-      "summary": "Maharashtra Chief Minister Devendra Fadnavis held discussions with Nandan Nilekani and S Somanath regarding examination system reforms and security measures.",
-      "content_text": "Maharashtra Chief Minister Devendra Fadnavis met with Nandan Nilekani and former ISRO chief S Somanath to discuss examination reforms and security. Prime Minister Narendra Modi emphasized the need for a reliable and transparent examination system with increased technology use, and said a task force would submit a report on the…\n- CM Fadnavis met Nilekani and Somanath on exam reforms\n- PM Modi stressed reliable, transparent exam system\n- Task force to submit report on examination changes\n- Greater technology use planned for examinations",
-      "date_published": "2026-11-24T04:23:15.983Z",
-      "date_modified": "2026-11-24T04:23:15.983Z",
-      "tags": [
-        "More Exams",
-        "maharashtra",
-        "examination reforms",
-        "fadnavis",
-        "nandan nilekani",
-        "s somanath",
-        "pm modi"
-      ],
-      "image": "https://news.thunderstudy.online/og/maharashtra-cm-meets-nilekani-somanath-on-exam-reforms.png",
-      "external_url": "https://www.hindustantimes.com/education/news/maharashtra-cm-fadnavis-meets-nandan-nilekani-s-somanath-over-examination-reforms-and-security-101795491023746.html"
     }
   ]
 }

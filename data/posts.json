@@ -1,5 +1,57 @@
 [
   {
+    "id": "63f5d71011",
+    "slug": "nvidia-counsel-testifies-on-huang-affair-security-probe",
+    "kind": "news",
+    "category": "business",
+    "title": "Nvidia counsel testifies on Huang affair security probe",
+    "description": "Nvidia general counsel Tim Teter appeared before House committees in a closed-door session examining national security concerns linked to CEO Jensen Huang's…",
+    "quick": "Nvidia's general counsel Tim Teter testified behind closed doors to House committees investigating potential national security risks stemming from CEO Jensen Huang's affair with a businesswoman. Representative Meeks disclosed that a person described as a Chinese spy had sought employment from Huang.",
+    "points": [
+      "Tim Teter testified in closed-door House interview",
+      "Probe examines national security risks from Huang affair",
+      "Rep Meeks revealed alleged Chinese spy sought job from Huang",
+      "Session lasted a full day"
+    ],
+    "body": [
+      "Nvidia general counsel Tim Teter spent a day testifying behind closed doors to House committees. The panels are investigating whether the personal relationship between CEO Jensen Huang and a businesswoman creates national security vulnerabilities.",
+      "Representative Meeks disclosed during the proceedings that an individual described as a Chinese spy had approached Huang seeking employment. The testimony forms part of a broader congressional examination of foreign influence risks tied to leading U.S. technology firms."
+    ],
+    "faq": [
+      {
+        "q": "Who testified before Congress about Nvidia?",
+        "a": "Nvidia general counsel Tim Teter testified in a closed-door session with House committees."
+      },
+      {
+        "q": "What is the congressional probe examining?",
+        "a": "The probe examines potential national security risks linked to CEO Jensen Huang's affair with a businesswoman."
+      },
+      {
+        "q": "What did Representative Meeks reveal?",
+        "a": "Meeks stated that a person described as a Chinese spy had asked Jensen Huang for a job."
+      }
+    ],
+    "keywords": [
+      "nvidia",
+      "tim teter",
+      "jensen huang",
+      "congress",
+      "national security",
+      "house committees"
+    ],
+    "date": "2026-12-03T02:58:55.323Z",
+    "updated": "2026-12-03T02:58:55.323Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "Mint",
+      "url": "https://www.livemint.com/companies/news/chinese-spy-asked-jensen-huang-for-job-what-nvidias-tim-teter-told-us-lawmakers-during-testimony-rep-meeks-reveals-11796265184602.html",
+      "title": "'Chinese spy' asked Jensen Huang for job: What Nvidia's Tim Teter told US lawmakers during testimony — Rep Meeks reveals",
+      "published": "2026-12-03T02:40:41.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "41ca588d6e",
     "slug": "ibps-link-for-selecting-examination-centre-for-direct-recruitment-of",
     "kind": "notice",
