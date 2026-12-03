@@ -1,5 +1,38 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Study Briefing: 2 exam and job updates for 3 December 2026
+URL: https://news.thunderstudy.online/study/study-briefing-3-december-2026/
+Published: 2026-12-03T05:45:30.095Z
+Topic: Study Briefing
+Quick answer: Exam and job updates on 3 December 2026: IBPS: PSB Lateral Recruitment of Specialist Officers Registration From…; RBI allots ₹88,150 crore in overnight variable rate repo auction.
+Key points:
+- IBPS: PSB Lateral Recruitment of Specialist Officers Registration From…
+- RBI allots ₹88,150 crore in overnight variable rate repo auction
+
+## IBPS: PSB Lateral Recruitment of Specialist Officers Registration From…
+URL: https://news.thunderstudy.online/study/ibps-psb-lateral-recruitment-of-specialist-officers-registration-from/
+Published: 2026-12-03T05:45:29.095Z
+Topic: Banking
+Quick answer: IBPS has posted a new official notice titled "PSB Lateral Recruitment of Specialist Officers Registration From 01-Dec-2026". This page links to the official source so you can read the full details.
+Key points:
+- Issued by: IBPS
+- Notice title: PSB Lateral Recruitment of Specialist Officers Registration From 01-Dec-2026
+- Always confirm dates, eligibility and fees on the official website.
+Original source: IBPS - https://ibpsreg.ibps.in/psbltoct26/
+
+## RBI allots ₹88,150 crore in overnight variable rate repo auction
+URL: https://news.thunderstudy.online/study/rbi-allots-88-150-crore-in-overnight-variable-rate-repo-auction/
+Published: 2026-12-03T05:42:29.095Z
+Topic: Banking
+Quick answer: The Reserve Bank of India held an overnight variable rate repo auction on December 3, 2026, for a 1-day tenor. It had notified ₹1,00,000 crore, received bids worth ₹88,150 crore and allotted the full ₹88,150 crore. The cut-off rate was 5.51% and the weighted average rate 5.52%.
+Key points:
+- Notified amount for the 1-day auction was ₹1,00,000 crore.
+- Bids received totalled ₹88,150 crore, which was below the notified amount.
+- The entire ₹88,150 crore of bids was allotted.
+- Cut-off rate stood at 5.51% and weighted average rate at 5.52%.
+- No partial allotment applied at the cut-off rate.
+Original source: RBI - https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64109
+
 ## Nvidia counsel testifies on Huang affair security probe
 URL: https://news.thunderstudy.online/news/nvidia-counsel-testifies-on-huang-affair-security-probe/
 Published: 2026-12-03T02:58:55.323Z
@@ -645,36 +678,3 @@ Quick answer: Exam and job updates on 21 November 2026: IBPS: Result Status of O
 Key points:
 - IBPS: Result Status of Online Main Examination for CRP-PO/MTs-XVI
 - Class 12 student Sarthak Sidhant on TIME100 Next India 2026 list
-
-## IBPS: Result Status of Online Main Examination for CRP-PO/MTs-XVI
-URL: https://news.thunderstudy.online/study/ibps-result-status-of-online-main-examination-for-crp-po-mts-xvi/
-Published: 2026-11-21T04:19:36.178Z
-Topic: Banking
-Quick answer: IBPS has posted a new official notice titled "Result Status of Online Main Examination for CRP-PO/MTs-XVI". This page links to the official source so you can read the full details.
-Key points:
-- Issued by: IBPS
-- Notice title: Result Status of Online Main Examination for CRP-PO/MTs-XVI
-- Always confirm dates, eligibility and fees on the official website.
-Original source: IBPS - http://ibpsreg.ibps.in/crppoxvijun26/fresta_nov26/login.php?appid=faa539a0e8fbd226743a6f2df8768c59
-
-## Class 12 student Sarthak Sidhant on TIME100 Next India 2026 list
-URL: https://news.thunderstudy.online/study/class-12-student-sarthak-sidhant-on-time100-next-india-2026-list/
-Published: 2026-11-21T04:15:36.178Z
-Topic: CBSE
-Quick answer: Sarthak Sidhant, a Class 12 student, has been named to TIME100 Next India 2026 in the Advocates category. He looked into CBSE's tender process after the board faced criticism over its On-Screen Marking system, which drew complaints of grading errors and technical glitches. He began his inquiry after being unhappy with his own…
-Key points:
-- Sarthak Sidhant is a Class 12 student named to TIME100 Next India 2026.
-- He is listed in the Advocates category of the TIME100 Next India 2026 list.
-- He investigated CBSE's tender process during the On-Screen Marking controversy.
-- CBSE's OSM system drew complaints of grading errors and technical glitches.
-- He started looking into the matter after being dissatisfied with his own result.
-Original source: Times Now - https://www.timesnownews.com/education/how-18-year-old-sarthak-sidhants-cbse-research-earned-him-time100-recognition-article-156541677
-
-## Daily Briefing: 2 stories to know on 21 November 2026
-URL: https://news.thunderstudy.online/news/daily-briefing-21-november-2026/
-Published: 2026-11-21T01:43:37.853Z
-Topic: Daily Briefing
-Quick answer: Top stories on 21 November 2026: Fined $811m, migrant bail scammers kept operating; Fire kills birds at major US foie gras farm.
-Key points:
-- Fined $811m, migrant bail scammers kept operating
-- Fire kills birds at major US foie gras farm

@@ -1,21 +1,28 @@
 {
-  "at": "2026-12-03T03:08:25.699Z",
-  "section": "news",
-  "sectionName": "News",
-  "time": "6:00 AM IST",
-  "added": 1,
-  "sectionUrl": "https://news.thunderstudy.online/",
-  "briefingUrl": null,
+  "at": "2026-12-03T05:49:55.019Z",
+  "section": "study",
+  "sectionName": "Study News",
+  "time": "9:00 AM IST",
+  "added": 2,
+  "sectionUrl": "https://news.thunderstudy.online/study/",
+  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-3-december-2026/",
   "items": [
     {
-      "title": "Nvidia counsel testifies on Huang affair security probe",
-      "url": "https://news.thunderstudy.online/news/nvidia-counsel-testifies-on-huang-affair-security-probe/",
-      "category": "Business",
+      "title": "IBPS: PSB Lateral Recruitment of Specialist Officers Registration From…",
+      "url": "https://news.thunderstudy.online/study/ibps-psb-lateral-recruitment-of-specialist-officers-registration-from/",
+      "category": "Banking",
+      "official": true
+    },
+    {
+      "title": "RBI allots ₹88,150 crore in overnight variable rate repo auction",
+      "url": "https://news.thunderstudy.online/study/rbi-allots-88-150-crore-in-overnight-variable-rate-repo-auction/",
+      "category": "Banking",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/news/nvidia-counsel-testifies-on-huang-affair-security-probe/",
+    "https://news.thunderstudy.online/study/ibps-psb-lateral-recruitment-of-specialist-officers-registration-from/",
+    "https://news.thunderstudy.online/study/rbi-allots-88-150-crore-in-overnight-variable-rate-repo-auction/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",
