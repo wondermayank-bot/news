@@ -1,5 +1,153 @@
 [
   {
+    "id": "briefing-news-2026-12-04",
+    "slug": "daily-briefing-4-december-2026",
+    "kind": "briefing",
+    "category": "briefing",
+    "title": "Daily Briefing: 2 stories to know on 4 December 2026",
+    "description": "Your 4 December 2026 news briefing: JSW Group chairman Sajjan Jindal aims to build homegrown car brand; Ex-Nasa contractor accused of stealing moon rover…",
+    "quick": "Top stories on 4 December 2026: JSW Group chairman Sajjan Jindal aims to build homegrown car brand; Ex-Nasa contractor accused of stealing moon rover wheel.",
+    "points": [
+      "JSW Group chairman Sajjan Jindal aims to build homegrown car brand",
+      "Ex-Nasa contractor accused of stealing moon rover wheel"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "jsw-group-chairman-sajjan-jindal-aims-to-build-homegrown-car-brand",
+        "title": "JSW Group chairman Sajjan Jindal aims to build homegrown car brand",
+        "description": "JSW Group chairman Sajjan Jindal reveals plans to enter car manufacturing after acquiring stake in MG Motor India, inspired by Tesla and Chinese EV makers.",
+        "category": "business"
+      },
+      {
+        "slug": "ex-nasa-contractor-accused-of-stealing-moon-rover-wheel",
+        "title": "Ex-Nasa contractor accused of stealing moon rover wheel",
+        "description": "A former Nasa contractor could face ten years in prison after trying to sell a moon rover wheel on Facebook for $2,000, a report says.",
+        "category": "science"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top news stories on 4 December 2026?",
+        "a": "The top stories on 4 December 2026 are: JSW Group chairman Sajjan Jindal aims to build homegrown car brand; Ex-Nasa contractor accused of stealing moon rover wheel."
+      },
+      {
+        "q": "When is the daily briefing published?",
+        "a": "The ThunderStudy News daily briefing is published every morning at 6:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "daily news briefing",
+      "today headlines",
+      "india news today",
+      "top stories"
+    ],
+    "date": "2026-12-04T02:48:36.238Z",
+    "updated": "2026-12-04T02:48:36.238Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "d42496916d",
+    "slug": "jsw-group-chairman-sajjan-jindal-aims-to-build-homegrown-car-brand",
+    "kind": "news",
+    "category": "business",
+    "title": "JSW Group chairman Sajjan Jindal aims to build homegrown car brand",
+    "description": "JSW Group chairman Sajjan Jindal reveals plans to enter car manufacturing after acquiring stake in MG Motor India, inspired by Tesla and Chinese EV makers.",
+    "quick": "JSW Group chairman Sajjan Jindal said in a Mint interview he wants to replicate his steel success in the automotive sector. After acquiring a stake in MG Motor India, he plans to build a trusted homegrown car brand, drawing inspiration from Tesla and Chinese electric vehicle manufacturers.",
+    "points": [
+      "Jindal wants to replicate steel success in cars",
+      "Acquired stake in MG Motor India",
+      "Inspired by Tesla and Chinese EV makers",
+      "Aims to create trusted homegrown brand"
+    ],
+    "body": [
+      "JSW Group chairman Sajjan Jindal told Mint he is pursuing a long-held ambition to enter car manufacturing. He said he wants to achieve in the automotive sector what he accomplished in steel.",
+      "Jindal revealed the plan follows JSW's acquisition of a stake in MG Motor India. He cited Tesla and China's electric vehicle makers as inspiration for building a trusted homegrown brand."
+    ],
+    "faq": [
+      {
+        "q": "What is Sajjan Jindal's new business ambition?",
+        "a": "He wants to build cars and create a trusted homegrown automotive brand."
+      },
+      {
+        "q": "What inspired Jindal to enter car manufacturing?",
+        "a": "He was inspired by Tesla and China's electric vehicle makers."
+      }
+    ],
+    "keywords": [
+      "sajjan jindal",
+      "jsw group",
+      "mg motor india",
+      "electric vehicles",
+      "automotive industry"
+    ],
+    "date": "2026-12-04T02:47:35.238Z",
+    "updated": "2026-12-04T02:47:35.238Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "Mint",
+      "url": "https://www.livemint.com/companies/mint-interview-sajjan-jindal-s-3-billion-jsw-mg-11796305416362.html",
+      "title": "‘What I did in steel, I want to do in cars,’ says Sajjan Jindal",
+      "published": "2026-12-04T02:30:26.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "cc3a450c55",
+    "slug": "ex-nasa-contractor-accused-of-stealing-moon-rover-wheel",
+    "kind": "news",
+    "category": "science",
+    "title": "Ex-Nasa contractor accused of stealing moon rover wheel",
+    "description": "A former Nasa contractor could face ten years in prison after trying to sell a moon rover wheel on Facebook for $2,000, a report says.",
+    "quick": "A former contractor for Nasa is accused of taking a wheel from a moon rover and putting it up for sale on Facebook for $2,000. According to the BBC, the person could be sentenced to as long as ten years in prison over the attempt to sell the item online.",
+    "points": [
+      "The person involved previously worked as a contractor for Nasa.",
+      "A moon rover wheel was taken and offered for sale on Facebook.",
+      "The asking price for the wheel was $2,000.",
+      "The former contractor could face up to ten years in prison."
+    ],
+    "body": [
+      "A person who once worked as a contractor for Nasa is accused of taking a wheel belonging to a moon rover and trying to sell it online. The item was listed on Facebook with an asking price of $2,000, according to the BBC.",
+      "The case could carry a prison term of as long as ten years for the former contractor. The source did not give the person's name, the date of the alleged theft or further details about the rover the wheel came from.",
+      "The report points to the scrutiny that surrounds space hardware, which is government property and not meant to be sold by individuals."
+    ],
+    "faq": [
+      {
+        "q": "What was stolen from Nasa?",
+        "a": "A wheel from a moon rover, according to the BBC."
+      },
+      {
+        "q": "How much was the moon rover wheel being sold for?",
+        "a": "It was listed on Facebook for $2,000."
+      },
+      {
+        "q": "What punishment could the former contractor face?",
+        "a": "The source says the person could face ten years in prison."
+      }
+    ],
+    "keywords": [
+      "nasa",
+      "moon rover",
+      "facebook",
+      "theft",
+      "contractor"
+    ],
+    "date": "2026-12-04T02:45:35.238Z",
+    "updated": "2026-12-04T02:45:35.238Z",
+    "readMins": 1,
+    "model": "particle-ai/particle-1:free",
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o?at_medium=RSS&at_campaign=rss",
+      "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
+      "published": "2026-12-04T01:41:14.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-study-2026-12-03",
     "slug": "study-briefing-3-december-2026",
     "kind": "briefing",

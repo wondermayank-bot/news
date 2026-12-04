@@ -1,28 +1,28 @@
 {
-  "at": "2026-12-03T05:49:55.019Z",
-  "section": "study",
-  "sectionName": "Study News",
-  "time": "9:00 AM IST",
+  "at": "2026-12-04T02:51:40.504Z",
+  "section": "news",
+  "sectionName": "News",
+  "time": "6:00 AM IST",
   "added": 2,
-  "sectionUrl": "https://news.thunderstudy.online/study/",
-  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-3-december-2026/",
+  "sectionUrl": "https://news.thunderstudy.online/",
+  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-4-december-2026/",
   "items": [
     {
-      "title": "IBPS: PSB Lateral Recruitment of Specialist Officers Registration From…",
-      "url": "https://news.thunderstudy.online/study/ibps-psb-lateral-recruitment-of-specialist-officers-registration-from/",
-      "category": "Banking",
-      "official": true
+      "title": "JSW Group chairman Sajjan Jindal aims to build homegrown car brand",
+      "url": "https://news.thunderstudy.online/news/jsw-group-chairman-sajjan-jindal-aims-to-build-homegrown-car-brand/",
+      "category": "Business",
+      "official": false
     },
     {
-      "title": "RBI allots ₹88,150 crore in overnight variable rate repo auction",
-      "url": "https://news.thunderstudy.online/study/rbi-allots-88-150-crore-in-overnight-variable-rate-repo-auction/",
-      "category": "Banking",
+      "title": "Ex-Nasa contractor accused of stealing moon rover wheel",
+      "url": "https://news.thunderstudy.online/news/ex-nasa-contractor-accused-of-stealing-moon-rover-wheel/",
+      "category": "Science",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/ibps-psb-lateral-recruitment-of-specialist-officers-registration-from/",
-    "https://news.thunderstudy.online/study/rbi-allots-88-150-crore-in-overnight-variable-rate-repo-auction/",
+    "https://news.thunderstudy.online/news/jsw-group-chairman-sajjan-jindal-aims-to-build-homegrown-car-brand/",
+    "https://news.thunderstudy.online/news/ex-nasa-contractor-accused-of-stealing-moon-rover-wheel/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",
