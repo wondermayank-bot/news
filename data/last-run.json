@@ -1,28 +1,21 @@
 {
-  "at": "2026-12-04T02:51:40.504Z",
-  "section": "news",
-  "sectionName": "News",
-  "time": "6:00 AM IST",
-  "added": 2,
-  "sectionUrl": "https://news.thunderstudy.online/",
-  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-4-december-2026/",
+  "at": "2026-12-04T04:50:02.826Z",
+  "section": "study",
+  "sectionName": "Study News",
+  "time": "9:00 AM IST",
+  "added": 1,
+  "sectionUrl": "https://news.thunderstudy.online/study/",
+  "briefingUrl": null,
   "items": [
     {
-      "title": "JSW Group chairman Sajjan Jindal aims to build homegrown car brand",
-      "url": "https://news.thunderstudy.online/news/jsw-group-chairman-sajjan-jindal-aims-to-build-homegrown-car-brand/",
-      "category": "Business",
-      "official": false
-    },
-    {
-      "title": "Ex-Nasa contractor accused of stealing moon rover wheel",
-      "url": "https://news.thunderstudy.online/news/ex-nasa-contractor-accused-of-stealing-moon-rover-wheel/",
-      "category": "Science",
+      "title": "HC asks UPESSC when reserved candidates shift to unreserved in asst prof exam",
+      "url": "https://news.thunderstudy.online/study/hc-asks-upessc-when-reserved-candidates-shift-to-unreserved-in-asst/",
+      "category": "SSC",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/news/jsw-group-chairman-sajjan-jindal-aims-to-build-homegrown-car-brand/",
-    "https://news.thunderstudy.online/news/ex-nasa-contractor-accused-of-stealing-moon-rover-wheel/",
+    "https://news.thunderstudy.online/study/hc-asks-upessc-when-reserved-candidates-shift-to-unreserved-in-asst/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",

@@ -1,5 +1,17 @@
 # ThunderStudy News: recent stories (full text index)
 
+## HC asks UPESSC when reserved candidates shift to unreserved in asst prof exam
+URL: https://news.thunderstudy.online/study/hc-asks-upessc-when-reserved-candidates-shift-to-unreserved-in-asst/
+Published: 2026-12-04T04:39:30.405Z
+Topic: SSC
+Quick answer: The Lucknow bench of the Allahabad High Court has asked the Uttar Pradesh Higher Education Services Commission to explain at what stage reserved-category candidates would be migrated to the unreserved category in the assistant professor examination. The court directed the commission's counsel to obtain instructions and inform…
+Key points:
+- Lucknow HC bench questioned UPESSC on category migration
+- Court seeks stage when reserved candidates move to unreserved
+- Commission counsel told to get instructions and report back
+- Matter relates to assistant professor recruitment exam
+Original source: Hindustan Times - https://www.hindustantimes.com/education/news/asst-prof-exam-when-would-reserved-candidates-be-migrated-to-unreserved-category-hc-asks-upessc-101796356532215.html
+
 ## Daily Briefing: 2 stories to know on 4 December 2026
 URL: https://news.thunderstudy.online/news/daily-briefing-4-december-2026/
 Published: 2026-12-04T02:48:36.238Z
@@ -667,15 +679,3 @@ Key points:
 - Bahrain accuses Iran of industrial site strike amid Hormuz tanker incidents
 - Paolo Bulgari, former Bvlgari chairman, dies at 89
 - BBC reports from COP31 climate summit in Antalya
-
-## Bahrain accuses Iran of industrial site strike amid Hormuz tanker incidents
-URL: https://news.thunderstudy.online/news/bahrain-accuses-iran-of-industrial-site-strike-amid-hormuz-tanker/
-Published: 2026-11-22T01:40:36.521Z
-Topic: World
-Quick answer: Bahrain has accused Iran of striking an industrial site as tankers were hit in the Strait of Hormuz. Iran's Foreign Minister Abbas Araghchi stated that discussions about the strait's opening are pointless until Iran's demands are met.
-Key points:
-- Bahrain says Iran struck an industrial site
-- Tankers hit in Strait of Hormuz
-- Iran's foreign minister ties strait access to demands
-- Abbas Araghchi calls strait talks pointless without concessions
-Original source: The Hindu - https://www.thehindu.com/news/international/bahrain-says-iran-struck-industrial-site-as-tankers-hit-in-hormuz/article71730497.ece

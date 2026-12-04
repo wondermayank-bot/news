@@ -1,5 +1,52 @@
 [
   {
+    "id": "c64663d908",
+    "slug": "hc-asks-upessc-when-reserved-candidates-shift-to-unreserved-in-asst",
+    "kind": "news",
+    "category": "ssc",
+    "title": "HC asks UPESSC when reserved candidates shift to unreserved in asst prof exam",
+    "description": "Lucknow bench directs commission to clarify stage at which reserved-category applicants would be migrated to unreserved category in assistant professor…",
+    "quick": "The Lucknow bench of the Allahabad High Court has asked the Uttar Pradesh Higher Education Services Commission to explain at what stage reserved-category candidates would be migrated to the unreserved category in the assistant professor examination. The court directed the commission's counsel to obtain instructions and inform…",
+    "points": [
+      "Lucknow HC bench questioned UPESSC on category migration",
+      "Court seeks stage when reserved candidates move to unreserved",
+      "Commission counsel told to get instructions and report back",
+      "Matter relates to assistant professor recruitment exam"
+    ],
+    "body": [
+      "The Lucknow bench of the Allahabad High Court has directed the Uttar Pradesh Higher Education Services Commission to clarify when reserved-category candidates would be migrated to the unreserved category in the assistant professor examination.",
+      "During the hearing, the court asked the commission's counsel to obtain instructions and inform it about the specific stage at which such migration would be undertaken. The commission has been asked to respond with the relevant details."
+    ],
+    "faq": [
+      {
+        "q": "What did the High Court ask UPESSC?",
+        "a": "The Lucknow bench asked at what stage reserved-category candidates would be migrated to the unreserved category in the assistant professor exam."
+      },
+      {
+        "q": "What was the court's direction to the commission?",
+        "a": "The court directed the commission's counsel to obtain instructions and inform it about the migration stage."
+      }
+    ],
+    "keywords": [
+      "upeessc",
+      "assistant professor exam",
+      "category migration",
+      "lucknow high court",
+      "reserved candidates"
+    ],
+    "date": "2026-12-04T04:39:30.405Z",
+    "updated": "2026-12-04T04:39:30.405Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/education/news/asst-prof-exam-when-would-reserved-candidates-be-migrated-to-unreserved-category-hc-asks-upessc-101796356532215.html",
+      "title": "Asst prof. exam: When would 'reserved' candidates be migrated to 'unreserved' category, HC asks UPESSC",
+      "published": "2026-12-04T03:58:51.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-news-2026-12-04",
     "slug": "daily-briefing-4-december-2026",
     "kind": "briefing",
