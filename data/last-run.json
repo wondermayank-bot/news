@@ -1,35 +1,28 @@
 {
-  "at": "2026-12-05T01:59:21.974Z",
-  "section": "news",
-  "sectionName": "News",
-  "time": "6:00 AM IST",
-  "added": 3,
-  "sectionUrl": "https://news.thunderstudy.online/",
-  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-5-december-2026/",
+  "at": "2026-12-05T04:35:51.949Z",
+  "section": "study",
+  "sectionName": "Study News",
+  "time": "9:00 AM IST",
+  "added": 2,
+  "sectionUrl": "https://news.thunderstudy.online/study/",
+  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-5-december-2026/",
   "items": [
     {
-      "title": "Nvidia misses quarterly filing deadline for first time in 20 years",
-      "url": "https://news.thunderstudy.online/news/nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years/",
-      "category": "Business",
+      "title": "IIT Guwahati placements: 850 offers from 135 firms in two days",
+      "url": "https://news.thunderstudy.online/study/iit-guwahati-placements-850-offers-from-135-firms-in-two-days/",
+      "category": "JEE",
       "official": false
     },
     {
-      "title": "India's NVS-03 satellite operationalised, restoring NavIC services",
-      "url": "https://news.thunderstudy.online/news/indias-nvs-03-satellite-operationalised-restoring-navic-services/",
-      "category": "Science",
-      "official": false
-    },
-    {
-      "title": "Gujarat doctors remove whistle from boy's windpipe",
-      "url": "https://news.thunderstudy.online/news/gujarat-doctors-remove-whistle-from-boys-windpipe/",
-      "category": "India",
+      "title": "Supreme Court to hear plea on NEET-UG qualifying marks",
+      "url": "https://news.thunderstudy.online/study/supreme-court-to-hear-plea-on-neet-ug-qualifying-marks/",
+      "category": "NEET",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/news/nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years/",
-    "https://news.thunderstudy.online/news/indias-nvs-03-satellite-operationalised-restoring-navic-services/",
-    "https://news.thunderstudy.online/news/gujarat-doctors-remove-whistle-from-boys-windpipe/",
+    "https://news.thunderstudy.online/study/iit-guwahati-placements-850-offers-from-135-firms-in-two-days/",
+    "https://news.thunderstudy.online/study/supreme-court-to-hear-plea-on-neet-ug-qualifying-marks/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",

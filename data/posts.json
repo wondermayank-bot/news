@@ -1,5 +1,159 @@
 [
   {
+    "id": "briefing-study-2026-12-05",
+    "slug": "study-briefing-5-december-2026",
+    "kind": "briefing",
+    "category": "study-briefing",
+    "title": "Study Briefing: 2 exam and job updates for 5 December 2026",
+    "description": "Your 5 December 2026 study briefing: IIT Guwahati placements: 850 offers from 135 firms in two days; Supreme Court to hear plea on NEET-UG qualifying marks.",
+    "quick": "Exam and job updates on 5 December 2026: IIT Guwahati placements: 850 offers from 135 firms in two days; Supreme Court to hear plea on NEET-UG qualifying marks.",
+    "points": [
+      "IIT Guwahati placements: 850 offers from 135 firms in two days",
+      "Supreme Court to hear plea on NEET-UG qualifying marks"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "iit-guwahati-placements-850-offers-from-135-firms-in-two-days",
+        "title": "IIT Guwahati placements: 850 offers from 135 firms in two days",
+        "description": "IIT Guwahati's 2027 placement drive recorded more than 850 offers from 135 companies in its first two days, with AI and software roles in demand.",
+        "category": "jee"
+      },
+      {
+        "slug": "supreme-court-to-hear-plea-on-neet-ug-qualifying-marks",
+        "title": "Supreme Court to hear plea on NEET-UG qualifying marks",
+        "description": "The Supreme Court will hear a plea seeking lower NEET-UG qualifying marks and more time to complete MBBS admissions for the 2026-27 session.",
+        "category": "neet"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top exam and job updates on 5 December 2026?",
+        "a": "The top exam and job updates on 5 December 2026 are: IIT Guwahati placements: 850 offers from 135 firms in two days; Supreme Court to hear plea on NEET-UG qualifying marks."
+      },
+      {
+        "q": "When is the study briefing published?",
+        "a": "The ThunderStudy News study briefing is published every morning at 9:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "study news",
+      "exam updates today",
+      "govt exam notices",
+      "study briefing"
+    ],
+    "date": "2026-12-05T04:29:46.103Z",
+    "updated": "2026-12-05T04:29:46.103Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "7600708298",
+    "slug": "iit-guwahati-placements-850-offers-from-135-firms-in-two-days",
+    "kind": "news",
+    "category": "jee",
+    "title": "IIT Guwahati placements: 850 offers from 135 firms in two days",
+    "description": "IIT Guwahati's 2027 placement drive recorded more than 850 offers from 135 companies in its first two days, with AI and software roles in demand.",
+    "quick": "IIT Guwahati's 2027 placement drive recorded more than 850 offers from 135 companies within its first two days. The institute's figures are about 10% ahead of the same period last year, and roles in artificial intelligence and software were among those in demand during the opening days of the drive.",
+    "points": [
+      "More than 850 offers were made in the first two days of IIT Guwahati's 2027 placement drive.",
+      "A total of 135 companies took part in the opening days of the drive.",
+      "The first two days were about 10% ahead of the same period last year.",
+      "AI and software roles were in demand during the drive."
+    ],
+    "body": [
+      "IIT Guwahati's placement drive for the 2027 batch recorded more than 850 offers from 135 companies in its first two days. The institute said the opening days were about 10% ahead of the same period last year.",
+      "Roles in artificial intelligence and software were in demand during the drive, according to the figures shared from the campus. The numbers cover offers made, not the final count of students who have accepted them.",
+      "The early pace matters to students preparing for campus recruitment, since the first days of a placement season often set the tone for the rounds that follow. The institute has not yet shared a full-season outlook."
+    ],
+    "faq": [
+      {
+        "q": "How many offers did IIT Guwahati's 2027 placement drive get in the first two days?",
+        "a": "More than 850 offers were made in the first two days of the drive."
+      },
+      {
+        "q": "How many companies took part in the opening days?",
+        "a": "The source reports 135 companies making offers in the first two days."
+      },
+      {
+        "q": "Which roles were in demand at IIT Guwahati placements?",
+        "a": "AI and software roles were in demand during the drive."
+      }
+    ],
+    "keywords": [
+      "iit guwahati placements",
+      "iit guwahati 2027",
+      "placement offers",
+      "campus recruitment",
+      "ai and software jobs"
+    ],
+    "date": "2026-12-05T04:28:45.103Z",
+    "updated": "2026-12-05T04:28:45.103Z",
+    "readMins": 2,
+    "model": "particle-ai/particle-1:free",
+    "source": {
+      "name": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/education/news/iit-guwahati-placement-2027-850-offers-from-135-companies-made-in-first-two-days-ai-software-roles-in-demand-101796373661080.html",
+      "title": "IIT Guwahati Placement 2027: 850 offers from 135 companies made in first two days, AI, software roles in demand",
+      "published": "2026-12-04T08:45:06.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "9bd4e25a77",
+    "slug": "supreme-court-to-hear-plea-on-neet-ug-qualifying-marks",
+    "kind": "news",
+    "category": "neet",
+    "title": "Supreme Court to hear plea on NEET-UG qualifying marks",
+    "description": "The Supreme Court will hear a plea seeking lower NEET-UG qualifying marks and more time to complete MBBS admissions for the 2026-27 session.",
+    "quick": "The Supreme Court is set to hear a plea asking for a reduction in the NEET-UG qualifying marks. The petition also seeks more time to finish MBBS admissions for the 2026-2027 academic session. The source does not give a hearing date or the name of the petitioner.",
+    "points": [
+      "Plea seeks a reduction in NEET-UG qualifying marks.",
+      "It also asks for an extension of the MBBS admission schedule.",
+      "The admissions in question are for the 2026-2027 academic session.",
+      "The Supreme Court is to hear the matter.",
+      "The source did not name the petitioner or give a hearing date."
+    ],
+    "body": [
+      "The Supreme Court is to hear a plea that seeks a reduction in the qualifying marks for NEET-UG. The petition also asks for an extension of the schedule for completing MBBS admissions for the 2026-2027 academic session.",
+      "The source does not name the petitioner, state the current qualifying marks, or give a date for the hearing. It also does not say what stage the MBBS admission process has reached.",
+      "The case is likely to be followed by NEET-UG candidates and medical colleges, since it touches both the cut-off for qualifying and the timeline for finishing admissions for the session."
+    ],
+    "faq": [
+      {
+        "q": "What is the Supreme Court plea about NEET-UG about?",
+        "a": "The plea seeks a reduction in NEET-UG qualifying marks and an extension of the schedule for completing MBBS admissions for the 2026-2027 academic session."
+      },
+      {
+        "q": "When will the Supreme Court hear the plea?",
+        "a": "The source does not give a date for the hearing."
+      },
+      {
+        "q": "Which academic session does the plea cover?",
+        "a": "The plea concerns MBBS admissions for the 2026-2027 academic session."
+      }
+    ],
+    "keywords": [
+      "neet-ug",
+      "supreme court",
+      "qualing marks",
+      "mbbs admissions",
+      "2026-2027"
+    ],
+    "date": "2026-12-05T04:27:45.103Z",
+    "updated": "2026-12-05T04:27:45.103Z",
+    "readMins": 1,
+    "model": "particle-ai/particle-1:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/supreme-court-to-hear-plea-seeking-reduction-in-neet-ug-qualifying-marks/article71776529.ece",
+      "title": "Supreme Court to hear plea seeking reduction in NEET-UG qualifying marks",
+      "published": "2026-12-04T12:40:03.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-news-2026-12-05",
     "slug": "daily-briefing-5-december-2026",
     "kind": "briefing",
