@@ -1,21 +1,35 @@
 {
-  "at": "2026-12-04T04:50:02.826Z",
-  "section": "study",
-  "sectionName": "Study News",
-  "time": "9:00 AM IST",
-  "added": 1,
-  "sectionUrl": "https://news.thunderstudy.online/study/",
-  "briefingUrl": null,
+  "at": "2026-12-05T01:59:21.974Z",
+  "section": "news",
+  "sectionName": "News",
+  "time": "6:00 AM IST",
+  "added": 3,
+  "sectionUrl": "https://news.thunderstudy.online/",
+  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-5-december-2026/",
   "items": [
     {
-      "title": "HC asks UPESSC when reserved candidates shift to unreserved in asst prof exam",
-      "url": "https://news.thunderstudy.online/study/hc-asks-upessc-when-reserved-candidates-shift-to-unreserved-in-asst/",
-      "category": "SSC",
+      "title": "Nvidia misses quarterly filing deadline for first time in 20 years",
+      "url": "https://news.thunderstudy.online/news/nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years/",
+      "category": "Business",
+      "official": false
+    },
+    {
+      "title": "India's NVS-03 satellite operationalised, restoring NavIC services",
+      "url": "https://news.thunderstudy.online/news/indias-nvs-03-satellite-operationalised-restoring-navic-services/",
+      "category": "Science",
+      "official": false
+    },
+    {
+      "title": "Gujarat doctors remove whistle from boy's windpipe",
+      "url": "https://news.thunderstudy.online/news/gujarat-doctors-remove-whistle-from-boys-windpipe/",
+      "category": "India",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/hc-asks-upessc-when-reserved-candidates-shift-to-unreserved-in-asst/",
+    "https://news.thunderstudy.online/news/nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years/",
+    "https://news.thunderstudy.online/news/indias-nvs-03-satellite-operationalised-restoring-navic-services/",
+    "https://news.thunderstudy.online/news/gujarat-doctors-remove-whistle-from-boys-windpipe/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",

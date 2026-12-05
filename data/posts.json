@@ -1,5 +1,204 @@
 [
   {
+    "id": "briefing-news-2026-12-05",
+    "slug": "daily-briefing-5-december-2026",
+    "kind": "briefing",
+    "category": "briefing",
+    "title": "Daily Briefing: 3 stories to know on 5 December 2026",
+    "description": "Your 5 December 2026 news briefing: Nvidia misses quarterly filing deadline for first time in 20 years; India's NVS-03 satellite operationalised, restoring…",
+    "quick": "Top stories on 5 December 2026: Nvidia misses quarterly filing deadline for first time in 20 years; India's NVS-03 satellite operationalised, restoring NavIC services; Gujarat doctors remove whistle from boy's windpipe.",
+    "points": [
+      "Nvidia misses quarterly filing deadline for first time in 20 years",
+      "India's NVS-03 satellite operationalised, restoring NavIC services",
+      "Gujarat doctors remove whistle from boy's windpipe"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years",
+        "title": "Nvidia misses quarterly filing deadline for first time in 20 years",
+        "description": "Nvidia failed to file its quarterly report on time for the first time in nearly two decades, with the company expecting to submit it by Wednesday.",
+        "category": "business"
+      },
+      {
+        "slug": "indias-nvs-03-satellite-operationalised-restoring-navic-services",
+        "title": "India's NVS-03 satellite operationalised, restoring NavIC services",
+        "description": "NVS-03 satellite becomes operational, restoring India's NavIC navigation constellation after atomic clock failures and NVS-02 launch issues affected services.",
+        "category": "science"
+      },
+      {
+        "slug": "gujarat-doctors-remove-whistle-from-boys-windpipe",
+        "title": "Gujarat doctors remove whistle from boy's windpipe",
+        "description": "A medical team in Gujarat successfully extracted a whistle lodged in a 7-year-old boy's windpipe after a complex procedure.",
+        "category": "india"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top news stories on 5 December 2026?",
+        "a": "The top stories on 5 December 2026 are: Nvidia misses quarterly filing deadline for first time in 20 years; India's NVS-03 satellite operationalised, restoring NavIC services; Gujarat doctors remove whistle from boy's windpipe."
+      },
+      {
+        "q": "When is the daily briefing published?",
+        "a": "The ThunderStudy News daily briefing is published every morning at 6:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "daily news briefing",
+      "today headlines",
+      "india news today",
+      "top stories"
+    ],
+    "date": "2026-12-05T01:56:13.411Z",
+    "updated": "2026-12-05T01:56:13.411Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "d8da8bf906",
+    "slug": "nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years",
+    "kind": "news",
+    "category": "business",
+    "title": "Nvidia misses quarterly filing deadline for first time in 20 years",
+    "description": "Nvidia failed to file its quarterly report on time for the first time in nearly two decades, with the company expecting to submit it by Wednesday.",
+    "quick": "Nvidia missed its quarterly filing deadline for the first time in nearly 20 years. The company stated it expects to submit the report by Wednesday, according to a Mint report published December 5, 2026.",
+    "points": [
+      "First missed quarterly filing in nearly 20 years",
+      "Company expects to submit report by Wednesday",
+      "Report published by Mint on December 5, 2026",
+      "Headline references Jensen Huang controversy"
+    ],
+    "body": [
+      "Nvidia missed its quarterly filing deadline for the first time in nearly 20 years. The company said it expects to submit the report by Wednesday.",
+      "The news was reported by Mint on December 5, 2026. The headline mentioned a controversy involving CEO Jensen Huang, though the summary provided no further details."
+    ],
+    "faq": [
+      {
+        "q": "Why did Nvidia miss its filing deadline?",
+        "a": "The source does not state a reason for the missed deadline."
+      },
+      {
+        "q": "When will Nvidia file its quarterly report?",
+        "a": "Nvidia expects to submit the report by Wednesday, according to the company statement cited in the report."
+      }
+    ],
+    "keywords": [
+      "nvidia",
+      "quarterly filing",
+      "sec filing",
+      "jensen huang",
+      "earnings report"
+    ],
+    "date": "2026-12-05T01:56:12.411Z",
+    "updated": "2026-12-05T01:56:12.411Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "Mint",
+      "url": "https://www.livemint.com/companies/news/nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years-amid-jensen-huang-controversy-what-we-know-so-far-11796433618680.html",
+      "title": "Nvidia misses quarterly filing deadline for first time in 20 years amid Jensen Huang controversy | What we know so far",
+      "published": "2026-12-05T01:42:43.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "a03266e4b9",
+    "slug": "indias-nvs-03-satellite-operationalised-restoring-navic-services",
+    "kind": "news",
+    "category": "science",
+    "title": "India's NVS-03 satellite operationalised, restoring NavIC services",
+    "description": "NVS-03 satellite becomes operational, restoring India's NavIC navigation constellation after atomic clock failures and NVS-02 launch issues affected services.",
+    "quick": "India's NVS-03 navigation satellite has been operationalised, restoring the NavIC constellation's Position, Navigation and Timing services. The constellation had been weakened by repeated atomic clock failures and the earlier failure to place NVS-02 in its intended orbit.",
+    "points": [
+      "NVS-03 satellite now operational",
+      "NavIC constellation services restored",
+      "Previous atomic clock failures weakened system",
+      "NVS-02 failed to reach intended orbit"
+    ],
+    "body": [
+      "India's NVS-03 navigation satellite has been operationalised, restoring the NavIC constellation's Position, Navigation and Timing services. The satellite's activation addresses gaps in the regional navigation system.",
+      "The NavIC constellation had been weakened by repeated atomic clock failures across its satellites. Additionally, ISRO was unable to place the earlier NVS-02 satellite into its intended orbit, further reducing capacity.",
+      "With NVS-03 now functioning, the navigation services that users rely on for positioning and timing are restored. The operationalisation marks a recovery step for India's indigenous satellite navigation system."
+    ],
+    "faq": [
+      {
+        "q": "What is NVS-03?",
+        "a": "NVS-03 is a navigation satellite that has been operationalised to restore NavIC services."
+      },
+      {
+        "q": "Why was NavIC weakened?",
+        "a": "Repeated atomic clock failures and the inability to place NVS-02 in its intended orbit weakened the NavIC constellation."
+      }
+    ],
+    "keywords": [
+      "nvs-03",
+      "navic",
+      "isro",
+      "navigation satellite",
+      "atomic clock"
+    ],
+    "date": "2026-12-05T01:54:12.411Z",
+    "updated": "2026-12-05T01:54:12.411Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece",
+      "title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
+      "published": "2026-12-04T19:20:10.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "349412554f",
+    "slug": "gujarat-doctors-remove-whistle-from-boys-windpipe",
+    "kind": "news",
+    "category": "india",
+    "title": "Gujarat doctors remove whistle from boy's windpipe",
+    "description": "A medical team in Gujarat successfully extracted a whistle lodged in a 7-year-old boy's windpipe after a complex procedure.",
+    "quick": "Doctors in Gujarat led by Dr. Mitesh Modi successfully removed a whistle from a 7-year-old boy's windpipe. The team overcame several difficulties during the complex extraction procedure.",
+    "points": [
+      "Whistle stuck in 7-year-old's windpipe",
+      "Dr. Mitesh Modi led extraction team",
+      "Procedure described as complex",
+      "Team overcame multiple difficulties",
+      "Incident occurred in Gujarat"
+    ],
+    "body": [
+      "A medical team in Gujarat successfully removed a whistle that had become lodged in a 7-year-old boy's windpipe. The procedure was carried out by Dr. Mitesh Modi and his team.",
+      "The extraction was described as complex, with the medical team overcoming several difficulties during the operation. No further details about the boy's condition or how the whistle became lodged were provided."
+    ],
+    "faq": [
+      {
+        "q": "Who performed the whistle extraction surgery?",
+        "a": "Dr. Mitesh Modi and his team performed the procedure."
+      },
+      {
+        "q": "Where did this medical procedure take place?",
+        "a": "The procedure took place in Gujarat."
+      }
+    ],
+    "keywords": [
+      "gujarat",
+      "medical procedure",
+      "windpipe",
+      "whistle",
+      "child health"
+    ],
+    "date": "2026-12-05T01:52:12.411Z",
+    "updated": "2026-12-05T01:52:12.411Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "NDTV",
+      "url": "https://www.ndtv.com/india-news/gujarat-doctors-successfully-extract-whistle-from-7-year-old-boys-windpipe-12420039#publisher=newsstand",
+      "title": "Gujarat Doctors Successfully Extract Whistle From 7-Year-Old Boy's Windpipe",
+      "published": "2026-12-05T01:25:21.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "c64663d908",
     "slug": "hc-asks-upessc-when-reserved-candidates-shift-to-unreserved-in-asst",
     "kind": "news",

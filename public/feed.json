@@ -9,6 +9,80 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/news/daily-briefing-5-december-2026/",
+      "url": "https://news.thunderstudy.online/news/daily-briefing-5-december-2026/",
+      "title": "Daily Briefing: 3 stories to know on 5 December 2026",
+      "summary": "Your 5 December 2026 news briefing: Nvidia misses quarterly filing deadline for first time in 20 years; India's NVS-03 satellite operationalised, restoring…",
+      "content_text": "Top stories on 5 December 2026: Nvidia misses quarterly filing deadline for first time in 20 years; India's NVS-03 satellite operationalised, restoring NavIC services; Gujarat doctors remove whistle from boy's windpipe.\n- Nvidia misses quarterly filing deadline for first time in 20 years\n- India's NVS-03 satellite operationalised, restoring NavIC services\n- Gujarat doctors remove whistle from boy's windpipe",
+      "date_published": "2026-12-05T01:56:13.411Z",
+      "date_modified": "2026-12-05T01:56:13.411Z",
+      "tags": [
+        "Daily Briefing",
+        "daily news briefing",
+        "today headlines",
+        "india news today",
+        "top stories"
+      ],
+      "image": "https://news.thunderstudy.online/og/daily-briefing-5-december-2026.png"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years/",
+      "url": "https://news.thunderstudy.online/news/nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years/",
+      "title": "Nvidia misses quarterly filing deadline for first time in 20 years",
+      "summary": "Nvidia failed to file its quarterly report on time for the first time in nearly two decades, with the company expecting to submit it by Wednesday.",
+      "content_text": "Nvidia missed its quarterly filing deadline for the first time in nearly 20 years. The company stated it expects to submit the report by Wednesday, according to a Mint report published December 5, 2026.\n- First missed quarterly filing in nearly 20 years\n- Company expects to submit report by Wednesday\n- Report published by Mint on December 5, 2026\n- Headline references Jensen Huang controversy",
+      "date_published": "2026-12-05T01:56:12.411Z",
+      "date_modified": "2026-12-05T01:56:12.411Z",
+      "tags": [
+        "Business",
+        "nvidia",
+        "quarterly filing",
+        "sec filing",
+        "jensen huang",
+        "earnings report"
+      ],
+      "image": "https://news.thunderstudy.online/og/nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years.png",
+      "external_url": "https://www.livemint.com/companies/news/nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years-amid-jensen-huang-controversy-what-we-know-so-far-11796433618680.html"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/indias-nvs-03-satellite-operationalised-restoring-navic-services/",
+      "url": "https://news.thunderstudy.online/news/indias-nvs-03-satellite-operationalised-restoring-navic-services/",
+      "title": "India's NVS-03 satellite operationalised, restoring NavIC services",
+      "summary": "NVS-03 satellite becomes operational, restoring India's NavIC navigation constellation after atomic clock failures and NVS-02 launch issues affected services.",
+      "content_text": "India's NVS-03 navigation satellite has been operationalised, restoring the NavIC constellation's Position, Navigation and Timing services. The constellation had been weakened by repeated atomic clock failures and the earlier failure to place NVS-02 in its intended orbit.\n- NVS-03 satellite now operational\n- NavIC constellation services restored\n- Previous atomic clock failures weakened system\n- NVS-02 failed to reach intended orbit",
+      "date_published": "2026-12-05T01:54:12.411Z",
+      "date_modified": "2026-12-05T01:54:12.411Z",
+      "tags": [
+        "Science",
+        "nvs-03",
+        "navic",
+        "isro",
+        "navigation satellite",
+        "atomic clock"
+      ],
+      "image": "https://news.thunderstudy.online/og/indias-nvs-03-satellite-operationalised-restoring-navic-services.png",
+      "external_url": "https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/gujarat-doctors-remove-whistle-from-boys-windpipe/",
+      "url": "https://news.thunderstudy.online/news/gujarat-doctors-remove-whistle-from-boys-windpipe/",
+      "title": "Gujarat doctors remove whistle from boy's windpipe",
+      "summary": "A medical team in Gujarat successfully extracted a whistle lodged in a 7-year-old boy's windpipe after a complex procedure.",
+      "content_text": "Doctors in Gujarat led by Dr. Mitesh Modi successfully removed a whistle from a 7-year-old boy's windpipe. The team overcame several difficulties during the complex extraction procedure.\n- Whistle stuck in 7-year-old's windpipe\n- Dr. Mitesh Modi led extraction team\n- Procedure described as complex\n- Team overcame multiple difficulties\n- Incident occurred in Gujarat",
+      "date_published": "2026-12-05T01:52:12.411Z",
+      "date_modified": "2026-12-05T01:52:12.411Z",
+      "tags": [
+        "India",
+        "gujarat",
+        "medical procedure",
+        "windpipe",
+        "whistle",
+        "child health"
+      ],
+      "image": "https://news.thunderstudy.online/og/gujarat-doctors-remove-whistle-from-boys-windpipe.png",
+      "external_url": "https://www.ndtv.com/india-news/gujarat-doctors-successfully-extract-whistle-from-7-year-old-boys-windpipe-12420039#publisher=newsstand"
+    },
+    {
       "id": "https://news.thunderstudy.online/study/hc-asks-upessc-when-reserved-candidates-shift-to-unreserved-in-asst/",
       "url": "https://news.thunderstudy.online/study/hc-asks-upessc-when-reserved-candidates-shift-to-unreserved-in-asst/",
       "title": "HC asks UPESSC when reserved candidates shift to unreserved in asst prof exam",
@@ -669,80 +743,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/solo-dining-framed-as-self-care-trend-in-bbc-report.png",
       "external_url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/study-briefing-26-november-2026/",
-      "url": "https://news.thunderstudy.online/study/study-briefing-26-november-2026/",
-      "title": "Study Briefing: 2 exam and job updates for 26 November 2026",
-      "summary": "Your 26 November 2026 study briefing: UGC regulations may allow cancellation of foreign campus approvals; Three-language students can continue, Supreme…",
-      "content_text": "Exam and job updates on 26 November 2026: UGC regulations may allow cancellation of foreign campus approvals; Three-language students can continue, Supreme Court says.\n- UGC regulations may allow cancellation of foreign campus approvals\n- Three-language students can continue, Supreme Court says",
-      "date_published": "2026-11-26T04:32:21.358Z",
-      "date_modified": "2026-11-26T04:32:21.358Z",
-      "tags": [
-        "Study Briefing",
-        "study news",
-        "exam updates today",
-        "govt exam notices",
-        "study briefing"
-      ],
-      "image": "https://news.thunderstudy.online/og/study-briefing-26-november-2026.png"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/ugc-regulations-may-allow-cancellation-of-foreign-campus-approvals/",
-      "url": "https://news.thunderstudy.online/study/ugc-regulations-may-allow-cancellation-of-foreign-campus-approvals/",
-      "title": "UGC regulations may allow cancellation of foreign campus approvals",
-      "summary": "University Grants Commission can revoke foreign university campus approvals for activities deemed against India's interest and impose additional conditions at…",
-      "content_text": "The University Grants Commission's regulations for foreign university campuses in India allow the commission to cancel approvals if activities are considered against the interest of India. The UGC can also impose additional conditions at any time, and the commission itself holds the authority to interpret these regulations.\n- UGC may cancel foreign campus approvals for activities against India's interest\n- UGC can impose additional conditions on foreign campuses at any time\n- The Commission itself interprets the regulations\n- Regulations apply to foreign university campuses operating in India\n- Approval cancellation is discretionary under the rules",
-      "date_published": "2026-11-26T04:32:20.358Z",
-      "date_modified": "2026-11-26T04:32:20.358Z",
-      "tags": [
-        "More Exams",
-        "ugc regulations",
-        "foreign university campuses",
-        "india education policy",
-        "approval cancellation",
-        "higher education"
-      ],
-      "image": "https://news.thunderstudy.online/og/ugc-regulations-may-allow-cancellation-of-foreign-campus-approvals.png",
-      "external_url": "https://www.thehindu.com/education/are-ugc-regulations-becoming-a-barrier-for-foreign-university-campuses-in-india/article71742739.ece"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/three-language-students-can-continue-supreme-court-says/",
-      "url": "https://news.thunderstudy.online/study/three-language-students-can-continue-supreme-court-says/",
-      "title": "Three-language students can continue, Supreme Court says",
-      "summary": "The Supreme Court has allowed students who opted for three languages to continue with them, affecting CBSE students in Classes 7, 8 and 9.",
-      "content_text": "The Supreme Court has said that students who opted for three languages can continue with them. The order concerns CBSE students in Classes 7, 8 and 9, who had been given a transitional relaxation from the Board exam in the third language when they reached Class 10.\n- Supreme Court allowed students who chose three languages to continue with them.\n- The ruling covers CBSE students in Classes 7, 8 and 9.\n- These students had a transitional relaxation from the Class 10 Board exam in the third language.",
-      "date_published": "2026-11-26T04:31:20.358Z",
-      "date_modified": "2026-11-26T04:31:20.358Z",
-      "tags": [
-        "CBSE",
-        "supreme court",
-        "three languages",
-        "cbse",
-        "class 10 board exam",
-        "students"
-      ],
-      "image": "https://news.thunderstudy.online/og/three-language-students-can-continue-supreme-court-says.png",
-      "external_url": "https://www.thehindu.com/education/students-who-opted-for-three-languages-can-continue-with-them-says-supreme-court/article71743644.ece"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/john-wright-recalls-spotting-jasprit-bumrahs-yorker-spell/",
-      "url": "https://news.thunderstudy.online/news/john-wright-recalls-spotting-jasprit-bumrahs-yorker-spell/",
-      "title": "John Wright recalls spotting Jasprit Bumrah's yorker spell",
-      "summary": "John Wright recalled spotting Jasprit Bumrah after watching an over in which the pacer bowled only yorkers and showed a bit of pace.",
-      "content_text": "John Wright has recalled how he spotted Jasprit Bumrah, saying he watched the pacer bowl an over in which every delivery was a yorker. Wright said Bumrah tried to bowl everything as yorkers and had a bit of pace.\n- John Wright recalled watching Jasprit Bumrah bowl an over of yorkers.\n- Wright said Bumrah tried to bowl everything as yorkers.\n- He added that Bumrah had a bit of pace at the time.\n- The recollection was published in The Hindu's sports section.",
-      "date_published": "2026-11-26T01:50:09.500Z",
-      "date_modified": "2026-11-26T01:50:09.500Z",
-      "tags": [
-        "Sports",
-        "john wright",
-        "jasprit bumrah",
-        "bumrah yorkers",
-        "cricket",
-        "talent spotting"
-      ],
-      "image": "https://news.thunderstudy.online/og/john-wright-recalls-spotting-jasprit-bumrahs-yorker-spell.png",
-      "external_url": "https://www.thehindu.com/sport/cricket/how-john-wright-spotted-jasprit-bumrah/article71744514.ece"
     }
   ]
 }

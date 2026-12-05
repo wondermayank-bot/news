@@ -1,5 +1,52 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Daily Briefing: 3 stories to know on 5 December 2026
+URL: https://news.thunderstudy.online/news/daily-briefing-5-december-2026/
+Published: 2026-12-05T01:56:13.411Z
+Topic: Daily Briefing
+Quick answer: Top stories on 5 December 2026: Nvidia misses quarterly filing deadline for first time in 20 years; India's NVS-03 satellite operationalised, restoring NavIC services; Gujarat doctors remove whistle from boy's windpipe.
+Key points:
+- Nvidia misses quarterly filing deadline for first time in 20 years
+- India's NVS-03 satellite operationalised, restoring NavIC services
+- Gujarat doctors remove whistle from boy's windpipe
+
+## Nvidia misses quarterly filing deadline for first time in 20 years
+URL: https://news.thunderstudy.online/news/nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years/
+Published: 2026-12-05T01:56:12.411Z
+Topic: Business
+Quick answer: Nvidia missed its quarterly filing deadline for the first time in nearly 20 years. The company stated it expects to submit the report by Wednesday, according to a Mint report published December 5, 2026.
+Key points:
+- First missed quarterly filing in nearly 20 years
+- Company expects to submit report by Wednesday
+- Report published by Mint on December 5, 2026
+- Headline references Jensen Huang controversy
+Original source: Mint - https://www.livemint.com/companies/news/nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years-amid-jensen-huang-controversy-what-we-know-so-far-11796433618680.html
+
+## India's NVS-03 satellite operationalised, restoring NavIC services
+URL: https://news.thunderstudy.online/news/indias-nvs-03-satellite-operationalised-restoring-navic-services/
+Published: 2026-12-05T01:54:12.411Z
+Topic: Science
+Quick answer: India's NVS-03 navigation satellite has been operationalised, restoring the NavIC constellation's Position, Navigation and Timing services. The constellation had been weakened by repeated atomic clock failures and the earlier failure to place NVS-02 in its intended orbit.
+Key points:
+- NVS-03 satellite now operational
+- NavIC constellation services restored
+- Previous atomic clock failures weakened system
+- NVS-02 failed to reach intended orbit
+Original source: The Hindu - https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece
+
+## Gujarat doctors remove whistle from boy's windpipe
+URL: https://news.thunderstudy.online/news/gujarat-doctors-remove-whistle-from-boys-windpipe/
+Published: 2026-12-05T01:52:12.411Z
+Topic: India
+Quick answer: Doctors in Gujarat led by Dr. Mitesh Modi successfully removed a whistle from a 7-year-old boy's windpipe. The team overcame several difficulties during the complex extraction procedure.
+Key points:
+- Whistle stuck in 7-year-old's windpipe
+- Dr. Mitesh Modi led extraction team
+- Procedure described as complex
+- Team overcame multiple difficulties
+- Incident occurred in Gujarat
+Original source: NDTV - https://www.ndtv.com/india-news/gujarat-doctors-successfully-extract-whistle-from-7-year-old-boys-windpipe-12420039#publisher=newsstand
+
 ## HC asks UPESSC when reserved candidates shift to unreserved in asst prof exam
 URL: https://news.thunderstudy.online/study/hc-asks-upessc-when-reserved-candidates-shift-to-unreserved-in-asst/
 Published: 2026-12-04T04:39:30.405Z
@@ -638,44 +685,3 @@ Key points:
 - Claims Bangladesh founded on religion, not language
 - Says Bengali-speaking Hindus face persecution due to Partition
 Original source: The Hindu - https://www.thehindu.com/news/national/west-bengal/west-bengal-bjp-president-samik-bhattacharya-calls-for-protest-over-attacks-on-hindus-in-bangladesh/article71732075.ece
-
-## Study Briefing: 2 exam and job updates for 22 November 2026
-URL: https://news.thunderstudy.online/study/study-briefing-22-november-2026/
-Published: 2026-11-22T04:22:33.660Z
-Topic: Study Briefing
-Quick answer: Exam and job updates on 22 November 2026: SBI Careers: APPLY ONLINE (20.11.2026 TO 10.12.2026); SBI Careers: DEPUTY MANAGER (AI SPECIALISTS) - INTERVIEW SCHEDULE.
-Key points:
-- SBI Careers: APPLY ONLINE (20.11.2026 TO 10.12.2026)
-- SBI Careers: DEPUTY MANAGER (AI SPECIALISTS) - INTERVIEW SCHEDULE
-
-## SBI Careers: APPLY ONLINE (20.11.2026 TO 10.12.2026)
-URL: https://news.thunderstudy.online/study/sbi-careers-apply-online-20-11-2026-to-10-12-2026/
-Published: 2026-11-22T04:22:32.660Z
-Topic: Banking
-Quick answer: SBI Careers has posted a new official notice titled "APPLY ONLINE (20.11.2026 TO 10.12.2026)". This page links to the official source so you can read the full details.
-Key points:
-- Issued by: SBI Careers
-- Notice title: APPLY ONLINE (20.11.2026 TO 10.12.2026)
-- Always confirm dates, eligibility and fees on the official website.
-Original source: SBI Careers - https://ibpsreg.ibps.in/sbifteoct26/
-
-## SBI Careers: DEPUTY MANAGER (AI SPECIALISTS) - INTERVIEW SCHEDULE
-URL: https://news.thunderstudy.online/study/sbi-careers-deputy-manager-ai-specialists-interview-schedule/
-Published: 2026-11-22T04:21:32.660Z
-Topic: Banking
-Quick answer: SBI Careers has posted a new official notice titled "DEPUTY MANAGER (AI SPECIALISTS) - INTERVIEW SCHEDULE". This page links to the official source so you can read the full details.
-Key points:
-- Issued by: SBI Careers
-- Notice title: DEPUTY MANAGER (AI SPECIALISTS) - INTERVIEW SCHEDULE
-- Always confirm dates, eligibility and fees on the official website.
-Original source: SBI Careers - https://sbi.co.in/documents/77530/57941334/18112026_SCO_11_INT_SCH.pdf/855e83b5-7c8a-3253-7996-57d3085d26e5?t=1795003900788
-
-## Daily Briefing: 3 stories to know on 22 November 2026
-URL: https://news.thunderstudy.online/news/daily-briefing-22-november-2026/
-Published: 2026-11-22T01:40:37.521Z
-Topic: Daily Briefing
-Quick answer: Top stories on 22 November 2026: Bahrain accuses Iran of industrial site strike amid Hormuz tanker incidents; Paolo Bulgari, former Bvlgari chairman, dies at 89; BBC reports from COP31 climate summit in Antalya.
-Key points:
-- Bahrain accuses Iran of industrial site strike amid Hormuz tanker incidents
-- Paolo Bulgari, former Bvlgari chairman, dies at 89
-- BBC reports from COP31 climate summit in Antalya
