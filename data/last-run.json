@@ -1,28 +1,21 @@
 {
-  "at": "2026-12-06T01:50:17.851Z",
-  "section": "news",
-  "sectionName": "News",
-  "time": "6:00 AM IST",
-  "added": 2,
-  "sectionUrl": "https://news.thunderstudy.online/",
-  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-6-december-2026/",
+  "at": "2026-12-06T04:35:26.802Z",
+  "section": "study",
+  "sectionName": "Study News",
+  "time": "9:00 AM IST",
+  "added": 1,
+  "sectionUrl": "https://news.thunderstudy.online/study/",
+  "briefingUrl": null,
   "items": [
     {
-      "title": "2026 in video games: hits, misses and hidden gems",
-      "url": "https://news.thunderstudy.online/news/2026-in-video-games-hits-misses-and-hidden-gems/",
-      "category": "Technology",
-      "official": false
-    },
-    {
-      "title": "Luigi Mangione apologizes for killing UnitedHealthcare CEO Brian Thompson",
-      "url": "https://news.thunderstudy.online/news/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo-brian/",
-      "category": "World",
+      "title": "RBI restricts Nagar Sahakari Bank Maharajganj for six months",
+      "url": "https://news.thunderstudy.online/study/rbi-restricts-nagar-sahakari-bank-maharajganj-for-six-months/",
+      "category": "Banking",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/news/2026-in-video-games-hits-misses-and-hidden-gems/",
-    "https://news.thunderstudy.online/news/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo-brian/",
+    "https://news.thunderstudy.online/study/rbi-restricts-nagar-sahakari-bank-maharajganj-for-six-months/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",

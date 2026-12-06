@@ -9,6 +9,26 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/study/rbi-restricts-nagar-sahakari-bank-maharajganj-for-six-months/",
+      "url": "https://news.thunderstudy.online/study/rbi-restricts-nagar-sahakari-bank-maharajganj-for-six-months/",
+      "title": "RBI restricts Nagar Sahakari Bank Maharajganj for six months",
+      "summary": "RBI has barred Nagar Sahakari Bank Ltd., Maharajganj, U.P., from fresh lending and deposit withdrawals from December 4, 2026, for six months.",
+      "content_text": "RBI has issued directions to Nagar Sahakari Bank Ltd., Maharajganj, U.P., effective close of business on December 4, 2026. The bank cannot grant loans, take fresh deposits or allow withdrawals without RBI approval. The directions stay in force six months. Eligible depositors can claim up to Rs 5 lakh under DICGC insurance.\n- RBI directive dated December 3, 2026, bars the bank from lending, investing or accepting fresh deposits without approval.\n- Withdrawals from savings, current and other accounts are not allowed; loans may be set off against deposits.\n- Eligible depositors can claim up to Rs 5 lakh from DICGC; 99.54% were fully covered as on November 27, 2026.\n- The bank may spend on salaries, rent and electricity bills as specified in the directions.\n- RBI said the directions are not cancellation of the bank's licence and it will keep monitoring the bank.",
+      "date_published": "2026-12-06T04:24:34.549Z",
+      "date_modified": "2026-12-06T04:24:34.549Z",
+      "tags": [
+        "Banking",
+        "rbi",
+        "nagar sahakari bank",
+        "maharajganj",
+        "deposit insurance",
+        "dicgc",
+        "banking regulation act"
+      ],
+      "image": "https://news.thunderstudy.online/og/rbi-restricts-nagar-sahakari-bank-maharajganj-for-six-months.png",
+      "external_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64130"
+    },
+    {
       "id": "https://news.thunderstudy.online/news/daily-briefing-6-december-2026/",
       "url": "https://news.thunderstudy.online/news/daily-briefing-6-december-2026/",
       "title": "Daily Briefing: 2 stories to know on 6 December 2026",
@@ -724,25 +744,6 @@
         "top stories"
       ],
       "image": "https://news.thunderstudy.online/og/daily-briefing-28-november-2026.png"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/nigerian-actor-edochies-path-from-broadcasting-to-film-fame-and-meme/",
-      "url": "https://news.thunderstudy.online/news/nigerian-actor-edochies-path-from-broadcasting-to-film-fame-and-meme/",
-      "title": "Nigerian actor Edochie's path from broadcasting to film fame and meme status",
-      "summary": "BBC profiles Nigerian actor Edochie, tracing his career from broadcasting to film stardom and internet meme popularity.",
-      "content_text": "BBC News profiles Nigerian actor Edochie, known as the \"ultimate hard man\" who became an online meme. Before achieving household-name status in Nigeria's film industry, Edochie worked in broadcasting.\n- Edochie dubbed \"ultimate hard man\" online\n- Became popular internet meme in Nigeria\n- Rose to fame in Nigerian film industry\n- Started career in broadcasting sector",
-      "date_published": "2026-11-28T01:47:43.629Z",
-      "date_modified": "2026-11-28T01:47:43.629Z",
-      "tags": [
-        "World",
-        "edochoe",
-        "nigerian actor",
-        "nollywood",
-        "internet meme",
-        "broadcasting career"
-      ],
-      "image": "https://news.thunderstudy.online/og/nigerian-actor-edochies-path-from-broadcasting-to-film-fame-and-meme.png",
-      "external_url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

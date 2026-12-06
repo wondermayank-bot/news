@@ -1,5 +1,18 @@
 # ThunderStudy News: recent stories (full text index)
 
+## RBI restricts Nagar Sahakari Bank Maharajganj for six months
+URL: https://news.thunderstudy.online/study/rbi-restricts-nagar-sahakari-bank-maharajganj-for-six-months/
+Published: 2026-12-06T04:24:34.549Z
+Topic: Banking
+Quick answer: RBI has issued directions to Nagar Sahakari Bank Ltd., Maharajganj, U.P., effective close of business on December 4, 2026. The bank cannot grant loans, take fresh deposits or allow withdrawals without RBI approval. The directions stay in force six months. Eligible depositors can claim up to Rs 5 lakh under DICGC insurance.
+Key points:
+- RBI directive dated December 3, 2026, bars the bank from lending, investing or accepting fresh deposits without approval.
+- Withdrawals from savings, current and other accounts are not allowed; loans may be set off against deposits.
+- Eligible depositors can claim up to Rs 5 lakh from DICGC; 99.54% were fully covered as on November 27, 2026.
+- The bank may spend on salaries, rent and electricity bills as specified in the directions.
+- RBI said the directions are not cancellation of the bank's licence and it will keep monitoring the bank.
+Original source: RBI - https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64130
+
 ## Daily Briefing: 2 stories to know on 6 December 2026
 URL: https://news.thunderstudy.online/news/daily-briefing-6-december-2026/
 Published: 2026-12-06T01:45:16.474Z
@@ -670,15 +683,3 @@ Quick answer: Top stories on 24 November 2026: SP, Congress begin seat-sharing t
 Key points:
 - SP, Congress begin seat-sharing talks for Uttar Pradesh polls
 - Trump orders pause on Iowa lead explosives detonation
-
-## SP, Congress begin seat-sharing talks for Uttar Pradesh polls
-URL: https://news.thunderstudy.online/news/sp-congress-begin-seat-sharing-talks-for-uttar-pradesh-polls/
-Published: 2026-11-24T01:43:00.030Z
-Topic: India
-Quick answer: Samajwadi Party and Congress leaders met at Congress MP Pramod Tiwari's Delhi residence for about 20 minutes to discuss seat-sharing arrangements for the Uttar Pradesh elections. The parties plan to meet again on November 24 to continue negotiations.
-Key points:
-- SP and Congress held first seat-sharing meeting in Delhi
-- Meeting at Pramod Tiwari's residence lasted 20 minutes
-- Parties likely to meet again November 24
-- Talks concern Uttar Pradesh election seat allocation
-Original source: The Hindu - https://www.thehindu.com/news/national/uttar-pradesh/congress-sp-seat-sharing-discussions-to-continue-on-november-24/article71734959.ece

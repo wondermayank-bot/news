@@ -1,5 +1,60 @@
 [
   {
+    "id": "7884ecdd70",
+    "slug": "rbi-restricts-nagar-sahakari-bank-maharajganj-for-six-months",
+    "kind": "news",
+    "category": "banking",
+    "title": "RBI restricts Nagar Sahakari Bank Maharajganj for six months",
+    "description": "RBI has barred Nagar Sahakari Bank Ltd., Maharajganj, U.P., from fresh lending and deposit withdrawals from December 4, 2026, for six months.",
+    "quick": "RBI has issued directions to Nagar Sahakari Bank Ltd., Maharajganj, U.P., effective close of business on December 4, 2026. The bank cannot grant loans, take fresh deposits or allow withdrawals without RBI approval. The directions stay in force six months. Eligible depositors can claim up to Rs 5 lakh under DICGC insurance.",
+    "points": [
+      "RBI directive dated December 3, 2026, bars the bank from lending, investing or accepting fresh deposits without approval.",
+      "Withdrawals from savings, current and other accounts are not allowed; loans may be set off against deposits.",
+      "Eligible depositors can claim up to Rs 5 lakh from DICGC; 99.54% were fully covered as on November 27, 2026.",
+      "The bank may spend on salaries, rent and electricity bills as specified in the directions.",
+      "RBI said the directions are not cancellation of the bank's licence and it will keep monitoring the bank."
+    ],
+    "body": [
+      "The Reserve Bank of India has issued directions to Nagar Sahakari Bank Ltd., Maharajganj, Uttar Pradesh, under Section 35A read with Section 56 of the Banking Regulation Act, 1949. The directive, dated December 3, 2026, takes effect from the close of business on December 4, 2026, and will remain in force for six months, subject to review.",
+      "Under the directions, the bank cannot grant or renew loans and advances, make investments, incur liabilities including borrowing funds or accepting fresh deposits, or disburse payments without the RBI's written approval. It also cannot sell or transfer its properties and assets except as notified. Withdrawals from savings, current and other depositor accounts are not allowed, though loans can be set off against deposits under the stated conditions. Routine spending on salaries, rent and electricity bills is permitted.",
+      "The RBI said it had engaged with the bank's board and senior management over its functioning, but the lack of concrete steps to address supervisory concerns and protect depositors led to these directions. Eligible depositors can receive deposit insurance of up to Rs 5 lakh from the DICGC after submitting willingness and verification; as on November 27, 2026, 99.54% of depositors were fully covered.",
+      "The RBI said the action should not be read as cancellation of the bank's licence. The bank will continue banking business under the restrictions until its financial position improves, and the RBI will review the position and modify the directions if needed."
+    ],
+    "faq": [
+      {
+        "q": "Can I withdraw money from Nagar Sahakari Bank Maharajganj?",
+        "a": "No. The RBI has directed the bank not to allow withdrawal of any amount from savings bank, current or any other depositor account. Loans can be set off against deposits subject to the conditions in the directions."
+      },
+      {
+        "q": "Is my deposit insured after the RBI action?",
+        "a": "Eligible depositors can receive a deposit insurance claim of up to Rs 5 lakh from the DICGC in the same capacity and right, after submitting willingness and due verification. As on November 27, 2026, 99.54% of depositors were fully covered."
+      },
+      {
+        "q": "Does this mean the bank's licence is cancelled?",
+        "a": "No. The RBI said the directions should not be construed as cancellation of the banking licence. The bank will continue banking business under the restrictions until its financial position improves."
+      }
+    ],
+    "keywords": [
+      "rbi",
+      "nagar sahakari bank",
+      "maharajganj",
+      "deposit insurance",
+      "dicgc",
+      "banking regulation act"
+    ],
+    "date": "2026-12-06T04:24:34.549Z",
+    "updated": "2026-12-06T04:24:34.549Z",
+    "readMins": 2,
+    "model": "particle-ai/particle-1:free",
+    "source": {
+      "name": "RBI",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64130",
+      "title": "Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Nagar Sahakari Bank Ltd., Maharajganj, U.P.",
+      "published": "2026-12-04T19:10:00.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-news-2026-12-06",
     "slug": "daily-briefing-6-december-2026",
     "kind": "briefing",
