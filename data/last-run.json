@@ -1,28 +1,28 @@
 {
-  "at": "2026-12-05T04:35:51.949Z",
-  "section": "study",
-  "sectionName": "Study News",
-  "time": "9:00 AM IST",
+  "at": "2026-12-06T01:50:17.851Z",
+  "section": "news",
+  "sectionName": "News",
+  "time": "6:00 AM IST",
   "added": 2,
-  "sectionUrl": "https://news.thunderstudy.online/study/",
-  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-5-december-2026/",
+  "sectionUrl": "https://news.thunderstudy.online/",
+  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-6-december-2026/",
   "items": [
     {
-      "title": "IIT Guwahati placements: 850 offers from 135 firms in two days",
-      "url": "https://news.thunderstudy.online/study/iit-guwahati-placements-850-offers-from-135-firms-in-two-days/",
-      "category": "JEE",
+      "title": "2026 in video games: hits, misses and hidden gems",
+      "url": "https://news.thunderstudy.online/news/2026-in-video-games-hits-misses-and-hidden-gems/",
+      "category": "Technology",
       "official": false
     },
     {
-      "title": "Supreme Court to hear plea on NEET-UG qualifying marks",
-      "url": "https://news.thunderstudy.online/study/supreme-court-to-hear-plea-on-neet-ug-qualifying-marks/",
-      "category": "NEET",
+      "title": "Luigi Mangione apologizes for killing UnitedHealthcare CEO Brian Thompson",
+      "url": "https://news.thunderstudy.online/news/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo-brian/",
+      "category": "World",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/iit-guwahati-placements-850-offers-from-135-firms-in-two-days/",
-    "https://news.thunderstudy.online/study/supreme-court-to-hear-plea-on-neet-ug-qualifying-marks/",
+    "https://news.thunderstudy.online/news/2026-in-video-games-hits-misses-and-hidden-gems/",
+    "https://news.thunderstudy.online/news/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo-brian/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",

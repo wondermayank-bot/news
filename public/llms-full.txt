@@ -1,5 +1,39 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Daily Briefing: 2 stories to know on 6 December 2026
+URL: https://news.thunderstudy.online/news/daily-briefing-6-december-2026/
+Published: 2026-12-06T01:45:16.474Z
+Topic: Daily Briefing
+Quick answer: Top stories on 6 December 2026: 2026 in video games: hits, misses and hidden gems; Luigi Mangione apologizes for killing UnitedHealthcare CEO Brian Thompson.
+Key points:
+- 2026 in video games: hits, misses and hidden gems
+- Luigi Mangione apologizes for killing UnitedHealthcare CEO Brian Thompson
+
+## 2026 in video games: hits, misses and hidden gems
+URL: https://news.thunderstudy.online/news/2026-in-video-games-hits-misses-and-hidden-gems/
+Published: 2026-12-06T01:45:15.474Z
+Topic: Technology
+Quick answer: A technology review published on 6 December 2026 looks back at the video games that defined the year, grouping them as hits, misses and lesser-known titles. The piece uses those games to draw wider conclusions about the state of the video game industry rather than simply ranking them.
+Key points:
+- The review was published on 6 December 2026 in a technology section.
+- It sorts the year's games into hits, misses and hidden gems.
+- The article uses these titles to comment on the wider games industry.
+- No specific game titles are named in the publisher's summary.
+Original source: BBC News - https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss
+
+## Luigi Mangione apologizes for killing UnitedHealthcare CEO Brian Thompson
+URL: https://news.thunderstudy.online/news/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo-brian/
+Published: 2026-12-06T01:41:15.474Z
+Topic: World
+Quick answer: Luigi Mangione appeared in court and admitted he traveled to New York specifically to kill UnitedHealthcare CEO Brian Thompson, shooting him from behind on a Manhattan street on December 4, 2024. Mangione stated he is not a hero and apologized for the killing.
+Key points:
+- Mangione admitted planning the killing in court
+- He traveled to New York to target Thompson
+- Thompson was shot from behind on Manhattan street
+- The shooting occurred December 4, 2024
+- Mangione apologized and denied being a hero
+Original source: The Hindu - https://www.thehindu.com/news/international/luigi-mangione-says-hes-not-a-hero-apologises-for-killing-unitedhealthcare-ceo/article71782970.ece
+
 ## Study Briefing: 2 exam and job updates for 5 December 2026
 URL: https://news.thunderstudy.online/study/study-briefing-5-december-2026/
 Published: 2026-12-05T04:29:46.103Z
@@ -648,38 +682,3 @@ Key points:
 - Parties likely to meet again November 24
 - Talks concern Uttar Pradesh election seat allocation
 Original source: The Hindu - https://www.thehindu.com/news/national/uttar-pradesh/congress-sp-seat-sharing-discussions-to-continue-on-november-24/article71734959.ece
-
-## Trump orders pause on Iowa lead explosives detonation
-URL: https://news.thunderstudy.online/news/trump-orders-pause-on-iowa-lead-explosives-detonation/
-Published: 2026-11-24T01:42:00.030Z
-Topic: World
-Quick answer: President Trump ordered the U.S. Army to pause the detonation of lead explosives in Iowa. This follows a federal appeals court lifting a previous stay that had blocked the detonation. Opponents have raised concerns about a potential toxic lead dust cloud affecting nearby communities.
-Key points:
-- Trump orders Army to pause lead explosives detonation in Iowa
-- Appeals court lifted prior stay that had blocked the detonation
-- Opponents warn of toxic lead dust cloud risk
-- Detonation involves lead-based explosives
-Original source: The Hindu - https://www.thehindu.com/news/international/trump-orders-us-army-to-pause-detonation-of-lead-explosives-in-iowa/article71737035.ece
-
-## Vinuh app offers three-minute Telugu audio lessons for Classes 8-10
-URL: https://news.thunderstudy.online/study/vinuh-app-offers-three-minute-telugu-audio-lessons-for-classes-8-10/
-Published: 2026-11-23T04:36:36.583Z
-Topic: CBSE
-Quick answer: Vinuh, a free micro-tutorial audio app, was launched at Alluri Vignana Kendram in Visakhapatnam on Sunday. It offers three-minute lessons explained in simple Telugu for students of Classes 8 to 10, and covers both regional and CBSE curricula. The app was developed by Vertical Seed Studios Pvt. Ltd.
-Key points:
-- Vinuh is a free audio app with three-minute lessons for Classes 8 to 10.
-- Lessons are explained in simple Telugu, according to the publisher.
-- It covers both regional and CBSE curricula.
-- The app was launched in Visakhapatnam on Sunday.
-- It was developed by Vertical Seed Studios Pvt. Ltd.
-Original source: The Hindu - https://www.thehindu.com/news/national/andhra-pradesh/new-app-offers-three-minute-telugu-audio-lessons-for-school-students/article71731912.ece
-
-## Daily Briefing: 3 stories to know on 23 November 2026
-URL: https://news.thunderstudy.online/news/daily-briefing-23-november-2026/
-Published: 2026-11-23T01:47:42.490Z
-Topic: Daily Briefing
-Quick answer: Top stories on 23 November 2026: Foundation Future cuts health benefits after missing payroll; India take two wickets before lunch on day five against New Zealand; West Bengal BJP chief calls for protest over attacks on Hindus in Bangladesh.
-Key points:
-- Foundation Future cuts health benefits after missing payroll
-- India take two wickets before lunch on day five against New Zealand
-- West Bengal BJP chief calls for protest over attacks on Hindus in Bangladesh

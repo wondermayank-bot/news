@@ -1,5 +1,154 @@
 [
   {
+    "id": "briefing-news-2026-12-06",
+    "slug": "daily-briefing-6-december-2026",
+    "kind": "briefing",
+    "category": "briefing",
+    "title": "Daily Briefing: 2 stories to know on 6 December 2026",
+    "description": "Your 6 December 2026 news briefing: 2026 in video games: hits, misses and hidden gems; Luigi Mangione apologizes for killing UnitedHealthcare CEO Brian…",
+    "quick": "Top stories on 6 December 2026: 2026 in video games: hits, misses and hidden gems; Luigi Mangione apologizes for killing UnitedHealthcare CEO Brian Thompson.",
+    "points": [
+      "2026 in video games: hits, misses and hidden gems",
+      "Luigi Mangione apologizes for killing UnitedHealthcare CEO Brian Thompson"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "2026-in-video-games-hits-misses-and-hidden-gems",
+        "title": "2026 in video games: hits, misses and hidden gems",
+        "description": "A year-end review of 2026's video games looks at the titles that stood out, the ones that fell short, and what they suggest about the wider industry.",
+        "category": "technology"
+      },
+      {
+        "slug": "luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo-brian",
+        "title": "Luigi Mangione apologizes for killing UnitedHealthcare CEO Brian Thompson",
+        "description": "Luigi Mangione admitted in court to traveling to New York and shooting UnitedHealthcare CEO Brian Thompson from behind on a Manhattan street in December 2024.",
+        "category": "world"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top news stories on 6 December 2026?",
+        "a": "The top stories on 6 December 2026 are: 2026 in video games: hits, misses and hidden gems; Luigi Mangione apologizes for killing UnitedHealthcare CEO Brian Thompson."
+      },
+      {
+        "q": "When is the daily briefing published?",
+        "a": "The ThunderStudy News daily briefing is published every morning at 6:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "daily news briefing",
+      "today headlines",
+      "india news today",
+      "top stories"
+    ],
+    "date": "2026-12-06T01:45:16.474Z",
+    "updated": "2026-12-06T01:45:16.474Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "4c9b07c936",
+    "slug": "2026-in-video-games-hits-misses-and-hidden-gems",
+    "kind": "news",
+    "category": "technology",
+    "title": "2026 in video games: hits, misses and hidden gems",
+    "description": "A year-end review of 2026's video games looks at the titles that stood out, the ones that fell short, and what they suggest about the wider industry.",
+    "quick": "A technology review published on 6 December 2026 looks back at the video games that defined the year, grouping them as hits, misses and lesser-known titles. The piece uses those games to draw wider conclusions about the state of the video game industry rather than simply ranking them.",
+    "points": [
+      "The review was published on 6 December 2026 in a technology section.",
+      "It sorts the year's games into hits, misses and hidden gems.",
+      "The article uses these titles to comment on the wider games industry.",
+      "No specific game titles are named in the publisher's summary."
+    ],
+    "body": [
+      "A year-end technology review published on 6 December 2026 has looked back at the video games that caught attention over the past twelve months. The article frames the year through three categories: hits, misses and hidden gems.",
+      "Beyond listing titles, the piece examines what those games say about the wider video game industry. The publisher's summary describes the selection as the games that drew its attention and the lessons they offered about the sector.",
+      "The summary does not name individual games, so the specific titles discussed are only available in the full article. Readers interested in which releases were counted as successes, failures or overlooked picks would need to consult the original piece."
+    ],
+    "faq": [
+      {
+        "q": "What is the 2026 video game review about?",
+        "a": "It looks back at the games that caught attention during 2026, grouped as hits, misses and hidden gems, and what they showed about the wider industry."
+      },
+      {
+        "q": "When was the review published?",
+        "a": "It was published on 6 December 2026."
+      },
+      {
+        "q": "Which games are named in the review?",
+        "a": "The publisher's summary does not name any specific games; the titles are discussed in the full article."
+      }
+    ],
+    "keywords": [
+      "video games 2026",
+      "games review",
+      "gaming industry",
+      "hidden gems",
+      "year in games"
+    ],
+    "date": "2026-12-06T01:45:15.474Z",
+    "updated": "2026-12-06T01:45:15.474Z",
+    "readMins": 2,
+    "model": "particle-ai/particle-1:free",
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "published": "2026-12-06T00:37:46.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "614ce03213",
+    "slug": "luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo-brian",
+    "kind": "news",
+    "category": "world",
+    "title": "Luigi Mangione apologizes for killing UnitedHealthcare CEO Brian Thompson",
+    "description": "Luigi Mangione admitted in court to traveling to New York and shooting UnitedHealthcare CEO Brian Thompson from behind on a Manhattan street in December 2024.",
+    "quick": "Luigi Mangione appeared in court and admitted he traveled to New York specifically to kill UnitedHealthcare CEO Brian Thompson, shooting him from behind on a Manhattan street on December 4, 2024. Mangione stated he is not a hero and apologized for the killing.",
+    "points": [
+      "Mangione admitted planning the killing in court",
+      "He traveled to New York to target Thompson",
+      "Thompson was shot from behind on Manhattan street",
+      "The shooting occurred December 4, 2024",
+      "Mangione apologized and denied being a hero"
+    ],
+    "body": [
+      "Luigi Mangione appeared in court this summer and admitted he came to New York with the intention of killing UnitedHealthcare CEO Brian Thompson. He acknowledged shooting Thompson from behind on a Manhattan street on December 4, 2024.",
+      "During the court proceedings, Mangione stated he is not a hero and offered an apology for the killing. The admission came months after the December 2024 shooting that drew national attention."
+    ],
+    "faq": [
+      {
+        "q": "When did Luigi Mangione kill the UnitedHealthcare CEO?",
+        "a": "Luigi Mangione shot Brian Thompson on December 4, 2024, on a Manhattan street."
+      },
+      {
+        "q": "What did Mangione say in court about the killing?",
+        "a": "Mangione admitted he traveled to New York to kill Thompson, said he is not a hero, and apologized for the shooting."
+      }
+    ],
+    "keywords": [
+      "luigi mangione",
+      "brian thompson",
+      "unitedhealthcare ceo",
+      "manhattan shooting",
+      "court admission"
+    ],
+    "date": "2026-12-06T01:41:15.474Z",
+    "updated": "2026-12-06T01:41:15.474Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/luigi-mangione-says-hes-not-a-hero-apologises-for-killing-unitedhealthcare-ceo/article71782970.ece",
+      "title": "Luigi Mangione says he’s ‘not a hero’, apologises for killing UnitedHealthcare CEO",
+      "published": "2026-12-06T01:30:52.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-study-2026-12-05",
     "slug": "study-briefing-5-december-2026",
     "kind": "briefing",
