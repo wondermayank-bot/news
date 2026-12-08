@@ -1,5 +1,52 @@
 [
   {
+    "id": "909d0feb00",
+    "slug": "neet-ss-2026-admit-cards-released-today-on-natboard-edu-in",
+    "kind": "news",
+    "category": "neet",
+    "title": "NEET SS 2026 admit cards released today on natboard.edu.in",
+    "description": "NBEMS has issued NEET SS 2026 hall tickets for download on December 7. Medical candidates can access them by logging into the official website.",
+    "quick": "The National Board of Examinations in Medical Sciences (NBEMS) released NEET SS 2026 admit cards on December 7. Candidates appearing for the super-specialty entrance exam can now download their hall tickets from natboard.edu.in after logging in with their credentials.",
+    "points": [
+      "NBEMS issued NEET SS 2026 admit cards on December 7",
+      "Hall tickets available at natboard.edu.in",
+      "Candidates must log in to download",
+      "Exam is for medical super-specialty courses"
+    ],
+    "body": [
+      "The National Board of Examinations in Medical Sciences (NBEMS) has released the NEET SS 2026 admit cards on December 7. The hall tickets are now accessible for all registered candidates.",
+      "To download the admit card, candidates need to visit the official website natboard.edu.in and log in using their credentials. The document is required for entry to the super-specialty entrance examination."
+    ],
+    "faq": [
+      {
+        "q": "When were NEET SS 2026 admit cards released?",
+        "a": "NEET SS 2026 admit cards were released on December 7 by NBEMS."
+      },
+      {
+        "q": "Where can candidates download the NEET SS 2026 hall ticket?",
+        "a": "Candidates can download the hall ticket from natboard.edu.in after logging in."
+      }
+    ],
+    "keywords": [
+      "neet ss 2026",
+      "admit card",
+      "nbe",
+      "medical entrance",
+      "natboard.edu.in"
+    ],
+    "date": "2026-12-08T04:33:34.693Z",
+    "updated": "2026-12-08T04:33:34.693Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/education/competitive-exams/neet-ss-admit-card-2026-releasing-today-at-natboard-edu-in-here-s-how-to-download-hall-tickets-101796621495775.html",
+      "title": "NEET SS Admit Card 2026 releasing today at natboard.edu.in, here’s how to download hall tickets",
+      "published": "2026-12-07T05:42:09.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "cbf04e30c1",
     "slug": "uk-plans-social-media-ban-for-under-16s-bbc-outlines-key-questions",
     "kind": "news",

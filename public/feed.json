@@ -9,6 +9,25 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/study/neet-ss-2026-admit-cards-released-today-on-natboard-edu-in/",
+      "url": "https://news.thunderstudy.online/study/neet-ss-2026-admit-cards-released-today-on-natboard-edu-in/",
+      "title": "NEET SS 2026 admit cards released today on natboard.edu.in",
+      "summary": "NBEMS has issued NEET SS 2026 hall tickets for download on December 7. Medical candidates can access them by logging into the official website.",
+      "content_text": "The National Board of Examinations in Medical Sciences (NBEMS) released NEET SS 2026 admit cards on December 7. Candidates appearing for the super-specialty entrance exam can now download their hall tickets from natboard.edu.in after logging in with their credentials.\n- NBEMS issued NEET SS 2026 admit cards on December 7\n- Hall tickets available at natboard.edu.in\n- Candidates must log in to download\n- Exam is for medical super-specialty courses",
+      "date_published": "2026-12-08T04:33:34.693Z",
+      "date_modified": "2026-12-08T04:33:34.693Z",
+      "tags": [
+        "NEET",
+        "neet ss 2026",
+        "admit card",
+        "nbe",
+        "medical entrance",
+        "natboard.edu.in"
+      ],
+      "image": "https://news.thunderstudy.online/og/neet-ss-2026-admit-cards-released-today-on-natboard-edu-in.png",
+      "external_url": "https://www.hindustantimes.com/education/competitive-exams/neet-ss-admit-card-2026-releasing-today-at-natboard-edu-in-here-s-how-to-download-hall-tickets-101796621495775.html"
+    },
+    {
       "id": "https://news.thunderstudy.online/news/uk-plans-social-media-ban-for-under-16s-bbc-outlines-key-questions/",
       "url": "https://news.thunderstudy.online/news/uk-plans-social-media-ban-for-under-16s-bbc-outlines-key-questions/",
       "title": "UK plans social media ban for under-16s, BBC outlines key questions",
@@ -726,26 +745,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/ibps-bmc-promotion-for-the-post-of-senior-inspector-licence-qualified.png",
       "external_url": "https://ibpsreg.ibps.in/bmcsioct26/"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/rbi-issues-final-rules-on-money-mule-accounts-for-banks/",
-      "url": "https://news.thunderstudy.online/study/rbi-issues-final-rules-on-money-mule-accounts-for-banks/",
-      "title": "RBI Issues Final Rules on Money Mule Accounts for Banks",
-      "summary": "RBI finalizes amendment directions requiring banks to implement SOP for temporary debit holds on suspected money mule accounts, effective July 2027.",
-      "content_text": "The Reserve Bank of India has issued final amendment directions on suspected money mule accounts to prevent cyber-enabled financial frauds. The directions establish a standard operating procedure for banks to place temporary debit holds on suspicious accounts and coordinate with law enforcement, while protecting genuine…\n- Final directions issued after stakeholder feedback on September draft\n- SOP mandates temporary debit holds on suspected money mule accounts\n- Banks must coordinate with law enforcement agencies to remove holds\n- Effective July 1, 2027, or earlier at bank's discretion\n- Applies to commercial, small finance, payments, rural, and cooperative banks",
-      "date_published": "2026-11-28T04:22:58.804Z",
-      "date_modified": "2026-11-28T04:22:58.804Z",
-      "tags": [
-        "Banking",
-        "rbi",
-        "money mule",
-        "kyc",
-        "banking regulation",
-        "cyber fraud",
-        "debit holds"
-      ],
-      "image": "https://news.thunderstudy.online/og/rbi-issues-final-rules-on-money-mule-accounts-for-banks.png",
-      "external_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062"
     }
   ]
 }
