@@ -1,5 +1,57 @@
 [
   {
+    "id": "cbf04e30c1",
+    "slug": "uk-plans-social-media-ban-for-under-16s-bbc-outlines-key-questions",
+    "kind": "news",
+    "category": "technology",
+    "title": "UK plans social media ban for under-16s, BBC outlines key questions",
+    "description": "BBC News addresses seven key questions about the UK's upcoming social media ban for children under 16, covering timing, scope, and age verification.",
+    "quick": "BBC News published an explainer answering seven key questions about the UK's planned social media ban for users under 16, including when it takes effect, which platforms are covered, and how age verification will work.",
+    "points": [
+      "UK government planning social media ban for under-16s",
+      "BBC answers seven key questions about the policy",
+      "Questions cover implementation timeline and scope",
+      "Age verification methods are addressed",
+      "Article published December 7, 2026"
+    ],
+    "body": [
+      "The UK government is moving forward with a ban on social media use for children under 16. BBC News has published an explainer addressing seven key questions about the upcoming policy.",
+      "The article covers when the ban will come into force, which platforms and services will be included, and how age verification checks will be conducted. Other questions address enforcement and potential exemptions."
+    ],
+    "faq": [
+      {
+        "q": "When will the UK social media ban for under-16s take effect?",
+        "a": "The source does not specify the exact implementation date, only that BBC addresses this question in their explainer."
+      },
+      {
+        "q": "Which social media platforms will be covered by the ban?",
+        "a": "The source indicates the BBC article covers what platforms are included, but does not list them."
+      },
+      {
+        "q": "How will age verification work for the social media ban?",
+        "a": "The source notes the BBC article addresses how age checks will work, but does not provide details on the methods."
+      }
+    ],
+    "keywords": [
+      "uk social media ban",
+      "under 16",
+      "age verification",
+      "bbc news",
+      "technology policy"
+    ],
+    "date": "2026-12-08T01:46:41.594Z",
+    "updated": "2026-12-08T01:46:41.594Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+      "title": "Seven key questions about the UK's social media ban for under-16s",
+      "published": "2026-12-07T22:30:14.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "96a6066629",
     "slug": "uppsc-recruitment-legal-row-leaves-up-job-aspirants-uncertain",
     "kind": "news",

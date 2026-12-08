@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-07T04:51:02.931Z",
-  "section": "study",
-  "sectionName": "Study News",
-  "time": "9:00 AM IST",
+  "at": "2026-12-08T01:58:39.091Z",
+  "section": "news",
+  "sectionName": "News",
+  "time": "6:00 AM IST",
   "added": 1,
-  "sectionUrl": "https://news.thunderstudy.online/study/",
+  "sectionUrl": "https://news.thunderstudy.online/",
   "briefingUrl": null,
   "items": [
     {
-      "title": "UPPSC recruitment legal row leaves UP job aspirants uncertain",
-      "url": "https://news.thunderstudy.online/study/uppsc-recruitment-legal-row-leaves-up-job-aspirants-uncertain/",
-      "category": "More Exams",
+      "title": "UK plans social media ban for under-16s, BBC outlines key questions",
+      "url": "https://news.thunderstudy.online/news/uk-plans-social-media-ban-for-under-16s-bbc-outlines-key-questions/",
+      "category": "Technology",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/uppsc-recruitment-legal-row-leaves-up-job-aspirants-uncertain/",
+    "https://news.thunderstudy.online/news/uk-plans-social-media-ban-for-under-16s-bbc-outlines-key-questions/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",

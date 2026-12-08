@@ -9,6 +9,25 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/news/uk-plans-social-media-ban-for-under-16s-bbc-outlines-key-questions/",
+      "url": "https://news.thunderstudy.online/news/uk-plans-social-media-ban-for-under-16s-bbc-outlines-key-questions/",
+      "title": "UK plans social media ban for under-16s, BBC outlines key questions",
+      "summary": "BBC News addresses seven key questions about the UK's upcoming social media ban for children under 16, covering timing, scope, and age verification.",
+      "content_text": "BBC News published an explainer answering seven key questions about the UK's planned social media ban for users under 16, including when it takes effect, which platforms are covered, and how age verification will work.\n- UK government planning social media ban for under-16s\n- BBC answers seven key questions about the policy\n- Questions cover implementation timeline and scope\n- Age verification methods are addressed\n- Article published December 7, 2026",
+      "date_published": "2026-12-08T01:46:41.594Z",
+      "date_modified": "2026-12-08T01:46:41.594Z",
+      "tags": [
+        "Technology",
+        "uk social media ban",
+        "under 16",
+        "age verification",
+        "bbc news",
+        "technology policy"
+      ],
+      "image": "https://news.thunderstudy.online/og/uk-plans-social-media-ban-for-under-16s-bbc-outlines-key-questions.png",
+      "external_url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "id": "https://news.thunderstudy.online/study/uppsc-recruitment-legal-row-leaves-up-job-aspirants-uncertain/",
       "url": "https://news.thunderstudy.online/study/uppsc-recruitment-legal-row-leaves-up-job-aspirants-uncertain/",
       "title": "UPPSC recruitment legal row leaves UP job aspirants uncertain",
@@ -727,25 +746,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/rbi-issues-final-rules-on-money-mule-accounts-for-banks.png",
       "external_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/cbse-releases-ctet-december-2026-city-intimation-slip-on-ctet-nic-in/",
-      "url": "https://news.thunderstudy.online/study/cbse-releases-ctet-december-2026-city-intimation-slip-on-ctet-nic-in/",
-      "title": "CBSE releases CTET December 2026 city intimation slip on ctet.nic.in",
-      "summary": "CBSE has released the CTET December 2026 city intimation slip on ctet.nic.in. Candidates who registered for the exam can check and download it from the…",
-      "content_text": "The Central Board of Secondary Education has released the CTET December 2026 city intimation slip on the official website, ctet.nic.in. Candidates who applied for the exam can visit the site to check and download the slip, which indicates the city where their test centre is located.\n- CBSE has published the CTET December 2026 city intimation slip.\n- The slip is available on the official CTET website, ctet.nic.in.\n- Candidates can check the site for download steps.\n- The source also points to exam dates and the admit card schedule.",
-      "date_published": "2026-11-28T04:20:58.804Z",
-      "date_modified": "2026-11-28T04:20:58.804Z",
-      "tags": [
-        "CBSE",
-        "ctet december 2026",
-        "ctet city intimation slip",
-        "ctet.nic.in",
-        "cbse ctet",
-        "ctet admit card"
-      ],
-      "image": "https://news.thunderstudy.online/og/cbse-releases-ctet-december-2026-city-intimation-slip-on-ctet-nic-in.png",
-      "external_url": "https://timesofindia.indiatimes.com/education/news/ctet-december-2026-city-intimation-slip-released-at-ctet-nic-in-direct-link-to-download-here/articleshow/136225032.cms"
     }
   ]
 }

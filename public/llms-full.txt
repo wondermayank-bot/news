@@ -1,5 +1,18 @@
 # ThunderStudy News: recent stories (full text index)
 
+## UK plans social media ban for under-16s, BBC outlines key questions
+URL: https://news.thunderstudy.online/news/uk-plans-social-media-ban-for-under-16s-bbc-outlines-key-questions/
+Published: 2026-12-08T01:46:41.594Z
+Topic: Technology
+Quick answer: BBC News published an explainer answering seven key questions about the UK's planned social media ban for users under 16, including when it takes effect, which platforms are covered, and how age verification will work.
+Key points:
+- UK government planning social media ban for under-16s
+- BBC answers seven key questions about the policy
+- Questions cover implementation timeline and scope
+- Age verification methods are addressed
+- Article published December 7, 2026
+Original source: BBC News - https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss
+
 ## UPPSC recruitment legal row leaves UP job aspirants uncertain
 URL: https://news.thunderstudy.online/study/uppsc-recruitment-legal-row-leaves-up-job-aspirants-uncertain/
 Published: 2026-12-07T04:40:45.444Z
@@ -674,15 +687,3 @@ Key points:
 - New date to be announced by NTA
 - Original release date not specified
 Original source: Hindustan Times - https://www.hindustantimes.com/education/competitive-exams/ugc-net-exam-city-slip-2026-release-date-postponed-check-new-date-here-101795492507724.html
-
-## Maharashtra CM meets Nilekani, Somanath on exam reforms
-URL: https://news.thunderstudy.online/study/maharashtra-cm-meets-nilekani-somanath-on-exam-reforms/
-Published: 2026-11-24T04:23:15.983Z
-Topic: More Exams
-Quick answer: Maharashtra Chief Minister Devendra Fadnavis met with Nandan Nilekani and former ISRO chief S Somanath to discuss examination reforms and security. Prime Minister Narendra Modi emphasized the need for a reliable and transparent examination system with increased technology use, and said a task force would submit a report on the…
-Key points:
-- CM Fadnavis met Nilekani and Somanath on exam reforms
-- PM Modi stressed reliable, transparent exam system
-- Task force to submit report on examination changes
-- Greater technology use planned for examinations
-Original source: Hindustan Times - https://www.hindustantimes.com/education/news/maharashtra-cm-fadnavis-meets-nandan-nilekani-s-somanath-over-examination-reforms-and-security-101795491023746.html
