@@ -1,5 +1,251 @@
 [
   {
+    "id": "briefing-study-2026-12-09",
+    "slug": "study-briefing-9-december-2026",
+    "kind": "briefing",
+    "category": "study-briefing",
+    "title": "Study Briefing: 4 exam and job updates for 9 December 2026",
+    "description": "Your 9 December 2026 study briefing: IBPS: Result Status of Online Main Examination for CRP-SPL-XVI; IBPS: RCF Recruitment of Various Posts Registration…",
+    "quick": "Exam and job updates on 9 December 2026: IBPS: Result Status of Online Main Examination for CRP-SPL-XVI; IBPS: RCF Recruitment of Various Posts Registration From 05-Dec-2026; IBPS: IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026; Himachal seeks Centre's aid for high-altitude hostels, KVs, RIE.",
+    "points": [
+      "IBPS: Result Status of Online Main Examination for CRP-SPL-XVI",
+      "IBPS: RCF Recruitment of Various Posts Registration From 05-Dec-2026",
+      "IBPS: IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+      "Himachal seeks Centre's aid for high-altitude hostels, KVs, RIE"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "ibps-result-status-of-online-main-examination-for-crp-spl-xvi",
+        "title": "IBPS: Result Status of Online Main Examination for CRP-SPL-XVI",
+        "description": "IBPS has published a new notice: Result Status of Online Main Examination for CRP-SPL-XVI. Check the official notice for dates, eligibility and how to apply.",
+        "category": "banking"
+      },
+      {
+        "slug": "ibps-rcf-recruitment-of-various-posts-registration-from-05-dec-2026",
+        "title": "IBPS: RCF Recruitment of Various Posts Registration From 05-Dec-2026",
+        "description": "IBPS has published a new notice: RCF Recruitment of Various Posts Registration From 05-Dec-2026. Check the official notice for dates, eligibility and how to…",
+        "category": "banking"
+      },
+      {
+        "slug": "ibps-ippb-recruitment-of-cyber-security-experts-registration-from-05",
+        "title": "IBPS: IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+        "description": "IBPS has published a new notice: IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026. Check the official notice for dates, eligibility…",
+        "category": "banking"
+      },
+      {
+        "slug": "himachal-seeks-centres-aid-for-high-altitude-hostels-kvs-rie",
+        "title": "Himachal seeks Centre's aid for high-altitude hostels, KVs, RIE",
+        "description": "Himachal Pradesh requests central funding for high-altitude sports hostels, Kendriya Vidyalayas in four district headquarters, and a Regional Institute of…",
+        "category": "more"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top exam and job updates on 9 December 2026?",
+        "a": "The top exam and job updates on 9 December 2026 are: IBPS: Result Status of Online Main Examination for CRP-SPL-XVI; IBPS: RCF Recruitment of Various Posts Registration From 05-Dec-2026; IBPS: IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026; Himachal seeks Centre's aid for high-altitude hostels, KVs, RIE."
+      },
+      {
+        "q": "When is the study briefing published?",
+        "a": "The ThunderStudy News study briefing is published every morning at 9:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "study news",
+      "exam updates today",
+      "govt exam notices",
+      "study briefing"
+    ],
+    "date": "2026-12-09T04:58:13.068Z",
+    "updated": "2026-12-09T04:58:13.068Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "4d06250f1b",
+    "slug": "ibps-result-status-of-online-main-examination-for-crp-spl-xvi",
+    "kind": "notice",
+    "category": "banking",
+    "title": "IBPS: Result Status of Online Main Examination for CRP-SPL-XVI",
+    "description": "IBPS has published a new notice: Result Status of Online Main Examination for CRP-SPL-XVI. Check the official notice for dates, eligibility and how to apply.",
+    "quick": "IBPS has posted a new official notice titled \"Result Status of Online Main Examination for CRP-SPL-XVI\". This page links to the official source so you can read the full details.",
+    "points": [
+      "Issued by: IBPS",
+      "Notice title: Result Status of Online Main Examination for CRP-SPL-XVI",
+      "Always confirm dates, eligibility and fees on the official website."
+    ],
+    "body": [
+      "IBPS has published a new update on its official website: \"Result Status of Online Main Examination for CRP-SPL-XVI\".",
+      "Candidates should open the official notice for complete details such as dates, eligibility and the application process. Exam and recruitment details can change, so check the official website regularly."
+    ],
+    "faq": [
+      {
+        "q": "Where can I read the official IBPS notice?",
+        "a": "Use the official source link on this page to open the notice on the IBPS website."
+      },
+      {
+        "q": "Who should check this IBPS notice?",
+        "a": "Students and candidates following IBPS exams or recruitment should read the notice, because it may affect dates, applications or results."
+      }
+    ],
+    "keywords": [
+      "banking",
+      "ibps",
+      "official notice",
+      "exam update"
+    ],
+    "date": "2026-12-09T04:58:12.068Z",
+    "updated": "2026-12-09T04:58:12.068Z",
+    "readMins": 1,
+    "model": "official-notice",
+    "source": {
+      "name": "IBPS",
+      "url": "http://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499",
+      "title": "Result Status of Online Main Examination for CRP-SPL-XVI",
+      "published": null,
+      "official": true
+    }
+  },
+  {
+    "id": "d3a4b070c7",
+    "slug": "ibps-rcf-recruitment-of-various-posts-registration-from-05-dec-2026",
+    "kind": "notice",
+    "category": "banking",
+    "title": "IBPS: RCF Recruitment of Various Posts Registration From 05-Dec-2026",
+    "description": "IBPS has published a new notice: RCF Recruitment of Various Posts Registration From 05-Dec-2026. Check the official notice for dates, eligibility and how to…",
+    "quick": "IBPS has posted a new official notice titled \"RCF Recruitment of Various Posts Registration From 05-Dec-2026\". This page links to the official source so you can read the full details.",
+    "points": [
+      "Issued by: IBPS",
+      "Notice title: RCF Recruitment of Various Posts Registration From 05-Dec-2026",
+      "Always confirm dates, eligibility and fees on the official website."
+    ],
+    "body": [
+      "IBPS has published a new update on its official website: \"RCF Recruitment of Various Posts Registration From 05-Dec-2026\".",
+      "Candidates should open the official notice for complete details such as dates, eligibility and the application process. Exam and recruitment details can change, so check the official website regularly."
+    ],
+    "faq": [
+      {
+        "q": "Where can I read the official IBPS notice?",
+        "a": "Use the official source link on this page to open the notice on the IBPS website."
+      },
+      {
+        "q": "Who should check this IBPS notice?",
+        "a": "Students and candidates following IBPS exams or recruitment should read the notice, because it may affect dates, applications or results."
+      }
+    ],
+    "keywords": [
+      "banking",
+      "ibps",
+      "official notice",
+      "exam update"
+    ],
+    "date": "2026-12-09T04:57:12.068Z",
+    "updated": "2026-12-09T04:57:12.068Z",
+    "readMins": 1,
+    "model": "official-notice",
+    "source": {
+      "name": "IBPS",
+      "url": "https://ibpsreg.ibps.in/rcfvpjul26/",
+      "title": "RCF Recruitment of Various Posts Registration From 05-Dec-2026",
+      "published": null,
+      "official": true
+    }
+  },
+  {
+    "id": "b2bf08c5c7",
+    "slug": "ibps-ippb-recruitment-of-cyber-security-experts-registration-from-05",
+    "kind": "notice",
+    "category": "banking",
+    "title": "IBPS: IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+    "description": "IBPS has published a new notice: IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026. Check the official notice for dates, eligibility…",
+    "quick": "IBPS has posted a new official notice titled \"IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026\". This page links to the official source so you can read the full details.",
+    "points": [
+      "Issued by: IBPS",
+      "Notice title: IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+      "Always confirm dates, eligibility and fees on the official website."
+    ],
+    "body": [
+      "IBPS has published a new update on its official website: \"IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026\".",
+      "Candidates should open the official notice for complete details such as dates, eligibility and the application process. Exam and recruitment details can change, so check the official website regularly."
+    ],
+    "faq": [
+      {
+        "q": "Where can I read the official IBPS notice?",
+        "a": "Use the official source link on this page to open the notice on the IBPS website."
+      },
+      {
+        "q": "Who should check this IBPS notice?",
+        "a": "Students and candidates following IBPS exams or recruitment should read the notice, because it may affect dates, applications or results."
+      }
+    ],
+    "keywords": [
+      "banking",
+      "ibps",
+      "official notice",
+      "exam update"
+    ],
+    "date": "2026-12-09T04:56:12.068Z",
+    "updated": "2026-12-09T04:56:12.068Z",
+    "readMins": 1,
+    "model": "official-notice",
+    "source": {
+      "name": "IBPS",
+      "url": "https://ibpsreg.ibps.in/ippbcsenov26/",
+      "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+      "published": null,
+      "official": true
+    }
+  },
+  {
+    "id": "85c47581ce",
+    "slug": "himachal-seeks-centres-aid-for-high-altitude-hostels-kvs-rie",
+    "kind": "news",
+    "category": "more",
+    "title": "Himachal seeks Centre's aid for high-altitude hostels, KVs, RIE",
+    "description": "Himachal Pradesh requests central funding for high-altitude sports hostels, Kendriya Vidyalayas in four district headquarters, and a Regional Institute of…",
+    "quick": "Himachal Pradesh's Rohit Thakur has asked the central government to fund sports and boarding hostels in high-altitude areas, establish Kendriya Vidyalayas in four district headquarters, and set up a Regional Institute of Education.",
+    "points": [
+      "Himachal requests central funding for high-altitude sports and boarding hostels.",
+      "Seeks Kendriya Vidyalayas in four district headquarters.",
+      "Asks for a Regional Institute of Education.",
+      "Request made by Rohit Thakur."
+    ],
+    "body": [
+      "Himachal Pradesh has asked the central government to fund and support sports and boarding hostels in high-altitude areas. The request also includes establishing Kendriya Vidyalayas in four district headquarters and a Regional Institute of Education.",
+      "The appeal was made by Rohit Thakur, who sought Centre's assistance for these education infrastructure projects. The initiatives aim to improve access to quality education and sports facilities in remote regions."
+    ],
+    "faq": [
+      {
+        "q": "What specific education infrastructure is Himachal requesting from the Centre?",
+        "a": "Himachal has requested funding for high-altitude sports and boarding hostels, Kendriya Vidyalayas in four district headquarters, and a Regional Institute of Education."
+      },
+      {
+        "q": "Who made the request to the central government?",
+        "a": "Rohit Thakur made the request on behalf of Himachal Pradesh."
+      }
+    ],
+    "keywords": [
+      "himachal pradesh",
+      "central funding",
+      "high-altitude hostels",
+      "kendriya vidyalayas",
+      "regional institute of education",
+      "rohit thakur"
+    ],
+    "date": "2026-12-09T04:54:12.068Z",
+    "updated": "2026-12-09T04:54:12.068Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/education/news/himachal-seeks-centres-aid-for-high-altitude-hostels-kvs-education-infrastructure-101796788514482.html",
+      "title": "Himachal seeks Centre's aid for high-altitude hostels, KVs, education infrastructure",
+      "published": "2026-12-09T03:59:02.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "909d0feb00",
     "slug": "neet-ss-2026-admit-cards-released-today-on-natboard-edu-in",
     "kind": "news",
