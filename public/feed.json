@@ -9,6 +9,25 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/news/bbc-unveils-first-look-at-donaldson-scheffler-christmas-adaptation/",
+      "url": "https://news.thunderstudy.online/news/bbc-unveils-first-look-at-donaldson-scheffler-christmas-adaptation/",
+      "title": "BBC unveils first look at Donaldson-Scheffler Christmas adaptation",
+      "summary": "BBC releases first look at animated fairy-tale comedy featuring troll, ghost and witch from Julia Donaldson and Axel Scheffler's story on Christmas Day.",
+      "content_text": "BBC Sport published a first look at an animated adaptation of a Julia Donaldson and Axel Scheffler story featuring a troll, a ghost and a witch. The fairy-tale comedy was unveiled on Christmas Day 2026 as a seasonal release.\n- First look released Christmas Day 2026\n- Based on Donaldson and Scheffler story\n- Features troll, ghost and witch characters\n- Described as fairy-tale comedy\n- Published on BBC Sport platform",
+      "date_published": "2026-12-10T02:14:06.069Z",
+      "date_modified": "2026-12-10T02:14:06.069Z",
+      "tags": [
+        "Sports",
+        "bbc",
+        "julia donaldson",
+        "axel scheffler",
+        "christmas animation",
+        "fairy tale comedy"
+      ],
+      "image": "https://news.thunderstudy.online/og/bbc-unveils-first-look-at-donaldson-scheffler-christmas-adaptation.png",
+      "external_url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC"
+    },
+    {
       "id": "https://news.thunderstudy.online/study/study-briefing-9-december-2026/",
       "url": "https://news.thunderstudy.online/study/study-briefing-9-december-2026/",
       "title": "Study Briefing: 4 exam and job updates for 9 December 2026",
@@ -727,25 +746,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/trump-backed-world-liberty-token-drops-50-overnight.png",
       "external_url": "https://www.livemint.com/companies/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-what-we-know-so-far-11795914486833.html"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/uk-pensions-and-benefits-services-remain-offline-after-cyber-incident/",
-      "url": "https://news.thunderstudy.online/news/uk-pensions-and-benefits-services-remain-offline-after-cyber-incident/",
-      "title": "UK pensions and benefits services remain offline after cyber incident",
-      "summary": "Department for Work and Pensions systems still down following cyber incident; former CTO suggests possible hack but government has not confirmed.",
-      "content_text": "UK pension and benefit services remain unavailable after a cyber incident. The former chief technology officer said the Department for Work and Pensions may have been targeted by hackers, though the government has not confirmed this.\n- Pension and benefit services still offline\n- Incident described as cyber incident\n- Former UK CTO suggests possible hack\n- Government has not confirmed hacker involvement",
-      "date_published": "2026-11-29T01:46:11.963Z",
-      "date_modified": "2026-11-29T01:46:11.963Z",
-      "tags": [
-        "Technology",
-        "uk pensions",
-        "cyber incident",
-        "dwp",
-        "benefits services",
-        "government systems"
-      ],
-      "image": "https://news.thunderstudy.online/og/uk-pensions-and-benefits-services-remain-offline-after-cyber-incident.png",
-      "external_url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

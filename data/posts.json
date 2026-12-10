@@ -1,5 +1,53 @@
 [
   {
+    "id": "1136136ee6",
+    "slug": "bbc-unveils-first-look-at-donaldson-scheffler-christmas-adaptation",
+    "kind": "news",
+    "category": "sports",
+    "title": "BBC unveils first look at Donaldson-Scheffler Christmas adaptation",
+    "description": "BBC releases first look at animated fairy-tale comedy featuring troll, ghost and witch from Julia Donaldson and Axel Scheffler's story on Christmas Day.",
+    "quick": "BBC Sport published a first look at an animated adaptation of a Julia Donaldson and Axel Scheffler story featuring a troll, a ghost and a witch. The fairy-tale comedy was unveiled on Christmas Day 2026 as a seasonal release.",
+    "points": [
+      "First look released Christmas Day 2026",
+      "Based on Donaldson and Scheffler story",
+      "Features troll, ghost and witch characters",
+      "Described as fairy-tale comedy",
+      "Published on BBC Sport platform"
+    ],
+    "body": [
+      "BBC Sport has published a first look at a new animated adaptation based on a story by children's authors Julia Donaldson and Axel Scheffler. The adaptation was unveiled on Christmas Day 2026.",
+      "The fairy-tale comedy centers on three characters: a troll, a ghost and a witch. The source describes it as a seasonal unwrap of the Donaldson-Scheffler story for Christmas Day viewing."
+    ],
+    "faq": [
+      {
+        "q": "What story is the adaptation based on?",
+        "a": "The adaptation is based on a story by Julia Donaldson and Axel Scheffler, though the specific title is not mentioned in the source."
+      },
+      {
+        "q": "When was the first look released?",
+        "a": "The first look was published on Christmas Day 2026 (2026-12-25)."
+      }
+    ],
+    "keywords": [
+      "bbc",
+      "julia donaldson",
+      "axel scheffler",
+      "christmas animation",
+      "fairy tale comedy"
+    ],
+    "date": "2026-12-10T02:14:06.069Z",
+    "updated": "2026-12-10T02:14:06.069Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC",
+      "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
+      "published": "2026-12-25T15:36:25.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-study-2026-12-09",
     "slug": "study-briefing-9-december-2026",
     "kind": "briefing",
