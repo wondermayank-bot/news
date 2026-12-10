@@ -1,5 +1,144 @@
 [
   {
+    "id": "briefing-study-2026-12-10",
+    "slug": "study-briefing-10-december-2026",
+    "kind": "briefing",
+    "category": "study-briefing",
+    "title": "Study Briefing: 2 exam and job updates for 10 December 2026",
+    "description": "Your 10 December 2026 study briefing: IBPS: DPA Recruitment of AEE and ATM Registration From 05-Dec-2026; UGC Public Notice Inviting suggestions regarding…",
+    "quick": "Exam and job updates on 10 December 2026: IBPS: DPA Recruitment of AEE and ATM Registration From 05-Dec-2026; UGC Public Notice Inviting suggestions regarding University Grants….",
+    "points": [
+      "IBPS: DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+      "UGC Public Notice Inviting suggestions regarding University Grants…"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "ibps-dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026",
+        "title": "IBPS: DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+        "description": "IBPS has published a new notice: DPA Recruitment of AEE and ATM Registration From 05-Dec-2026. Check the official notice for dates, eligibility and how to…",
+        "category": "banking"
+      },
+      {
+        "slug": "ugc-public-notice-inviting-suggestions-regarding-university-grants",
+        "title": "UGC Public Notice Inviting suggestions regarding University Grants…",
+        "description": "UGC has published a new notice: UGC Public Notice Inviting suggestions regarding University Grants Commission (Promotion of Equity in Higher Education…",
+        "category": "more"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top exam and job updates on 10 December 2026?",
+        "a": "The top exam and job updates on 10 December 2026 are: IBPS: DPA Recruitment of AEE and ATM Registration From 05-Dec-2026; UGC Public Notice Inviting suggestions regarding University Grants…."
+      },
+      {
+        "q": "When is the study briefing published?",
+        "a": "The ThunderStudy News study briefing is published every morning at 9:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "study news",
+      "exam updates today",
+      "govt exam notices",
+      "study briefing"
+    ],
+    "date": "2026-12-10T05:12:34.643Z",
+    "updated": "2026-12-10T05:12:34.643Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "d009ab7fd4",
+    "slug": "ibps-dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026",
+    "kind": "notice",
+    "category": "banking",
+    "title": "IBPS: DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+    "description": "IBPS has published a new notice: DPA Recruitment of AEE and ATM Registration From 05-Dec-2026. Check the official notice for dates, eligibility and how to…",
+    "quick": "IBPS has posted a new official notice titled \"DPA Recruitment of AEE and ATM Registration From 05-Dec-2026\". This page links to the official source so you can read the full details.",
+    "points": [
+      "Issued by: IBPS",
+      "Notice title: DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+      "Always confirm dates, eligibility and fees on the official website."
+    ],
+    "body": [
+      "IBPS has published a new update on its official website: \"DPA Recruitment of AEE and ATM Registration From 05-Dec-2026\".",
+      "Candidates should open the official notice for complete details such as dates, eligibility and the application process. Exam and recruitment details can change, so check the official website regularly."
+    ],
+    "faq": [
+      {
+        "q": "Where can I read the official IBPS notice?",
+        "a": "Use the official source link on this page to open the notice on the IBPS website."
+      },
+      {
+        "q": "Who should check this IBPS notice?",
+        "a": "Students and candidates following IBPS exams or recruitment should read the notice, because it may affect dates, applications or results."
+      }
+    ],
+    "keywords": [
+      "banking",
+      "ibps",
+      "official notice",
+      "exam update"
+    ],
+    "date": "2026-12-10T05:12:33.643Z",
+    "updated": "2026-12-10T05:12:33.643Z",
+    "readMins": 1,
+    "model": "official-notice",
+    "source": {
+      "name": "IBPS",
+      "url": "https://ibpsreg.ibps.in/dpaaaesep26/",
+      "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+      "published": null,
+      "official": true
+    }
+  },
+  {
+    "id": "bcfb663019",
+    "slug": "ugc-public-notice-inviting-suggestions-regarding-university-grants",
+    "kind": "notice",
+    "category": "more",
+    "title": "UGC Public Notice Inviting suggestions regarding University Grants…",
+    "description": "UGC has published a new notice: UGC Public Notice Inviting suggestions regarding University Grants Commission (Promotion of Equity in Higher Education…",
+    "quick": "UGC has posted a new official notice titled \"UGC Public Notice Inviting suggestions regarding University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026 |\". This page links to the official source so you can read the full details.",
+    "points": [
+      "Issued by: UGC",
+      "Notice title: UGC Public Notice Inviting suggestions regarding University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026 |",
+      "Always confirm dates, eligibility and fees on the official website."
+    ],
+    "body": [
+      "UGC has published a new update on its official website: \"UGC Public Notice Inviting suggestions regarding University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026 |\".",
+      "Candidates should open the official notice for complete details such as dates, eligibility and the application process. Exam and recruitment details can change, so check the official website regularly."
+    ],
+    "faq": [
+      {
+        "q": "Where can I read the official UGC notice?",
+        "a": "Use the official source link on this page to open the notice on the UGC website."
+      },
+      {
+        "q": "Who should check this UGC notice?",
+        "a": "Students and candidates following UGC exams or recruitment should read the notice, because it may affect dates, applications or results."
+      }
+    ],
+    "keywords": [
+      "more exams",
+      "ugc",
+      "official notice",
+      "exam update"
+    ],
+    "date": "2026-12-10T05:11:33.643Z",
+    "updated": "2026-12-10T05:11:33.643Z",
+    "readMins": 1,
+    "model": "official-notice",
+    "source": {
+      "name": "UGC",
+      "url": "https://www.ugc.gov.in/pdfnews/2883876_Public-Notice-Equity.pdf",
+      "title": "UGC Public Notice Inviting suggestions regarding University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026 |",
+      "published": null,
+      "official": true
+    }
+  },
+  {
     "id": "1136136ee6",
     "slug": "bbc-unveils-first-look-at-donaldson-scheffler-christmas-adaptation",
     "kind": "news",

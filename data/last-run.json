@@ -1,21 +1,28 @@
 {
-  "at": "2026-12-10T02:21:49.996Z",
-  "section": "news",
-  "sectionName": "News",
-  "time": "6:00 AM IST",
-  "added": 1,
-  "sectionUrl": "https://news.thunderstudy.online/",
-  "briefingUrl": null,
+  "at": "2026-12-10T05:16:27.955Z",
+  "section": "study",
+  "sectionName": "Study News",
+  "time": "9:00 AM IST",
+  "added": 2,
+  "sectionUrl": "https://news.thunderstudy.online/study/",
+  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-10-december-2026/",
   "items": [
     {
-      "title": "BBC unveils first look at Donaldson-Scheffler Christmas adaptation",
-      "url": "https://news.thunderstudy.online/news/bbc-unveils-first-look-at-donaldson-scheffler-christmas-adaptation/",
-      "category": "Sports",
-      "official": false
+      "title": "IBPS: DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+      "url": "https://news.thunderstudy.online/study/ibps-dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026/",
+      "category": "Banking",
+      "official": true
+    },
+    {
+      "title": "UGC Public Notice Inviting suggestions regarding University Grants…",
+      "url": "https://news.thunderstudy.online/study/ugc-public-notice-inviting-suggestions-regarding-university-grants/",
+      "category": "More Exams",
+      "official": true
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/news/bbc-unveils-first-look-at-donaldson-scheffler-christmas-adaptation/",
+    "https://news.thunderstudy.online/study/ibps-dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026/",
+    "https://news.thunderstudy.online/study/ugc-public-notice-inviting-suggestions-regarding-university-grants/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",
