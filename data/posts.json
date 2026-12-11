@@ -1,5 +1,152 @@
 [
   {
+    "id": "briefing-news-2026-12-11",
+    "slug": "daily-briefing-11-december-2026",
+    "kind": "briefing",
+    "category": "briefing",
+    "title": "Daily Briefing: 2 stories to know on 11 December 2026",
+    "description": "Your 11 December 2026 news briefing: Nvidia to retain ownership of AI systems sold to foreign cloud firms; Uzbek Sindarov, 21, crowned 19th World Chess…",
+    "quick": "Top stories on 11 December 2026: Nvidia to retain ownership of AI systems sold to foreign cloud firms; Uzbek Sindarov, 21, crowned 19th World Chess Champion.",
+    "points": [
+      "Nvidia to retain ownership of AI systems sold to foreign cloud firms",
+      "Uzbek Sindarov, 21, crowned 19th World Chess Champion"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "nvidia-to-retain-ownership-of-ai-systems-sold-to-foreign-cloud-firms",
+        "title": "Nvidia to retain ownership of AI systems sold to foreign cloud firms",
+        "description": "Nvidia CEO Jensen Huang tells US lawmakers the company will keep ownership of AI computers sold overseas and inspect their use, affecting cloud providers.",
+        "category": "business"
+      },
+      {
+        "slug": "uzbek-sindarov-21-crowned-19th-world-chess-champion",
+        "title": "Uzbek Sindarov, 21, crowned 19th World Chess Champion",
+        "description": "Uzbek grandmaster Javokhir Sindarov defeats Gukesh to become the 19th World Chess Champion in the youngest-ever title match.",
+        "category": "sports"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top news stories on 11 December 2026?",
+        "a": "The top stories on 11 December 2026 are: Nvidia to retain ownership of AI systems sold to foreign cloud firms; Uzbek Sindarov, 21, crowned 19th World Chess Champion."
+      },
+      {
+        "q": "When is the daily briefing published?",
+        "a": "The ThunderStudy News daily briefing is published every morning at 6:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "daily news briefing",
+      "today headlines",
+      "india news today",
+      "top stories"
+    ],
+    "date": "2026-12-11T02:12:14.844Z",
+    "updated": "2026-12-11T02:12:14.844Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "9ead8f2246",
+    "slug": "nvidia-to-retain-ownership-of-ai-systems-sold-to-foreign-cloud-firms",
+    "kind": "news",
+    "category": "business",
+    "title": "Nvidia to retain ownership of AI systems sold to foreign cloud firms",
+    "description": "Nvidia CEO Jensen Huang tells US lawmakers the company will keep ownership of AI computers sold overseas and inspect their use, affecting cloud providers.",
+    "quick": "Nvidia CEO Jensen Huang informed US lawmakers that the company will retain ownership of AI computers provided to overseas cloud companies and conduct physical inspections to verify their location and usage, tightening control over its hardware deployment abroad.",
+    "points": [
+      "Nvidia keeps ownership of AI systems sold to foreign cloud firms",
+      "Physical inspections will verify hardware location and usage",
+      "CEO Jensen Huang announced policy to US lawmakers",
+      "Move tightens control over overseas chip deployment"
+    ],
+    "body": [
+      "Nvidia will retain ownership of the AI computers it provides to cloud companies outside the United States. CEO Jensen Huang disclosed this policy shift during testimony to US lawmakers.",
+      "The company also plans to conduct physical inspections of the hardware to confirm where the systems are located and how they are being used. Huang presented these measures as part of Nvidia's approach to managing its advanced chips abroad.",
+      "The changes give Nvidia more direct oversight of its most powerful processors after they leave its factories. Overseas cloud operators that rely on Nvidia hardware will need to accommodate the new ownership and inspection requirements."
+    ],
+    "faq": [
+      {
+        "q": "What did Jensen Huang tell US lawmakers about Nvidia's AI chips?",
+        "a": "Nvidia will retain ownership of computers provided to overseas cloud companies and conduct physical inspections to verify their location and use."
+      },
+      {
+        "q": "Why is Nvidia changing its policy on overseas hardware?",
+        "a": "The source does not state a reason for the policy change."
+      }
+    ],
+    "keywords": [
+      "nvidia",
+      "ai chips",
+      "jensen huang",
+      "cloud computing",
+      "export controls",
+      "hardware ownership"
+    ],
+    "date": "2026-12-11T02:12:13.844Z",
+    "updated": "2026-12-11T02:12:13.844Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "Mint",
+      "url": "https://www.livemint.com/companies/news/jensen-huang-plans-to-tighten-nvidias-grip-on-ai-chips-what-changes-and-why-indias-yotta-neysa-could-face-hurdles-11796952882533.html",
+      "title": "Jensen Huang plans to tighten Nvidia's grip on AI chips: What changes and why India's Yotta, Neysa could face hurdles",
+      "published": "2026-12-11T02:04:36.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "0902e05d4f",
+    "slug": "uzbek-sindarov-21-crowned-19th-world-chess-champion",
+    "kind": "news",
+    "category": "sports",
+    "title": "Uzbek Sindarov, 21, crowned 19th World Chess Champion",
+    "description": "Uzbek grandmaster Javokhir Sindarov defeats Gukesh to become the 19th World Chess Champion in the youngest-ever title match.",
+    "quick": "Uzbek grandmaster Javokhir Sindarov, aged 21, won the World Chess Championship on December 11, 2026, ending Gukesh's reign. The match was the youngest-ever contest for the title, and Sindarov secured victory with one game remaining.",
+    "points": [
+      "Sindarov becomes 19th World Chess Champion",
+      "Uzbek player is 21 years old",
+      "Ends Gukesh's championship reign",
+      "Youngest-ever world title match",
+      "Won with a game to spare"
+    ],
+    "body": [
+      "Uzbek grandmaster Javokhir Sindarov, 21, was crowned the 19th World Chess Champion on December 11, 2026, after defeating reigning champion Gukesh. The contest marked the youngest-ever battle for the world title.",
+      "Sindarov clinched the championship with one game remaining in the match, completing the formalities early. His victory ends Gukesh's period as world champion."
+    ],
+    "faq": [
+      {
+        "q": "Who is the new World Chess Champion?",
+        "a": "Uzbek grandmaster Javokhir Sindarov, aged 21, became the 19th World Chess Champion on December 11, 2026."
+      },
+      {
+        "q": "Whose reign did Sindarov end?",
+        "a": "Sindarov ended Gukesh's reign as World Chess Champion."
+      }
+    ],
+    "keywords": [
+      "chess",
+      "world championship",
+      "sindarov",
+      "gukesh",
+      "uzbekistan",
+      "sports"
+    ],
+    "date": "2026-12-11T02:09:13.844Z",
+    "updated": "2026-12-11T02:09:13.844Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/sport/sindarov-the-new-monarch-on-the-chess-throne/article71801495.ece",
+      "title": "Sindarov — the new monarch on the chess throne",
+      "published": "2026-12-11T01:49:48.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-study-2026-12-10",
     "slug": "study-briefing-10-december-2026",
     "kind": "briefing",

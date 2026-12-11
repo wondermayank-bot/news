@@ -9,6 +9,63 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/news/daily-briefing-11-december-2026/",
+      "url": "https://news.thunderstudy.online/news/daily-briefing-11-december-2026/",
+      "title": "Daily Briefing: 2 stories to know on 11 December 2026",
+      "summary": "Your 11 December 2026 news briefing: Nvidia to retain ownership of AI systems sold to foreign cloud firms; Uzbek Sindarov, 21, crowned 19th World Chess…",
+      "content_text": "Top stories on 11 December 2026: Nvidia to retain ownership of AI systems sold to foreign cloud firms; Uzbek Sindarov, 21, crowned 19th World Chess Champion.\n- Nvidia to retain ownership of AI systems sold to foreign cloud firms\n- Uzbek Sindarov, 21, crowned 19th World Chess Champion",
+      "date_published": "2026-12-11T02:12:14.844Z",
+      "date_modified": "2026-12-11T02:12:14.844Z",
+      "tags": [
+        "Daily Briefing",
+        "daily news briefing",
+        "today headlines",
+        "india news today",
+        "top stories"
+      ],
+      "image": "https://news.thunderstudy.online/og/daily-briefing-11-december-2026.png"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/nvidia-to-retain-ownership-of-ai-systems-sold-to-foreign-cloud-firms/",
+      "url": "https://news.thunderstudy.online/news/nvidia-to-retain-ownership-of-ai-systems-sold-to-foreign-cloud-firms/",
+      "title": "Nvidia to retain ownership of AI systems sold to foreign cloud firms",
+      "summary": "Nvidia CEO Jensen Huang tells US lawmakers the company will keep ownership of AI computers sold overseas and inspect their use, affecting cloud providers.",
+      "content_text": "Nvidia CEO Jensen Huang informed US lawmakers that the company will retain ownership of AI computers provided to overseas cloud companies and conduct physical inspections to verify their location and usage, tightening control over its hardware deployment abroad.\n- Nvidia keeps ownership of AI systems sold to foreign cloud firms\n- Physical inspections will verify hardware location and usage\n- CEO Jensen Huang announced policy to US lawmakers\n- Move tightens control over overseas chip deployment",
+      "date_published": "2026-12-11T02:12:13.844Z",
+      "date_modified": "2026-12-11T02:12:13.844Z",
+      "tags": [
+        "Business",
+        "nvidia",
+        "ai chips",
+        "jensen huang",
+        "cloud computing",
+        "export controls",
+        "hardware ownership"
+      ],
+      "image": "https://news.thunderstudy.online/og/nvidia-to-retain-ownership-of-ai-systems-sold-to-foreign-cloud-firms.png",
+      "external_url": "https://www.livemint.com/companies/news/jensen-huang-plans-to-tighten-nvidias-grip-on-ai-chips-what-changes-and-why-indias-yotta-neysa-could-face-hurdles-11796952882533.html"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/uzbek-sindarov-21-crowned-19th-world-chess-champion/",
+      "url": "https://news.thunderstudy.online/news/uzbek-sindarov-21-crowned-19th-world-chess-champion/",
+      "title": "Uzbek Sindarov, 21, crowned 19th World Chess Champion",
+      "summary": "Uzbek grandmaster Javokhir Sindarov defeats Gukesh to become the 19th World Chess Champion in the youngest-ever title match.",
+      "content_text": "Uzbek grandmaster Javokhir Sindarov, aged 21, won the World Chess Championship on December 11, 2026, ending Gukesh's reign. The match was the youngest-ever contest for the title, and Sindarov secured victory with one game remaining.\n- Sindarov becomes 19th World Chess Champion\n- Uzbek player is 21 years old\n- Ends Gukesh's championship reign\n- Youngest-ever world title match\n- Won with a game to spare",
+      "date_published": "2026-12-11T02:09:13.844Z",
+      "date_modified": "2026-12-11T02:09:13.844Z",
+      "tags": [
+        "Sports",
+        "chess",
+        "world championship",
+        "sindarov",
+        "gukesh",
+        "uzbekistan",
+        "sports"
+      ],
+      "image": "https://news.thunderstudy.online/og/uzbek-sindarov-21-crowned-19th-world-chess-champion.png",
+      "external_url": "https://www.thehindu.com/sport/sindarov-the-new-monarch-on-the-chess-throne/article71801495.ece"
+    },
+    {
       "id": "https://news.thunderstudy.online/study/study-briefing-10-december-2026/",
       "url": "https://news.thunderstudy.online/study/study-briefing-10-december-2026/",
       "title": "Study Briefing: 2 exam and job updates for 10 December 2026",
@@ -690,60 +747,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/special-parliament-session-on-delimitation-amendment-bill-likely-today.png",
       "external_url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/saudi-coalition-and-houthis-exchange-strikes-after-warnings/",
-      "url": "https://news.thunderstudy.online/news/saudi-coalition-and-houthis-exchange-strikes-after-warnings/",
-      "title": "Saudi coalition and Houthis exchange strikes after warnings",
-      "summary": "Houthi attacks on Saudi ports and military sites prompt coalition retaliation on Yemen's Ras Isa port, escalating regional tensions after evacuation warnings.",
-      "content_text": "The Houthis said they targeted the port in Jeddah as well as gas and military targets across Saudi Arabia, leading the Saudi-led coalition to respond by striking the Houthi-held port of Ras Isa in Yemen after evacuation warnings.\n- Houthis targeted Jeddah port and Saudi military sites\n- Saudi coalition struck Ras Isa port in Yemen\n- Exchange followed evacuation warnings\n- Both sides confirmed their respective strikes",
-      "date_published": "2026-11-30T01:48:48.592Z",
-      "date_modified": "2026-11-30T01:48:48.592Z",
-      "tags": [
-        "World",
-        "saudi coalition",
-        "houthis",
-        "jeddah port",
-        "ras isa",
-        "yemen conflict"
-      ],
-      "image": "https://news.thunderstudy.online/og/saudi-coalition-and-houthis-exchange-strikes-after-warnings.png",
-      "external_url": "https://www.thehindu.com/news/international/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings/article71758870.ece"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/study-briefing-29-november-2026/",
-      "url": "https://news.thunderstudy.online/study/study-briefing-29-november-2026/",
-      "title": "Study Briefing: 2 exam and job updates for 29 November 2026",
-      "summary": "Your 29 November 2026 study briefing: IBPS: SIDBI Recruitment of Officers Registration From 21-Nov-2026; NEET required for Allied Health courses; check…",
-      "content_text": "Exam and job updates on 29 November 2026: IBPS: SIDBI Recruitment of Officers Registration From 21-Nov-2026; NEET required for Allied Health courses; check NCAHP portal.\n- IBPS: SIDBI Recruitment of Officers Registration From 21-Nov-2026\n- NEET required for Allied Health courses; check NCAHP portal",
-      "date_published": "2026-11-29T04:27:04.135Z",
-      "date_modified": "2026-11-29T04:27:04.135Z",
-      "tags": [
-        "Study Briefing",
-        "study news",
-        "exam updates today",
-        "govt exam notices",
-        "study briefing"
-      ],
-      "image": "https://news.thunderstudy.online/og/study-briefing-29-november-2026.png"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/ibps-sidbi-recruitment-of-officers-registration-from-21-nov-2026/",
-      "url": "https://news.thunderstudy.online/study/ibps-sidbi-recruitment-of-officers-registration-from-21-nov-2026/",
-      "title": "IBPS: SIDBI Recruitment of Officers Registration From 21-Nov-2026",
-      "summary": "IBPS has published a new notice: SIDBI Recruitment of Officers Registration From 21-Nov-2026. Check the official notice for dates, eligibility and how to…",
-      "content_text": "IBPS has posted a new official notice titled \"SIDBI Recruitment of Officers Registration From 21-Nov-2026\". This page links to the official source so you can read the full details.\n- Issued by: IBPS\n- Notice title: SIDBI Recruitment of Officers Registration From 21-Nov-2026\n- Always confirm dates, eligibility and fees on the official website.",
-      "date_published": "2026-11-29T04:27:03.135Z",
-      "date_modified": "2026-11-29T04:27:03.135Z",
-      "tags": [
-        "Banking",
-        "banking",
-        "ibps",
-        "official notice",
-        "exam update"
-      ],
-      "image": "https://news.thunderstudy.online/og/ibps-sidbi-recruitment-of-officers-registration-from-21-nov-2026.png",
-      "external_url": "https://ibpsreg.ibps.in/sidbimay26/"
     }
   ]
 }

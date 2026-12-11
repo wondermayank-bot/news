@@ -1,5 +1,39 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Daily Briefing: 2 stories to know on 11 December 2026
+URL: https://news.thunderstudy.online/news/daily-briefing-11-december-2026/
+Published: 2026-12-11T02:12:14.844Z
+Topic: Daily Briefing
+Quick answer: Top stories on 11 December 2026: Nvidia to retain ownership of AI systems sold to foreign cloud firms; Uzbek Sindarov, 21, crowned 19th World Chess Champion.
+Key points:
+- Nvidia to retain ownership of AI systems sold to foreign cloud firms
+- Uzbek Sindarov, 21, crowned 19th World Chess Champion
+
+## Nvidia to retain ownership of AI systems sold to foreign cloud firms
+URL: https://news.thunderstudy.online/news/nvidia-to-retain-ownership-of-ai-systems-sold-to-foreign-cloud-firms/
+Published: 2026-12-11T02:12:13.844Z
+Topic: Business
+Quick answer: Nvidia CEO Jensen Huang informed US lawmakers that the company will retain ownership of AI computers provided to overseas cloud companies and conduct physical inspections to verify their location and usage, tightening control over its hardware deployment abroad.
+Key points:
+- Nvidia keeps ownership of AI systems sold to foreign cloud firms
+- Physical inspections will verify hardware location and usage
+- CEO Jensen Huang announced policy to US lawmakers
+- Move tightens control over overseas chip deployment
+Original source: Mint - https://www.livemint.com/companies/news/jensen-huang-plans-to-tighten-nvidias-grip-on-ai-chips-what-changes-and-why-indias-yotta-neysa-could-face-hurdles-11796952882533.html
+
+## Uzbek Sindarov, 21, crowned 19th World Chess Champion
+URL: https://news.thunderstudy.online/news/uzbek-sindarov-21-crowned-19th-world-chess-champion/
+Published: 2026-12-11T02:09:13.844Z
+Topic: Sports
+Quick answer: Uzbek grandmaster Javokhir Sindarov, aged 21, won the World Chess Championship on December 11, 2026, ending Gukesh's reign. The match was the youngest-ever contest for the title, and Sindarov secured victory with one game remaining.
+Key points:
+- Sindarov becomes 19th World Chess Champion
+- Uzbek player is 21 years old
+- Ends Gukesh's championship reign
+- Youngest-ever world title match
+- Won with a game to spare
+Original source: The Hindu - https://www.thehindu.com/sport/sindarov-the-new-monarch-on-the-chess-throne/article71801495.ece
+
 ## Study Briefing: 2 exam and job updates for 10 December 2026
 URL: https://news.thunderstudy.online/study/study-briefing-10-december-2026/
 Published: 2026-12-10T05:12:34.643Z
@@ -650,37 +684,3 @@ Key points:
 - Notice title: Notice for Online Personality Test in Remote Proctored Mode (RPA Mode) for CRP-PO/MT-XVI
 - Always confirm dates, eligibility and fees on the official website.
 Original source: IBPS - https://www.ibps.in/wp-content/uploads/NOTICE-FOR-PERSONALITY-TEST_CRP-PO-XVI.pdf
-
-## IIT Kanpur opens new building and computer lab at Opportunity School
-URL: https://news.thunderstudy.online/study/iit-kanpur-opens-new-building-and-computer-lab-at-opportunity-school/
-Published: 2026-11-27T04:30:47.331Z
-Topic: JEE
-Quick answer: IIT Kanpur inaugurated a new phase 2 building and a modernised computer lab at Opportunity School on November 26, 2026. Prof. Abhay Karandikar, a member of NITI Aayog, attended as chief guest and performed the inauguration.
-Key points:
-- New phase 2 building opened at Opportunity School
-- Computer lab modernised at the school
-- Prof. Abhay Karandikar was chief guest
-- Karandikar is a NITI Aayog member
-- Event held on November 26, 2026
-Original source: Hindustan Times - https://www.hindustantimes.com/education/news/iit-kanpur-inaugurates-new-school-building-modernised-computer-lab-at-opportunity-school-101795683795131.html
-
-## Solo dining framed as self-care trend in BBC report
-URL: https://news.thunderstudy.online/news/solo-dining-framed-as-self-care-trend-in-bbc-report/
-Published: 2026-11-27T01:49:18.136Z
-Topic: Business
-Quick answer: A BBC News report looks at solo dining through one person who spends £200 a month on fancy meals eaten alone. The article says dining solo is being embraced as a form of self-care and that the habit is reshaping the restaurant industry.
-Key points:
-- The BBC report centres on a diner who spends £200 a month on fancy meals alone.
-- Solo dining is described in the report as being embraced as a self-care trend.
-- The report says the practice is reshaping the restaurant industry.
-- The story was published in the BBC's business section on 27 November 2026.
-Original source: BBC News - https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss
-
-## Study Briefing: 2 exam and job updates for 26 November 2026
-URL: https://news.thunderstudy.online/study/study-briefing-26-november-2026/
-Published: 2026-11-26T04:32:21.358Z
-Topic: Study Briefing
-Quick answer: Exam and job updates on 26 November 2026: UGC regulations may allow cancellation of foreign campus approvals; Three-language students can continue, Supreme Court says.
-Key points:
-- UGC regulations may allow cancellation of foreign campus approvals
-- Three-language students can continue, Supreme Court says
