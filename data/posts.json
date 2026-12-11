@@ -1,5 +1,151 @@
 [
   {
+    "id": "briefing-study-2026-12-11",
+    "slug": "study-briefing-11-december-2026",
+    "kind": "briefing",
+    "category": "study-briefing",
+    "title": "Study Briefing: 2 exam and job updates for 11 December 2026",
+    "description": "Your 11 December 2026 study briefing: CBSE releases CTET December 2026 admit card for Dec 12-13 exams; IIT Kharagpur partners BSNL for private 5G smart…",
+    "quick": "Exam and job updates on 11 December 2026: CBSE releases CTET December 2026 admit card for Dec 12-13 exams; IIT Kharagpur partners BSNL for private 5G smart campus.",
+    "points": [
+      "CBSE releases CTET December 2026 admit card for Dec 12-13 exams",
+      "IIT Kharagpur partners BSNL for private 5G smart campus"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "cbse-releases-ctet-december-2026-admit-card-for-dec-12-13-exams",
+        "title": "CBSE releases CTET December 2026 admit card for Dec 12-13 exams",
+        "description": "CBSE has released admit cards for the Central Teacher Eligibility Test (CTET) December 2026 session, scheduled for December 12-13. Candidates can download…",
+        "category": "cbse"
+      },
+      {
+        "slug": "iit-kharagpur-partners-bsnl-for-private-5g-smart-campus",
+        "title": "IIT Kharagpur partners BSNL for private 5G smart campus",
+        "description": "IIT Kharagpur and BSNL collaborate to build a private 5G-enabled smart campus with expanded optical fiber and CCTV surveillance for better digital connectivity.",
+        "category": "jee"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top exam and job updates on 11 December 2026?",
+        "a": "The top exam and job updates on 11 December 2026 are: CBSE releases CTET December 2026 admit card for Dec 12-13 exams; IIT Kharagpur partners BSNL for private 5G smart campus."
+      },
+      {
+        "q": "When is the study briefing published?",
+        "a": "The ThunderStudy News study briefing is published every morning at 9:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "study news",
+      "exam updates today",
+      "govt exam notices",
+      "study briefing"
+    ],
+    "date": "2026-12-11T05:05:12.982Z",
+    "updated": "2026-12-11T05:05:12.982Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "1246d340ea",
+    "slug": "cbse-releases-ctet-december-2026-admit-card-for-dec-12-13-exams",
+    "kind": "news",
+    "category": "cbse",
+    "title": "CBSE releases CTET December 2026 admit card for Dec 12-13 exams",
+    "description": "CBSE has released admit cards for the Central Teacher Eligibility Test (CTET) December 2026 session, scheduled for December 12-13. Candidates can download…",
+    "quick": "The Central Board of Secondary Education has released admit cards for the CTET December 2026 examination. The test is scheduled for December 12 and 13, 2026. Candidates can download their hall tickets from the official website ctet.nic.in.",
+    "points": [
+      "CTET December 2026 admit cards released on December 10, 2026",
+      "Examination scheduled for December 12 and 13, 2026",
+      "Hall tickets available for download at ctet.nic.in",
+      "Central Board of Secondary Education conducts the test"
+    ],
+    "body": [
+      "The Central Board of Secondary Education has released admit cards for the Central Teacher Eligibility Test (CTET) December 2026 session. The hall tickets became available for download on December 10, 2026.",
+      "The examination is scheduled to take place on December 12 and 13, 2026. Candidates must visit the official website ctet.nic.in to access and download their admit cards.",
+      "The CTET is a mandatory eligibility test for candidates aspiring to teach classes 1 to 8 in central government schools. Timely download of admit cards is essential for appearing in the examination."
+    ],
+    "faq": [
+      {
+        "q": "When is the CTET December 2026 exam scheduled?",
+        "a": "The CTET December 2026 examination is scheduled for December 12 and 13, 2026."
+      },
+      {
+        "q": "Where can candidates download the CTET December 2026 admit card?",
+        "a": "Candidates can download the admit card from the official website ctet.nic.in."
+      }
+    ],
+    "keywords": [
+      "cbse ctet",
+      "ctet admit card",
+      "ctet december 2026",
+      "teacher eligibility test",
+      "ctet.nic.in"
+    ],
+    "date": "2026-12-11T05:04:11.982Z",
+    "updated": "2026-12-11T05:04:11.982Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "India TV News",
+      "url": "https://www.indiatvnews.com/education/news/cbse-ctet-december-admit-card-2026-out-at-ctet-nic-in-check-exam-dates-paper-pattern-guidelines-2026-12-10-1061532",
+      "title": "CBSE CTET December admit card 2026 OUT at ctet.nic.in; check exam dates, paper pattern, guidelines",
+      "published": "2026-12-10T12:46:11Z",
+      "official": false
+    }
+  },
+  {
+    "id": "79e59acec0",
+    "slug": "iit-kharagpur-partners-bsnl-for-private-5g-smart-campus",
+    "kind": "news",
+    "category": "jee",
+    "title": "IIT Kharagpur partners BSNL for private 5G smart campus",
+    "description": "IIT Kharagpur and BSNL collaborate to build a private 5G-enabled smart campus with expanded optical fiber and CCTV surveillance for better digital connectivity.",
+    "quick": "IIT Kharagpur and BSNL have agreed to jointly develop a private 5G-enabled smart campus. The project includes expanding the optical fiber cable backbone and deploying an integrated CCTV surveillance network to strengthen digital connectivity across the institute.",
+    "points": [
+      "IIT Kharagpur and BSNL partner for private 5G smart campus",
+      "Project includes optical fiber backbone expansion",
+      "Integrated CCTV surveillance network to be deployed",
+      "Aim is to bolster digital connectivity"
+    ],
+    "body": [
+      "IIT Kharagpur and state-owned telecom provider BSNL have joined hands to create a private 5G-enabled smart campus. The collaboration was announced on December 11, 2026.",
+      "The initiative covers expanding the existing optical fiber cable backbone across the campus. An integrated CCTV surveillance network will also be deployed as part of the upgrade.",
+      "The combined infrastructure aims to significantly improve digital connectivity for students, faculty, and researchers at the institute."
+    ],
+    "faq": [
+      {
+        "q": "What is the IIT Kharagpur BSNL 5G partnership about?",
+        "a": "IIT Kharagpur and BSNL are building a private 5G-enabled smart campus with expanded optical fiber and CCTV surveillance to improve digital connectivity."
+      },
+      {
+        "q": "When was the IIT Kharagpur BSNL smart campus deal announced?",
+        "a": "The partnership was announced on December 11, 2026."
+      }
+    ],
+    "keywords": [
+      "iit kharagpur",
+      "bsnl",
+      "private 5g",
+      "smart campus",
+      "optical fiber",
+      "cctv surveillance"
+    ],
+    "date": "2026-12-11T05:03:11.982Z",
+    "updated": "2026-12-11T05:03:11.982Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/education/news/iit-kharagpur-bsnl-join-hands-to-build-private-5g-enabled-smart-campus-101796961424250.html",
+      "title": "IIT Kharagpur, BSNL join hands to build private 5G-enabled smart campus",
+      "published": "2026-12-11T04:05:19.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-news-2026-12-11",
     "slug": "daily-briefing-11-december-2026",
     "kind": "briefing",

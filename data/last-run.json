@@ -1,28 +1,28 @@
 {
-  "at": "2026-12-11T02:16:34.792Z",
-  "section": "news",
-  "sectionName": "News",
-  "time": "6:00 AM IST",
+  "at": "2026-12-11T05:11:44.460Z",
+  "section": "study",
+  "sectionName": "Study News",
+  "time": "9:00 AM IST",
   "added": 2,
-  "sectionUrl": "https://news.thunderstudy.online/",
-  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-11-december-2026/",
+  "sectionUrl": "https://news.thunderstudy.online/study/",
+  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-11-december-2026/",
   "items": [
     {
-      "title": "Nvidia to retain ownership of AI systems sold to foreign cloud firms",
-      "url": "https://news.thunderstudy.online/news/nvidia-to-retain-ownership-of-ai-systems-sold-to-foreign-cloud-firms/",
-      "category": "Business",
+      "title": "CBSE releases CTET December 2026 admit card for Dec 12-13 exams",
+      "url": "https://news.thunderstudy.online/study/cbse-releases-ctet-december-2026-admit-card-for-dec-12-13-exams/",
+      "category": "CBSE",
       "official": false
     },
     {
-      "title": "Uzbek Sindarov, 21, crowned 19th World Chess Champion",
-      "url": "https://news.thunderstudy.online/news/uzbek-sindarov-21-crowned-19th-world-chess-champion/",
-      "category": "Sports",
+      "title": "IIT Kharagpur partners BSNL for private 5G smart campus",
+      "url": "https://news.thunderstudy.online/study/iit-kharagpur-partners-bsnl-for-private-5g-smart-campus/",
+      "category": "JEE",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/news/nvidia-to-retain-ownership-of-ai-systems-sold-to-foreign-cloud-firms/",
-    "https://news.thunderstudy.online/news/uzbek-sindarov-21-crowned-19th-world-chess-champion/",
+    "https://news.thunderstudy.online/study/cbse-releases-ctet-december-2026-admit-card-for-dec-12-13-exams/",
+    "https://news.thunderstudy.online/study/iit-kharagpur-partners-bsnl-for-private-5g-smart-campus/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",

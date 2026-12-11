@@ -1,5 +1,38 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Study Briefing: 2 exam and job updates for 11 December 2026
+URL: https://news.thunderstudy.online/study/study-briefing-11-december-2026/
+Published: 2026-12-11T05:05:12.982Z
+Topic: Study Briefing
+Quick answer: Exam and job updates on 11 December 2026: CBSE releases CTET December 2026 admit card for Dec 12-13 exams; IIT Kharagpur partners BSNL for private 5G smart campus.
+Key points:
+- CBSE releases CTET December 2026 admit card for Dec 12-13 exams
+- IIT Kharagpur partners BSNL for private 5G smart campus
+
+## CBSE releases CTET December 2026 admit card for Dec 12-13 exams
+URL: https://news.thunderstudy.online/study/cbse-releases-ctet-december-2026-admit-card-for-dec-12-13-exams/
+Published: 2026-12-11T05:04:11.982Z
+Topic: CBSE
+Quick answer: The Central Board of Secondary Education has released admit cards for the CTET December 2026 examination. The test is scheduled for December 12 and 13, 2026. Candidates can download their hall tickets from the official website ctet.nic.in.
+Key points:
+- CTET December 2026 admit cards released on December 10, 2026
+- Examination scheduled for December 12 and 13, 2026
+- Hall tickets available for download at ctet.nic.in
+- Central Board of Secondary Education conducts the test
+Original source: India TV News - https://www.indiatvnews.com/education/news/cbse-ctet-december-admit-card-2026-out-at-ctet-nic-in-check-exam-dates-paper-pattern-guidelines-2026-12-10-1061532
+
+## IIT Kharagpur partners BSNL for private 5G smart campus
+URL: https://news.thunderstudy.online/study/iit-kharagpur-partners-bsnl-for-private-5g-smart-campus/
+Published: 2026-12-11T05:03:11.982Z
+Topic: JEE
+Quick answer: IIT Kharagpur and BSNL have agreed to jointly develop a private 5G-enabled smart campus. The project includes expanding the optical fiber cable backbone and deploying an integrated CCTV surveillance network to strengthen digital connectivity across the institute.
+Key points:
+- IIT Kharagpur and BSNL partner for private 5G smart campus
+- Project includes optical fiber backbone expansion
+- Integrated CCTV surveillance network to be deployed
+- Aim is to bolster digital connectivity
+Original source: Hindustan Times - https://www.hindustantimes.com/education/news/iit-kharagpur-bsnl-join-hands-to-build-private-5g-enabled-smart-campus-101796961424250.html
+
 ## Daily Briefing: 2 stories to know on 11 December 2026
 URL: https://news.thunderstudy.online/news/daily-briefing-11-december-2026/
 Published: 2026-12-11T02:12:14.844Z
@@ -652,35 +685,3 @@ Key points:
 - Candidates tested on ethics and data rules
 - Global policy shifts added to interview topics
 Original source: Mint - https://www.livemint.com/companies/news/campus-placements-2027-ai-hiring-interview-questions-11795759366908.html
-
-## Hundreds of thousands without power after Thanksgiving storms
-URL: https://news.thunderstudy.online/news/hundreds-of-thousands-without-power-after-thanksgiving-storms/
-Published: 2026-11-28T01:44:43.629Z
-Topic: Science
-Quick answer: A day after Thanksgiving, hundreds of thousands of people in Pennsylvania and nearby states are still without electricity after severe storms with high winds and heavy rain struck both US coasts on Thursday.
-Key points:
-- Hundreds of thousands without power in Pennsylvania and neighboring states
-- Outages persist a day after Thanksgiving storms
-- Both US coasts hit by wind and rain
-- Pennsylvania remains badly affected on Friday
-Original source: BBC News - https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss
-
-## Study Briefing: 2 exam and job updates for 27 November 2026
-URL: https://news.thunderstudy.online/study/study-briefing-27-november-2026/
-Published: 2026-11-27T04:32:48.331Z
-Topic: Study Briefing
-Quick answer: Exam and job updates on 27 November 2026: IBPS: Notice for Online Personality Test in Remote Proctored Mode (RPA Mode)…; IIT Kanpur opens new building and computer lab at Opportunity School.
-Key points:
-- IBPS: Notice for Online Personality Test in Remote Proctored Mode (RPA Mode)…
-- IIT Kanpur opens new building and computer lab at Opportunity School
-
-## IBPS: Notice for Online Personality Test in Remote Proctored Mode (RPA Mode)…
-URL: https://news.thunderstudy.online/study/ibps-notice-for-online-personality-test-in-remote-proctored-mode-rpa/
-Published: 2026-11-27T04:32:47.331Z
-Topic: Banking
-Quick answer: IBPS has posted a new official notice titled "Notice for Online Personality Test in Remote Proctored Mode (RPA Mode) for CRP-PO/MT-XVI". This page links to the official source so you can read the full details.
-Key points:
-- Issued by: IBPS
-- Notice title: Notice for Online Personality Test in Remote Proctored Mode (RPA Mode) for CRP-PO/MT-XVI
-- Always confirm dates, eligibility and fees on the official website.
-Original source: IBPS - https://www.ibps.in/wp-content/uploads/NOTICE-FOR-PERSONALITY-TEST_CRP-PO-XVI.pdf
