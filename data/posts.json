@@ -1,5 +1,152 @@
 [
   {
+    "id": "briefing-study-2026-12-12",
+    "slug": "study-briefing-12-december-2026",
+    "kind": "briefing",
+    "category": "study-briefing",
+    "title": "Study Briefing: 2 exam and job updates for 12 December 2026",
+    "description": "Your 12 December 2026 study briefing: CBSE may reschedule Class 10 Science exam in Kerala due to festival clash; UPSC EPFO 2026 admit card released for…",
+    "quick": "Exam and job updates on 12 December 2026: CBSE may reschedule Class 10 Science exam in Kerala due to festival clash; UPSC EPFO 2026 admit card released for December 20 exam.",
+    "points": [
+      "CBSE may reschedule Class 10 Science exam in Kerala due to festival clash",
+      "UPSC EPFO 2026 admit card released for December 20 exam"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "cbse-may-reschedule-class-10-science-exam-in-kerala-due-to-festival",
+        "title": "CBSE may reschedule Class 10 Science exam in Kerala due to festival clash",
+        "description": "CBSE considering date change for Class 10 Science paper on February 22 in Kerala as it conflicts with Attukal Pongala festival.",
+        "category": "cbse"
+      },
+      {
+        "slug": "upsc-epfo-2026-admit-card-released-for-december-20-exam",
+        "title": "UPSC EPFO 2026 admit card released for December 20 exam",
+        "description": "The UPSC EPFO 2026 admit card for the written test is now available for download at upsc.gov.in. The pen-and-paper exam is set for December 20, 2026, from…",
+        "category": "more"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top exam and job updates on 12 December 2026?",
+        "a": "The top exam and job updates on 12 December 2026 are: CBSE may reschedule Class 10 Science exam in Kerala due to festival clash; UPSC EPFO 2026 admit card released for December 20 exam."
+      },
+      {
+        "q": "When is the study briefing published?",
+        "a": "The ThunderStudy News study briefing is published every morning at 9:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "study news",
+      "exam updates today",
+      "govt exam notices",
+      "study briefing"
+    ],
+    "date": "2026-12-12T04:54:52.680Z",
+    "updated": "2026-12-12T04:54:52.680Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "7774295c1d",
+    "slug": "cbse-may-reschedule-class-10-science-exam-in-kerala-due-to-festival",
+    "kind": "news",
+    "category": "cbse",
+    "title": "CBSE may reschedule Class 10 Science exam in Kerala due to festival clash",
+    "description": "CBSE considering date change for Class 10 Science paper on February 22 in Kerala as it conflicts with Attukal Pongala festival.",
+    "quick": "CBSE is reportedly considering rescheduling the Class 10 Science board exam scheduled for February 22 in Kerala because the date clashes with the Attukal Pongala festival. The board may revise the timetable for this single paper.",
+    "points": [
+      "CBSE Class 10 Science exam set for February 22",
+      "Exam date conflicts with Attukal Pongala festival in Kerala",
+      "CBSE considering rescheduling only this paper",
+      "Change would apply only to Kerala students"
+    ],
+    "body": [
+      "The Central Board of Secondary Education is reviewing the schedule for the Class 10 Science examination after noticing a date conflict in Kerala. The paper is currently set for February 22.",
+      "That date coincides with the Attukal Pongala festival, a major religious event in the state. CBSE is reportedly evaluating whether to move this specific exam to avoid disruption for students and staff.",
+      "If approved, the rescheduling would affect only the Science paper for Class 10 students in Kerala. Other exams and regions would remain on the original timetable."
+    ],
+    "faq": [
+      {
+        "q": "Why might the CBSE Class 10 Science exam be rescheduled in Kerala?",
+        "a": "The exam date of February 22 clashes with the Attukal Pongala festival, prompting CBSE to consider a schedule change for that paper in the state."
+      },
+      {
+        "q": "Will all Class 10 exams be rescheduled in Kerala?",
+        "a": "No, only the Science paper on February 22 is under review for a possible date change. Other papers and regions are not affected."
+      }
+    ],
+    "keywords": [
+      "cbse class 10",
+      "science exam",
+      "kerala",
+      "attukal pongala",
+      "exam reschedule",
+      "board exams"
+    ],
+    "date": "2026-12-12T04:53:51.680Z",
+    "updated": "2026-12-12T04:53:51.680Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "Times Now",
+      "url": "https://www.timesnownews.com/education/cbse-class-10-science-exam-on-february-22-may-be-rescheduled-in-keralam-heres-why-article-156655328",
+      "title": "CBSE Class 10 Science Exam on February 22 May Be Rescheduled in Keralam; Here's Why",
+      "published": "2026-12-11T12:08:10Z",
+      "official": false
+    }
+  },
+  {
+    "id": "c0b7a750c2",
+    "slug": "upsc-epfo-2026-admit-card-released-for-december-20-exam",
+    "kind": "news",
+    "category": "more",
+    "title": "UPSC EPFO 2026 admit card released for December 20 exam",
+    "description": "The UPSC EPFO 2026 admit card for the written test is now available for download at upsc.gov.in. The pen-and-paper exam is set for December 20, 2026, from…",
+    "quick": "The Union Public Service Commission has released the admit card for the EPFO 2026 written test. Candidates can download it from the official website upsc.gov.in. The pen-and-paper examination is scheduled for December 20, 2026, from 11:30 am to 1:30 pm.",
+    "points": [
+      "Admit card for UPSC EPFO 2026 written test released online.",
+      "Download available at upsc.gov.in.",
+      "Exam date: December 20, 2026.",
+      "Exam time: 11:30 am to 1:30 pm.",
+      "Pen-and-paper mode."
+    ],
+    "body": [
+      "The Union Public Service Commission has issued the admit card for the Employees' Provident Fund Organisation recruitment written test for 2026. Candidates can access it on the official website.",
+      "The examination will be conducted in pen-and-paper mode on December 20, 2026, from 11:30 am to 1:30 pm. Candidates should download the admit card and verify details.",
+      "The admit card is mandatory for entry to the exam hall. Aspirants are advised to check the website for any further instructions."
+    ],
+    "faq": [
+      {
+        "q": "When is the UPSC EPFO 2026 written test scheduled?",
+        "a": "The test is scheduled for December 20, 2026, from 11:30 am to 1:30 pm."
+      },
+      {
+        "q": "Where can candidates download the admit card?",
+        "a": "The admit card can be downloaded from upsc.gov.in."
+      }
+    ],
+    "keywords": [
+      "upsc epfo",
+      "admit card 2026",
+      "written test",
+      "december 20 2026",
+      "upsc.gov.in"
+    ],
+    "date": "2026-12-12T04:50:51.680Z",
+    "updated": "2026-12-12T04:50:51.680Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/education/competitive-exams/upsc-epfo-admit-card-2026-for-written-test-out-at-upsc-gov-in-download-link-here-101796980875543.html",
+      "title": "UPSC EPFO Admit Card 2026 for written test out at upsc.gov.in, download link here",
+      "published": "2026-12-11T09:31:27.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-study-2026-12-11",
     "slug": "study-briefing-11-december-2026",
     "kind": "briefing",
