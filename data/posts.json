@@ -1,5 +1,57 @@
 [
   {
+    "id": "89e3cfcd7d",
+    "slug": "anthropics-first-investor-warns-ai-safety-lagging-behind-development",
+    "kind": "news",
+    "category": "business",
+    "title": "Anthropic's first investor warns AI safety lagging behind development",
+    "description": "Jaan Tallinn urges pause on training advanced AI models until safety research catches up with market-driven capabilities.",
+    "quick": "Anthropic's first major investor Jaan Tallinn warns that AI companies are prioritizing market pressure over safety research. He calls for pausing training of more capable models until researchers better understand the risks, describing the current approach as Russian roulette.",
+    "points": [
+      "Jaan Tallinn is Anthropic's first major investor",
+      "He says market pressure outruns AI safety research",
+      "Tallinn calls for pause on training advanced models",
+      "He compares current AI development to Russian roulette",
+      "Wants safety research to catch up with capabilities"
+    ],
+    "body": [
+      "Anthropic's first major investor Jaan Tallinn has warned that AI companies are letting competitive market pressures outpace safety research. He argues the industry is moving too fast without adequately understanding potential risks.",
+      "Tallinn is calling for a pause in training more capable AI models until safety research catches up. He described the current trajectory as playing Russian roulette, suggesting it may already be too late to properly balance development with safety measures."
+    ],
+    "faq": [
+      {
+        "q": "Who is Jaan Tallinn?",
+        "a": "Jaan Tallinn is Anthropic's first major investor."
+      },
+      {
+        "q": "What does Tallinn want AI companies to do?",
+        "a": "He wants a pause in training more capable AI models until safety research better understands the risks."
+      },
+      {
+        "q": "Why does Tallinn compare AI development to Russian roulette?",
+        "a": "He believes market pressure is driving AI capabilities faster than safety research can keep up, creating dangerous unknowns."
+      }
+    ],
+    "keywords": [
+      "ai safety",
+      "anthropic",
+      "jaan tallinn",
+      "ai regulation",
+      "ai pause"
+    ],
+    "date": "2026-12-13T02:09:45.488Z",
+    "updated": "2026-12-13T02:09:45.488Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "Mint",
+      "url": "https://www.livemint.com/companies/people/too-late-to-balance-things-anthropic-s-first-investor-warns-of-ai-safety-risks-calls-it-russian-roulette-11797124818158.html",
+      "title": "‘Too late to balance things’: Anthropic’s first investor warns of AI safety risks, calls it ‘Russian roulette’",
+      "published": "2026-12-13T01:46:35.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-study-2026-12-12",
     "slug": "study-briefing-12-december-2026",
     "kind": "briefing",

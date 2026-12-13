@@ -9,6 +9,25 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/news/anthropics-first-investor-warns-ai-safety-lagging-behind-development/",
+      "url": "https://news.thunderstudy.online/news/anthropics-first-investor-warns-ai-safety-lagging-behind-development/",
+      "title": "Anthropic's first investor warns AI safety lagging behind development",
+      "summary": "Jaan Tallinn urges pause on training advanced AI models until safety research catches up with market-driven capabilities.",
+      "content_text": "Anthropic's first major investor Jaan Tallinn warns that AI companies are prioritizing market pressure over safety research. He calls for pausing training of more capable models until researchers better understand the risks, describing the current approach as Russian roulette.\n- Jaan Tallinn is Anthropic's first major investor\n- He says market pressure outruns AI safety research\n- Tallinn calls for pause on training advanced models\n- He compares current AI development to Russian roulette\n- Wants safety research to catch up with capabilities",
+      "date_published": "2026-12-13T02:09:45.488Z",
+      "date_modified": "2026-12-13T02:09:45.488Z",
+      "tags": [
+        "Business",
+        "ai safety",
+        "anthropic",
+        "jaan tallinn",
+        "ai regulation",
+        "ai pause"
+      ],
+      "image": "https://news.thunderstudy.online/og/anthropics-first-investor-warns-ai-safety-lagging-behind-development.png",
+      "external_url": "https://www.livemint.com/companies/people/too-late-to-balance-things-anthropic-s-first-investor-warns-of-ai-safety-risks-calls-it-russian-roulette-11797124818158.html"
+    },
+    {
       "id": "https://news.thunderstudy.online/study/study-briefing-12-december-2026/",
       "url": "https://news.thunderstudy.online/study/study-briefing-12-december-2026/",
       "title": "Study Briefing: 2 exam and job updates for 12 December 2026",
@@ -728,26 +747,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/rbi-allots-88-150-crore-in-overnight-variable-rate-repo-auction.png",
       "external_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64109"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/nvidia-counsel-testifies-on-huang-affair-security-probe/",
-      "url": "https://news.thunderstudy.online/news/nvidia-counsel-testifies-on-huang-affair-security-probe/",
-      "title": "Nvidia counsel testifies on Huang affair security probe",
-      "summary": "Nvidia general counsel Tim Teter appeared before House committees in a closed-door session examining national security concerns linked to CEO Jensen Huang's…",
-      "content_text": "Nvidia's general counsel Tim Teter testified behind closed doors to House committees investigating potential national security risks stemming from CEO Jensen Huang's affair with a businesswoman. Representative Meeks disclosed that a person described as a Chinese spy had sought employment from Huang.\n- Tim Teter testified in closed-door House interview\n- Probe examines national security risks from Huang affair\n- Rep Meeks revealed alleged Chinese spy sought job from Huang\n- Session lasted a full day",
-      "date_published": "2026-12-03T02:58:55.323Z",
-      "date_modified": "2026-12-03T02:58:55.323Z",
-      "tags": [
-        "Business",
-        "nvidia",
-        "tim teter",
-        "jensen huang",
-        "congress",
-        "national security",
-        "house committees"
-      ],
-      "image": "https://news.thunderstudy.online/og/nvidia-counsel-testifies-on-huang-affair-security-probe.png",
-      "external_url": "https://www.livemint.com/companies/news/chinese-spy-asked-jensen-huang-for-job-what-nvidias-tim-teter-told-us-lawmakers-during-testimony-rep-meeks-reveals-11796265184602.html"
     }
   ]
 }

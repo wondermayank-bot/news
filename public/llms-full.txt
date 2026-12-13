@@ -1,5 +1,18 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Anthropic's first investor warns AI safety lagging behind development
+URL: https://news.thunderstudy.online/news/anthropics-first-investor-warns-ai-safety-lagging-behind-development/
+Published: 2026-12-13T02:09:45.488Z
+Topic: Business
+Quick answer: Anthropic's first major investor Jaan Tallinn warns that AI companies are prioritizing market pressure over safety research. He calls for pausing training of more capable models until researchers better understand the risks, describing the current approach as Russian roulette.
+Key points:
+- Jaan Tallinn is Anthropic's first major investor
+- He says market pressure outruns AI safety research
+- Tallinn calls for pause on training advanced models
+- He compares current AI development to Russian roulette
+- Wants safety research to catch up with capabilities
+Original source: Mint - https://www.livemint.com/companies/people/too-late-to-balance-things-anthropic-s-first-investor-warns-of-ai-safety-risks-calls-it-russian-roulette-11797124818158.html
+
 ## Study Briefing: 2 exam and job updates for 12 December 2026
 URL: https://news.thunderstudy.online/study/study-briefing-12-december-2026/
 Published: 2026-12-12T04:54:52.680Z
@@ -672,15 +685,3 @@ Key points:
 - Effective July 1, 2027, or earlier at bank's discretion
 - Applies to commercial, small finance, payments, rural, and cooperative banks
 Original source: RBI - https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062
-
-## CBSE releases CTET December 2026 city intimation slip on ctet.nic.in
-URL: https://news.thunderstudy.online/study/cbse-releases-ctet-december-2026-city-intimation-slip-on-ctet-nic-in/
-Published: 2026-11-28T04:20:58.804Z
-Topic: CBSE
-Quick answer: The Central Board of Secondary Education has released the CTET December 2026 city intimation slip on the official website, ctet.nic.in. Candidates who applied for the exam can visit the site to check and download the slip, which indicates the city where their test centre is located.
-Key points:
-- CBSE has published the CTET December 2026 city intimation slip.
-- The slip is available on the official CTET website, ctet.nic.in.
-- Candidates can check the site for download steps.
-- The source also points to exam dates and the admit card schedule.
-Original source: Times of India - https://timesofindia.indiatimes.com/education/news/ctet-december-2026-city-intimation-slip-released-at-ctet-nic-in-direct-link-to-download-here/articleshow/136225032.cms
