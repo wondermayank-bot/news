@@ -1,5 +1,250 @@
 [
   {
+    "id": "briefing-study-2026-12-13",
+    "slug": "study-briefing-13-december-2026",
+    "kind": "briefing",
+    "category": "study-briefing",
+    "title": "Study Briefing: 4 exam and job updates for 13 December 2026",
+    "description": "Your 13 December 2026 study briefing: SBI Careers: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW); SBI Careers: APPLY ONLINE (10.12.2026 TO 31.12.2026)…",
+    "quick": "Exam and job updates on 13 December 2026: SBI Careers: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW); SBI Careers: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW); SBI Careers: INTERVIEW SCHEDULE; Indian student reflects on adapting to study in Australia.",
+    "points": [
+      "SBI Careers: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
+      "SBI Careers: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
+      "SBI Careers: INTERVIEW SCHEDULE",
+      "Indian student reflects on adapting to study in Australia"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "sbi-careers-apply-online-10-12-2026-to-31-12-2026-new",
+        "title": "SBI Careers: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
+        "description": "SBI Careers has published a new notice: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW). Check the official notice for dates, eligibility and how to apply.",
+        "category": "banking"
+      },
+      {
+        "slug": "sbi-careers-apply-online-10-12-2026-to-31-12-2026-new-2",
+        "title": "SBI Careers: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
+        "description": "SBI Careers has published a new notice: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW). Check the official notice for dates, eligibility and how to apply.",
+        "category": "banking"
+      },
+      {
+        "slug": "sbi-careers-interview-schedule",
+        "title": "SBI Careers: INTERVIEW SCHEDULE",
+        "description": "SBI Careers has published a new notice: INTERVIEW SCHEDULE. Check the official notice for dates, eligibility and how to apply.",
+        "category": "banking"
+      },
+      {
+        "slug": "indian-student-reflects-on-adapting-to-study-in-australia",
+        "title": "Indian student reflects on adapting to study in Australia",
+        "description": "Havish Annamaraju shares his experience studying at University of New South Wales in Sydney, focusing on cultural adaptation.",
+        "category": "more"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top exam and job updates on 13 December 2026?",
+        "a": "The top exam and job updates on 13 December 2026 are: SBI Careers: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW); SBI Careers: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW); SBI Careers: INTERVIEW SCHEDULE; Indian student reflects on adapting to study in Australia."
+      },
+      {
+        "q": "When is the study briefing published?",
+        "a": "The ThunderStudy News study briefing is published every morning at 9:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "study news",
+      "exam updates today",
+      "govt exam notices",
+      "study briefing"
+    ],
+    "date": "2026-12-13T05:32:56.978Z",
+    "updated": "2026-12-13T05:32:56.978Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "3247533bae",
+    "slug": "sbi-careers-apply-online-10-12-2026-to-31-12-2026-new",
+    "kind": "notice",
+    "category": "banking",
+    "title": "SBI Careers: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
+    "description": "SBI Careers has published a new notice: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW). Check the official notice for dates, eligibility and how to apply.",
+    "quick": "SBI Careers has posted a new official notice titled \"APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)\". This page links to the official source so you can read the full details.",
+    "points": [
+      "Issued by: SBI Careers",
+      "Notice title: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
+      "Always confirm dates, eligibility and fees on the official website."
+    ],
+    "body": [
+      "SBI Careers has published a new update on its official website: \"APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)\".",
+      "Candidates should open the official notice for complete details such as dates, eligibility and the application process. Exam and recruitment details can change, so check the official website regularly."
+    ],
+    "faq": [
+      {
+        "q": "Where can I read the official SBI Careers notice?",
+        "a": "Use the official source link on this page to open the notice on the SBI Careers website."
+      },
+      {
+        "q": "Who should check this SBI Careers notice?",
+        "a": "Students and candidates following SBI Careers exams or recruitment should read the notice, because it may affect dates, applications or results."
+      }
+    ],
+    "keywords": [
+      "banking",
+      "sbi careers",
+      "official notice",
+      "exam update"
+    ],
+    "date": "2026-12-13T05:32:55.978Z",
+    "updated": "2026-12-13T05:32:55.978Z",
+    "readMins": 1,
+    "model": "official-notice",
+    "source": {
+      "name": "SBI Careers",
+      "url": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-33/apply",
+      "title": "APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
+      "published": null,
+      "official": true
+    }
+  },
+  {
+    "id": "50fa3f86c3",
+    "slug": "sbi-careers-apply-online-10-12-2026-to-31-12-2026-new-2",
+    "kind": "notice",
+    "category": "banking",
+    "title": "SBI Careers: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
+    "description": "SBI Careers has published a new notice: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW). Check the official notice for dates, eligibility and how to apply.",
+    "quick": "SBI Careers has posted a new official notice titled \"APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)\". This page links to the official source so you can read the full details.",
+    "points": [
+      "Issued by: SBI Careers",
+      "Notice title: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
+      "Always confirm dates, eligibility and fees on the official website."
+    ],
+    "body": [
+      "SBI Careers has published a new update on its official website: \"APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)\".",
+      "Candidates should open the official notice for complete details such as dates, eligibility and the application process. Exam and recruitment details can change, so check the official website regularly."
+    ],
+    "faq": [
+      {
+        "q": "Where can I read the official SBI Careers notice?",
+        "a": "Use the official source link on this page to open the notice on the SBI Careers website."
+      },
+      {
+        "q": "Who should check this SBI Careers notice?",
+        "a": "Students and candidates following SBI Careers exams or recruitment should read the notice, because it may affect dates, applications or results."
+      }
+    ],
+    "keywords": [
+      "banking",
+      "sbi careers",
+      "official notice",
+      "exam update"
+    ],
+    "date": "2026-12-13T05:31:55.978Z",
+    "updated": "2026-12-13T05:31:55.978Z",
+    "readMins": 1,
+    "model": "official-notice",
+    "source": {
+      "name": "SBI Careers",
+      "url": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-35/apply",
+      "title": "APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
+      "published": null,
+      "official": true
+    }
+  },
+  {
+    "id": "9e1dc74a2b",
+    "slug": "sbi-careers-interview-schedule",
+    "kind": "notice",
+    "category": "banking",
+    "title": "SBI Careers: INTERVIEW SCHEDULE",
+    "description": "SBI Careers has published a new notice: INTERVIEW SCHEDULE. Check the official notice for dates, eligibility and how to apply.",
+    "quick": "SBI Careers has posted a new official notice titled \"INTERVIEW SCHEDULE\". This page links to the official source so you can read the full details.",
+    "points": [
+      "Issued by: SBI Careers",
+      "Notice title: INTERVIEW SCHEDULE",
+      "Always confirm dates, eligibility and fees on the official website."
+    ],
+    "body": [
+      "SBI Careers has published a new update on its official website: \"INTERVIEW SCHEDULE\".",
+      "Candidates should open the official notice for complete details such as dates, eligibility and the application process. Exam and recruitment details can change, so check the official website regularly."
+    ],
+    "faq": [
+      {
+        "q": "Where can I read the official SBI Careers notice?",
+        "a": "Use the official source link on this page to open the notice on the SBI Careers website."
+      },
+      {
+        "q": "Who should check this SBI Careers notice?",
+        "a": "Students and candidates following SBI Careers exams or recruitment should read the notice, because it may affect dates, applications or results."
+      }
+    ],
+    "keywords": [
+      "banking",
+      "sbi careers",
+      "official notice",
+      "exam update"
+    ],
+    "date": "2026-12-13T05:30:55.978Z",
+    "updated": "2026-12-13T05:30:55.978Z",
+    "readMins": 1,
+    "model": "official-notice",
+    "source": {
+      "name": "SBI Careers",
+      "url": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_26_INT_SCH.pdf/6b4b02bd-d4ca-5285-d82f-d50ed4e489ca?t=1796366353811",
+      "title": "INTERVIEW SCHEDULE",
+      "published": null,
+      "official": true
+    }
+  },
+  {
+    "id": "6b5907c056",
+    "slug": "indian-student-reflects-on-adapting-to-study-in-australia",
+    "kind": "news",
+    "category": "more",
+    "title": "Indian student reflects on adapting to study in Australia",
+    "description": "Havish Annamaraju shares his experience studying at University of New South Wales in Sydney, focusing on cultural adaptation.",
+    "quick": "Indian student Havish Annamaraju wrote about his experience studying at the University of New South Wales in Sydney, reflecting on how he adapted to life in a foreign country while maintaining his identity.",
+    "points": [
+      "Student from India studied at UNSW Sydney",
+      "Wrote about adapting to foreign country",
+      "Focused on not losing himself culturally",
+      "Published in The Hindu on December 12, 2026"
+    ],
+    "body": [
+      "Indian student Havish Annamaraju has shared his reflections on studying at the University of New South Wales in Sydney, Australia. His account focuses on the process of adapting to life in a foreign country.",
+      "The piece explores how he navigated cultural differences while trying to maintain his sense of self. It was published in The Hindu's 'more' section on December 12, 2026."
+    ],
+    "faq": [
+      {
+        "q": "Who is Havish Annamaraju?",
+        "a": "An Indian student who studied at the University of New South Wales in Sydney, Australia."
+      },
+      {
+        "q": "What did he write about?",
+        "a": "His experiences adapting to studying in a foreign country while not losing his identity."
+      }
+    ],
+    "keywords": [
+      "indian student",
+      "unsw sydney",
+      "study abroad",
+      "cultural adaptation",
+      "australia education"
+    ],
+    "date": "2026-12-13T05:28:55.978Z",
+    "updated": "2026-12-13T05:28:55.978Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/education/havish-annamaraju-on-his-experiences-of-studying-in-the-university-of-new-south-wales-sydney-australia/article71788718.ece",
+      "title": "Havish Annamaraju on his experiences of studying in the University of New South Wales, Sydney, Australia",
+      "published": "2026-12-12T06:52:07.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "89e3cfcd7d",
     "slug": "anthropics-first-investor-warns-ai-safety-lagging-behind-development",
     "kind": "news",
