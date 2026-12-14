@@ -1,5 +1,17 @@
 # ThunderStudy News: recent stories (full text index)
 
+## US Labor Department rejects Nasscom objections to H-1B wage rule
+URL: https://news.thunderstudy.online/news/us-labor-department-rejects-nasscom-objections-to-h-1b-wage-rule/
+Published: 2026-12-14T02:15:26.220Z
+Topic: Business
+Quick answer: The US Department of Labor has rejected objections from Indian IT industry body Nasscom to a proposed rule that would significantly increase minimum wage requirements for H-1B visa holders. The department stated that the rule's benefits outweigh the compliance costs for employers.
+Key points:
+- US Labor Department dismissed Nasscom's objections
+- Rule would raise H-1B minimum wages significantly
+- Department says benefits outweigh employer costs
+- Nasscom represents Indian IT industry interests
+Original source: Mint - https://www.livemint.com/companies/us-labor-department-dismisses-nasscom-s-h-1b-wage-increase-objections-11797146206962.html
+
 ## Study Briefing: 4 exam and job updates for 13 December 2026
 URL: https://news.thunderstudy.online/study/study-briefing-13-december-2026/
 Published: 2026-12-13T05:32:56.978Z
@@ -671,15 +683,3 @@ Key points:
 - Former UK CTO suggests possible hack
 - Government has not confirmed hacker involvement
 Original source: BBC News - https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss
-
-## EPA finds no elevated lead in Iowa water after explosion
-URL: https://news.thunderstudy.online/news/epa-finds-no-elevated-lead-in-iowa-water-after-explosion/
-Published: 2026-11-29T01:45:11.963Z
-Topic: Science
-Quick answer: The US Environmental Protection Agency found no elevated lead levels in drinking water following an explosion in Iowa. The source reports the explosion had been paused several times before the blast, after public outcry and legal challenges over fears of health and environmental dangers. No further details were given.
-Key points:
-- The EPA found no elevated lead levels in drinking water after an explosion in Iowa.
-- The explosion was paused several times before the blast, according to the source.
-- Public outcry and legal challenges came before those pauses, over health and environmental fears.
-- The source did not give a date, exact location or casualty details.
-Original source: BBC News - https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss

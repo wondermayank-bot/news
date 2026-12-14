@@ -1,42 +1,21 @@
 {
-  "at": "2026-12-13T05:35:26.259Z",
-  "section": "study",
-  "sectionName": "Study News",
-  "time": "9:00 AM IST",
-  "added": 4,
-  "sectionUrl": "https://news.thunderstudy.online/study/",
-  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-13-december-2026/",
+  "at": "2026-12-14T02:23:33.568Z",
+  "section": "news",
+  "sectionName": "News",
+  "time": "6:00 AM IST",
+  "added": 1,
+  "sectionUrl": "https://news.thunderstudy.online/",
+  "briefingUrl": null,
   "items": [
     {
-      "title": "SBI Careers: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
-      "url": "https://news.thunderstudy.online/study/sbi-careers-apply-online-10-12-2026-to-31-12-2026-new/",
-      "category": "Banking",
-      "official": true
-    },
-    {
-      "title": "SBI Careers: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
-      "url": "https://news.thunderstudy.online/study/sbi-careers-apply-online-10-12-2026-to-31-12-2026-new-2/",
-      "category": "Banking",
-      "official": true
-    },
-    {
-      "title": "SBI Careers: INTERVIEW SCHEDULE",
-      "url": "https://news.thunderstudy.online/study/sbi-careers-interview-schedule/",
-      "category": "Banking",
-      "official": true
-    },
-    {
-      "title": "Indian student reflects on adapting to study in Australia",
-      "url": "https://news.thunderstudy.online/study/indian-student-reflects-on-adapting-to-study-in-australia/",
-      "category": "More Exams",
+      "title": "US Labor Department rejects Nasscom objections to H-1B wage rule",
+      "url": "https://news.thunderstudy.online/news/us-labor-department-rejects-nasscom-objections-to-h-1b-wage-rule/",
+      "category": "Business",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/sbi-careers-apply-online-10-12-2026-to-31-12-2026-new/",
-    "https://news.thunderstudy.online/study/sbi-careers-apply-online-10-12-2026-to-31-12-2026-new-2/",
-    "https://news.thunderstudy.online/study/sbi-careers-interview-schedule/",
-    "https://news.thunderstudy.online/study/indian-student-reflects-on-adapting-to-study-in-australia/",
+    "https://news.thunderstudy.online/news/us-labor-department-rejects-nasscom-objections-to-h-1b-wage-rule/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",

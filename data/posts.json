@@ -1,5 +1,56 @@
 [
   {
+    "id": "3779f96897",
+    "slug": "us-labor-department-rejects-nasscom-objections-to-h-1b-wage-rule",
+    "kind": "news",
+    "category": "business",
+    "title": "US Labor Department rejects Nasscom objections to H-1B wage rule",
+    "description": "The US Department of Labor dismissed Nasscom's objections to a rule raising minimum wages for H-1B visa holders, saying benefits outweigh employer costs.",
+    "quick": "The US Department of Labor has rejected objections from Indian IT industry body Nasscom to a proposed rule that would significantly increase minimum wage requirements for H-1B visa holders. The department stated that the rule's benefits outweigh the compliance costs for employers.",
+    "points": [
+      "US Labor Department dismissed Nasscom's objections",
+      "Rule would raise H-1B minimum wages significantly",
+      "Department says benefits outweigh employer costs",
+      "Nasscom represents Indian IT industry interests"
+    ],
+    "body": [
+      "The US Department of Labor has rejected objections filed by Nasscom, the Indian IT industry association, against a proposed rule that would substantially increase minimum wage requirements for H-1B visa holders.",
+      "The department determined that the benefits of the wage increase rule outweigh the compliance costs that employers would face. Nasscom had argued against the rule on behalf of its member companies that rely on H-1B visas for skilled workers."
+    ],
+    "faq": [
+      {
+        "q": "What did the US Labor Department decide regarding H-1B wages?",
+        "a": "The department rejected Nasscom's objections to a rule that would significantly raise minimum wages for H-1B visa holders."
+      },
+      {
+        "q": "Why did the department reject the objections?",
+        "a": "The department argued that the benefits of the wage increase rule outweigh employers' compliance costs."
+      },
+      {
+        "q": "Who is Nasscom?",
+        "a": "Nasscom is the Indian IT industry association that filed objections to the proposed H-1B wage rule."
+      }
+    ],
+    "keywords": [
+      "h-1b visa",
+      "wage rule",
+      "nasscom",
+      "us labor department",
+      "indian it industry"
+    ],
+    "date": "2026-12-14T02:15:26.220Z",
+    "updated": "2026-12-14T02:15:26.220Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "Mint",
+      "url": "https://www.livemint.com/companies/us-labor-department-dismisses-nasscom-s-h-1b-wage-increase-objections-11797146206962.html",
+      "title": "US labor department dismisses nasscom’s H-1B wage increase objections",
+      "published": "2026-12-14T01:30:51.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-study-2026-12-13",
     "slug": "study-briefing-13-december-2026",
     "kind": "briefing",

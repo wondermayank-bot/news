@@ -9,6 +9,25 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/news/us-labor-department-rejects-nasscom-objections-to-h-1b-wage-rule/",
+      "url": "https://news.thunderstudy.online/news/us-labor-department-rejects-nasscom-objections-to-h-1b-wage-rule/",
+      "title": "US Labor Department rejects Nasscom objections to H-1B wage rule",
+      "summary": "The US Department of Labor dismissed Nasscom's objections to a rule raising minimum wages for H-1B visa holders, saying benefits outweigh employer costs.",
+      "content_text": "The US Department of Labor has rejected objections from Indian IT industry body Nasscom to a proposed rule that would significantly increase minimum wage requirements for H-1B visa holders. The department stated that the rule's benefits outweigh the compliance costs for employers.\n- US Labor Department dismissed Nasscom's objections\n- Rule would raise H-1B minimum wages significantly\n- Department says benefits outweigh employer costs\n- Nasscom represents Indian IT industry interests",
+      "date_published": "2026-12-14T02:15:26.220Z",
+      "date_modified": "2026-12-14T02:15:26.220Z",
+      "tags": [
+        "Business",
+        "h-1b visa",
+        "wage rule",
+        "nasscom",
+        "us labor department",
+        "indian it industry"
+      ],
+      "image": "https://news.thunderstudy.online/og/us-labor-department-rejects-nasscom-objections-to-h-1b-wage-rule.png",
+      "external_url": "https://www.livemint.com/companies/us-labor-department-dismisses-nasscom-s-h-1b-wage-increase-objections-11797146206962.html"
+    },
+    {
       "id": "https://news.thunderstudy.online/study/study-briefing-13-december-2026/",
       "url": "https://news.thunderstudy.online/study/study-briefing-13-december-2026/",
       "title": "Study Briefing: 4 exam and job updates for 13 December 2026",
@@ -728,23 +747,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/hc-asks-upessc-when-reserved-candidates-shift-to-unreserved-in-asst.png",
       "external_url": "https://www.hindustantimes.com/education/news/asst-prof-exam-when-would-reserved-candidates-be-migrated-to-unreserved-category-hc-asks-upessc-101796356532215.html"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/daily-briefing-4-december-2026/",
-      "url": "https://news.thunderstudy.online/news/daily-briefing-4-december-2026/",
-      "title": "Daily Briefing: 2 stories to know on 4 December 2026",
-      "summary": "Your 4 December 2026 news briefing: JSW Group chairman Sajjan Jindal aims to build homegrown car brand; Ex-Nasa contractor accused of stealing moon rover…",
-      "content_text": "Top stories on 4 December 2026: JSW Group chairman Sajjan Jindal aims to build homegrown car brand; Ex-Nasa contractor accused of stealing moon rover wheel.\n- JSW Group chairman Sajjan Jindal aims to build homegrown car brand\n- Ex-Nasa contractor accused of stealing moon rover wheel",
-      "date_published": "2026-12-04T02:48:36.238Z",
-      "date_modified": "2026-12-04T02:48:36.238Z",
-      "tags": [
-        "Daily Briefing",
-        "daily news briefing",
-        "today headlines",
-        "india news today",
-        "top stories"
-      ],
-      "image": "https://news.thunderstudy.online/og/daily-briefing-4-december-2026.png"
     }
   ]
 }
