@@ -1,5 +1,38 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Study Briefing: 2 exam and job updates for 14 December 2026
+URL: https://news.thunderstudy.online/study/study-briefing-14-december-2026/
+Published: 2026-12-14T05:15:10.746Z
+Topic: Study Briefing
+Quick answer: Exam and job updates on 14 December 2026: SBI Careers: GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE; CGBSE may reschedule Class 12 exams due to JEE Main clash.
+Key points:
+- SBI Careers: GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE
+- CGBSE may reschedule Class 12 exams due to JEE Main clash
+
+## SBI Careers: GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE
+URL: https://news.thunderstudy.online/study/sbi-careers-gm-and-chief-ai-officer-interview-schedule/
+Published: 2026-12-14T05:15:09.746Z
+Topic: Banking
+Quick answer: SBI Careers has posted a new official notice titled "GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE". This page links to the official source so you can read the full details.
+Key points:
+- Issued by: SBI Careers
+- Notice title: GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE
+- Always confirm dates, eligibility and fees on the official website.
+Original source: SBI Careers - https://sbi.co.in/documents/77530/57941334/01122026_SCO_30_INT_SCH_GM+AI.pdf/49cbfade-c58e-82bf-ada9-9ed6a7ff3675?t=1796104653682
+
+## CGBSE may reschedule Class 12 exams due to JEE Main clash
+URL: https://news.thunderstudy.online/study/cgbse-may-reschedule-class-12-exams-due-to-jee-main-clash/
+Published: 2026-12-14T05:14:09.746Z
+Topic: JEE
+Quick answer: The Chhattisgarh Board of Secondary Education is likely to revise its Class 12 exam schedule for April 3-7, 2027, because those dates conflict with JEE Main Session 2. The board has not yet announced new dates.
+Key points:
+- CGBSE Class 12 exams in April 2027 may be rescheduled.
+- Overlap with JEE Main Session 2 prompts change.
+- Affected exams originally set for April 3-7, 2027.
+- Revised schedule not yet released.
+- Board has not confirmed new dates.
+Original source: Times of India - https://timesofindia.indiatimes.com/education/news/cgbse-class-12-board-exams-2027-chhattisgarh-board-likely-to-revise-dates-due-to-jee-main-session-2-clash/articleshow/136699996.cms
+
 ## US Labor Department rejects Nasscom objections to H-1B wage rule
 URL: https://news.thunderstudy.online/news/us-labor-department-rejects-nasscom-objections-to-h-1b-wage-rule/
 Published: 2026-12-14T02:15:26.220Z
@@ -648,38 +681,3 @@ Key points:
 - Notifications vary by specific course
 - The Hindu reported this on November 29, 2026
 Original source: The Hindu - https://www.thehindu.com/education/what-the-neet-requirement-for-allied-health-programmes-means-for-students/article71723857.ece
-
-## Daily Briefing: 3 stories to know on 29 November 2026
-URL: https://news.thunderstudy.online/news/daily-briefing-29-november-2026/
-Published: 2026-11-29T01:47:12.963Z
-Topic: Daily Briefing
-Quick answer: Top stories on 29 November 2026: Trump-backed World Liberty token drops 50% overnight; UK pensions and benefits services remain offline after cyber incident; EPA finds no elevated lead in Iowa water after explosion.
-Key points:
-- Trump-backed World Liberty token drops 50% overnight
-- UK pensions and benefits services remain offline after cyber incident
-- EPA finds no elevated lead in Iowa water after explosion
-
-## Trump-backed World Liberty token drops 50% overnight
-URL: https://news.thunderstudy.online/news/trump-backed-world-liberty-token-drops-50-overnight/
-Published: 2026-11-29T01:47:11.963Z
-Topic: Business
-Quick answer: The Trump-backed World Liberty cryptocurrency token lost about half its value overnight, dropping to $0.018 from $0.039 the previous day. Since its September 2025 launch, the token has declined more than 90%, according to Reuters data cited by Mint.
-Key points:
-- Token fell 50% overnight to $0.018
-- Down from $0.039 a day earlier
-- Lost over 90% since September 2025 launch
-- Backed by Donald Trump
-- Data reported by Reuters
-Original source: Mint - https://www.livemint.com/companies/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-what-we-know-so-far-11795914486833.html
-
-## UK pensions and benefits services remain offline after cyber incident
-URL: https://news.thunderstudy.online/news/uk-pensions-and-benefits-services-remain-offline-after-cyber-incident/
-Published: 2026-11-29T01:46:11.963Z
-Topic: Technology
-Quick answer: UK pension and benefit services remain unavailable after a cyber incident. The former chief technology officer said the Department for Work and Pensions may have been targeted by hackers, though the government has not confirmed this.
-Key points:
-- Pension and benefit services still offline
-- Incident described as cyber incident
-- Former UK CTO suggests possible hack
-- Government has not confirmed hacker involvement
-Original source: BBC News - https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss

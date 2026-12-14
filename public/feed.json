@@ -9,6 +9,61 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/study/study-briefing-14-december-2026/",
+      "url": "https://news.thunderstudy.online/study/study-briefing-14-december-2026/",
+      "title": "Study Briefing: 2 exam and job updates for 14 December 2026",
+      "summary": "Your 14 December 2026 study briefing: SBI Careers: GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE; CGBSE may reschedule Class 12 exams due to JEE Main clash.",
+      "content_text": "Exam and job updates on 14 December 2026: SBI Careers: GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE; CGBSE may reschedule Class 12 exams due to JEE Main clash.\n- SBI Careers: GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE\n- CGBSE may reschedule Class 12 exams due to JEE Main clash",
+      "date_published": "2026-12-14T05:15:10.746Z",
+      "date_modified": "2026-12-14T05:15:10.746Z",
+      "tags": [
+        "Study Briefing",
+        "study news",
+        "exam updates today",
+        "govt exam notices",
+        "study briefing"
+      ],
+      "image": "https://news.thunderstudy.online/og/study-briefing-14-december-2026.png"
+    },
+    {
+      "id": "https://news.thunderstudy.online/study/sbi-careers-gm-and-chief-ai-officer-interview-schedule/",
+      "url": "https://news.thunderstudy.online/study/sbi-careers-gm-and-chief-ai-officer-interview-schedule/",
+      "title": "SBI Careers: GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE",
+      "summary": "SBI Careers has published a new notice: GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE. Check the official notice for dates, eligibility and how to apply.",
+      "content_text": "SBI Careers has posted a new official notice titled \"GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE\". This page links to the official source so you can read the full details.\n- Issued by: SBI Careers\n- Notice title: GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE\n- Always confirm dates, eligibility and fees on the official website.",
+      "date_published": "2026-12-14T05:15:09.746Z",
+      "date_modified": "2026-12-14T05:15:09.746Z",
+      "tags": [
+        "Banking",
+        "banking",
+        "sbi careers",
+        "official notice",
+        "exam update"
+      ],
+      "image": "https://news.thunderstudy.online/og/sbi-careers-gm-and-chief-ai-officer-interview-schedule.png",
+      "external_url": "https://sbi.co.in/documents/77530/57941334/01122026_SCO_30_INT_SCH_GM+AI.pdf/49cbfade-c58e-82bf-ada9-9ed6a7ff3675?t=1796104653682"
+    },
+    {
+      "id": "https://news.thunderstudy.online/study/cgbse-may-reschedule-class-12-exams-due-to-jee-main-clash/",
+      "url": "https://news.thunderstudy.online/study/cgbse-may-reschedule-class-12-exams-due-to-jee-main-clash/",
+      "title": "CGBSE may reschedule Class 12 exams due to JEE Main clash",
+      "summary": "The Chhattisgarh Board of Secondary Education may reschedule Class 12 exams set for April 3-7, 2027, due to a clash with JEE Main Session 2.",
+      "content_text": "The Chhattisgarh Board of Secondary Education is likely to revise its Class 12 exam schedule for April 3-7, 2027, because those dates conflict with JEE Main Session 2. The board has not yet announced new dates.\n- CGBSE Class 12 exams in April 2027 may be rescheduled.\n- Overlap with JEE Main Session 2 prompts change.\n- Affected exams originally set for April 3-7, 2027.\n- Revised schedule not yet released.\n- Board has not confirmed new dates.",
+      "date_published": "2026-12-14T05:14:09.746Z",
+      "date_modified": "2026-12-14T05:14:09.746Z",
+      "tags": [
+        "JEE",
+        "cgbse",
+        "class 12",
+        "jee main",
+        "exam schedule",
+        "chhattisgarh board",
+        "2027 exams"
+      ],
+      "image": "https://news.thunderstudy.online/og/cgbse-may-reschedule-class-12-exams-due-to-jee-main-clash.png",
+      "external_url": "https://timesofindia.indiatimes.com/education/news/cgbse-class-12-board-exams-2027-chhattisgarh-board-likely-to-revise-dates-due-to-jee-main-session-2-clash/articleshow/136699996.cms"
+    },
+    {
       "id": "https://news.thunderstudy.online/news/us-labor-department-rejects-nasscom-objections-to-h-1b-wage-rule/",
       "url": "https://news.thunderstudy.online/news/us-labor-department-rejects-nasscom-objections-to-h-1b-wage-rule/",
       "title": "US Labor Department rejects Nasscom objections to H-1B wage rule",
@@ -690,63 +745,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years.png",
       "external_url": "https://www.livemint.com/companies/news/nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years-amid-jensen-huang-controversy-what-we-know-so-far-11796433618680.html"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/indias-nvs-03-satellite-operationalised-restoring-navic-services/",
-      "url": "https://news.thunderstudy.online/news/indias-nvs-03-satellite-operationalised-restoring-navic-services/",
-      "title": "India's NVS-03 satellite operationalised, restoring NavIC services",
-      "summary": "NVS-03 satellite becomes operational, restoring India's NavIC navigation constellation after atomic clock failures and NVS-02 launch issues affected services.",
-      "content_text": "India's NVS-03 navigation satellite has been operationalised, restoring the NavIC constellation's Position, Navigation and Timing services. The constellation had been weakened by repeated atomic clock failures and the earlier failure to place NVS-02 in its intended orbit.\n- NVS-03 satellite now operational\n- NavIC constellation services restored\n- Previous atomic clock failures weakened system\n- NVS-02 failed to reach intended orbit",
-      "date_published": "2026-12-05T01:54:12.411Z",
-      "date_modified": "2026-12-05T01:54:12.411Z",
-      "tags": [
-        "Science",
-        "nvs-03",
-        "navic",
-        "isro",
-        "navigation satellite",
-        "atomic clock"
-      ],
-      "image": "https://news.thunderstudy.online/og/indias-nvs-03-satellite-operationalised-restoring-navic-services.png",
-      "external_url": "https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/gujarat-doctors-remove-whistle-from-boys-windpipe/",
-      "url": "https://news.thunderstudy.online/news/gujarat-doctors-remove-whistle-from-boys-windpipe/",
-      "title": "Gujarat doctors remove whistle from boy's windpipe",
-      "summary": "A medical team in Gujarat successfully extracted a whistle lodged in a 7-year-old boy's windpipe after a complex procedure.",
-      "content_text": "Doctors in Gujarat led by Dr. Mitesh Modi successfully removed a whistle from a 7-year-old boy's windpipe. The team overcame several difficulties during the complex extraction procedure.\n- Whistle stuck in 7-year-old's windpipe\n- Dr. Mitesh Modi led extraction team\n- Procedure described as complex\n- Team overcame multiple difficulties\n- Incident occurred in Gujarat",
-      "date_published": "2026-12-05T01:52:12.411Z",
-      "date_modified": "2026-12-05T01:52:12.411Z",
-      "tags": [
-        "India",
-        "gujarat",
-        "medical procedure",
-        "windpipe",
-        "whistle",
-        "child health"
-      ],
-      "image": "https://news.thunderstudy.online/og/gujarat-doctors-remove-whistle-from-boys-windpipe.png",
-      "external_url": "https://www.ndtv.com/india-news/gujarat-doctors-successfully-extract-whistle-from-7-year-old-boys-windpipe-12420039#publisher=newsstand"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/hc-asks-upessc-when-reserved-candidates-shift-to-unreserved-in-asst/",
-      "url": "https://news.thunderstudy.online/study/hc-asks-upessc-when-reserved-candidates-shift-to-unreserved-in-asst/",
-      "title": "HC asks UPESSC when reserved candidates shift to unreserved in asst prof exam",
-      "summary": "Lucknow bench directs commission to clarify stage at which reserved-category applicants would be migrated to unreserved category in assistant professor…",
-      "content_text": "The Lucknow bench of the Allahabad High Court has asked the Uttar Pradesh Higher Education Services Commission to explain at what stage reserved-category candidates would be migrated to the unreserved category in the assistant professor examination. The court directed the commission's counsel to obtain instructions and inform…\n- Lucknow HC bench questioned UPESSC on category migration\n- Court seeks stage when reserved candidates move to unreserved\n- Commission counsel told to get instructions and report back\n- Matter relates to assistant professor recruitment exam",
-      "date_published": "2026-12-04T04:39:30.405Z",
-      "date_modified": "2026-12-04T04:39:30.405Z",
-      "tags": [
-        "SSC",
-        "upeessc",
-        "assistant professor exam",
-        "category migration",
-        "lucknow high court",
-        "reserved candidates"
-      ],
-      "image": "https://news.thunderstudy.online/og/hc-asks-upessc-when-reserved-candidates-shift-to-unreserved-in-asst.png",
-      "external_url": "https://www.hindustantimes.com/education/news/asst-prof-exam-when-would-reserved-candidates-be-migrated-to-unreserved-category-hc-asks-upessc-101796356532215.html"
     }
   ]
 }
