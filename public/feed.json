@@ -9,6 +9,26 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/study/supreme-court-seeks-cybersecurity-details-for-neet-digital-exams/",
+      "url": "https://news.thunderstudy.online/study/supreme-court-seeks-cybersecurity-details-for-neet-digital-exams/",
+      "title": "Supreme Court seeks cybersecurity details for NEET digital exams",
+      "summary": "The Supreme Court has directed the NTA to provide cybersecurity arrangements for digital NEET exams, particularly for storing question papers and materials.",
+      "content_text": "The Supreme Court hearing the NEET paper leak case asked the National Testing Agency to detail cybersecurity measures for digital exams, especially for storing question papers. The court emphasized reforms must be implemented, not just remain on paper.\n- Supreme Court hearing NEET paper leak case\n- Court seeks cybersecurity details for digital exams\n- Focus on question paper storage security\n- NTA listed exam reforms\n- Court says reforms must be implemented",
+      "date_published": "2026-12-15T05:07:59.493Z",
+      "date_modified": "2026-12-15T05:07:59.493Z",
+      "tags": [
+        "NEET",
+        "neet",
+        "paper leak",
+        "supreme court",
+        "cybersecurity",
+        "digital exams",
+        "nta"
+      ],
+      "image": "https://news.thunderstudy.online/og/supreme-court-seeks-cybersecurity-details-for-neet-digital-exams.png",
+      "external_url": "https://www.hindustantimes.com/education/news/neet-paper-leak-case-nta-lists-exam-reforms-sc-says-it-must-not-remain-on-paper-101797310072004.html"
+    },
+    {
       "id": "https://news.thunderstudy.online/news/daily-briefing-15-december-2026/",
       "url": "https://news.thunderstudy.online/news/daily-briefing-15-december-2026/",
       "title": "Daily Briefing: 2 stories to know on 15 December 2026",
@@ -727,25 +747,6 @@
         "study briefing"
       ],
       "image": "https://news.thunderstudy.online/og/study-briefing-5-december-2026.png"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/iit-guwahati-placements-850-offers-from-135-firms-in-two-days/",
-      "url": "https://news.thunderstudy.online/study/iit-guwahati-placements-850-offers-from-135-firms-in-two-days/",
-      "title": "IIT Guwahati placements: 850 offers from 135 firms in two days",
-      "summary": "IIT Guwahati's 2027 placement drive recorded more than 850 offers from 135 companies in its first two days, with AI and software roles in demand.",
-      "content_text": "IIT Guwahati's 2027 placement drive recorded more than 850 offers from 135 companies within its first two days. The institute's figures are about 10% ahead of the same period last year, and roles in artificial intelligence and software were among those in demand during the opening days of the drive.\n- More than 850 offers were made in the first two days of IIT Guwahati's 2027 placement drive.\n- A total of 135 companies took part in the opening days of the drive.\n- The first two days were about 10% ahead of the same period last year.\n- AI and software roles were in demand during the drive.",
-      "date_published": "2026-12-05T04:28:45.103Z",
-      "date_modified": "2026-12-05T04:28:45.103Z",
-      "tags": [
-        "JEE",
-        "iit guwahati placements",
-        "iit guwahati 2027",
-        "placement offers",
-        "campus recruitment",
-        "ai and software jobs"
-      ],
-      "image": "https://news.thunderstudy.online/og/iit-guwahati-placements-850-offers-from-135-firms-in-two-days.png",
-      "external_url": "https://www.hindustantimes.com/education/news/iit-guwahati-placement-2027-850-offers-from-135-companies-made-in-first-two-days-ai-software-roles-in-demand-101796373661080.html"
     }
   ]
 }

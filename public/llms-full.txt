@@ -1,5 +1,18 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Supreme Court seeks cybersecurity details for NEET digital exams
+URL: https://news.thunderstudy.online/study/supreme-court-seeks-cybersecurity-details-for-neet-digital-exams/
+Published: 2026-12-15T05:07:59.493Z
+Topic: NEET
+Quick answer: The Supreme Court hearing the NEET paper leak case asked the National Testing Agency to detail cybersecurity measures for digital exams, especially for storing question papers. The court emphasized reforms must be implemented, not just remain on paper.
+Key points:
+- Supreme Court hearing NEET paper leak case
+- Court seeks cybersecurity details for digital exams
+- Focus on question paper storage security
+- NTA listed exam reforms
+- Court says reforms must be implemented
+Original source: Hindustan Times - https://www.hindustantimes.com/education/news/neet-paper-leak-case-nta-lists-exam-reforms-sc-says-it-must-not-remain-on-paper-101797310072004.html
+
 ## Daily Briefing: 2 stories to know on 15 December 2026
 URL: https://news.thunderstudy.online/news/daily-briefing-15-december-2026/
 Published: 2026-12-15T02:10:13.464Z
@@ -670,15 +683,3 @@ Key points:
 - Government sources claim NDA has 371 votes for the bill
 - Session held on November 30, 2026
 Original source: The Hindu - https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece
-
-## Saudi coalition and Houthis exchange strikes after warnings
-URL: https://news.thunderstudy.online/news/saudi-coalition-and-houthis-exchange-strikes-after-warnings/
-Published: 2026-11-30T01:48:48.592Z
-Topic: World
-Quick answer: The Houthis said they targeted the port in Jeddah as well as gas and military targets across Saudi Arabia, leading the Saudi-led coalition to respond by striking the Houthi-held port of Ras Isa in Yemen after evacuation warnings.
-Key points:
-- Houthis targeted Jeddah port and Saudi military sites
-- Saudi coalition struck Ras Isa port in Yemen
-- Exchange followed evacuation warnings
-- Both sides confirmed their respective strikes
-Original source: The Hindu - https://www.thehindu.com/news/international/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings/article71758870.ece

@@ -1,5 +1,55 @@
 [
   {
+    "id": "a5de6ca4f5",
+    "slug": "supreme-court-seeks-cybersecurity-details-for-neet-digital-exams",
+    "kind": "news",
+    "category": "neet",
+    "title": "Supreme Court seeks cybersecurity details for NEET digital exams",
+    "description": "The Supreme Court has directed the NTA to provide cybersecurity arrangements for digital NEET exams, particularly for storing question papers and materials.",
+    "quick": "The Supreme Court hearing the NEET paper leak case asked the National Testing Agency to detail cybersecurity measures for digital exams, especially for storing question papers. The court emphasized reforms must be implemented, not just remain on paper.",
+    "points": [
+      "Supreme Court hearing NEET paper leak case",
+      "Court seeks cybersecurity details for digital exams",
+      "Focus on question paper storage security",
+      "NTA listed exam reforms",
+      "Court says reforms must be implemented"
+    ],
+    "body": [
+      "The Supreme Court, while hearing the NEET paper leak case, directed the National Testing Agency to provide details of cybersecurity arrangements for digital examinations. The court specifically asked about measures for storing question papers and other materials.",
+      "The NTA presented a list of exam reforms during the hearing. The court observed that these reforms must be implemented effectively and not remain only on paper.",
+      "As exams shift to digital formats, securing question papers becomes critical to prevent leaks. The court's scrutiny aims to ensure robust systems protect exam integrity for students."
+    ],
+    "faq": [
+      {
+        "q": "What did the Supreme Court ask the NTA regarding digital exams?",
+        "a": "The court sought details of cybersecurity arrangements, particularly for storing question papers and other material."
+      },
+      {
+        "q": "What was the court's response to NTA's listed reforms?",
+        "a": "The court said the reforms must not remain on paper and must be implemented."
+      }
+    ],
+    "keywords": [
+      "neet",
+      "paper leak",
+      "supreme court",
+      "cybersecurity",
+      "digital exams",
+      "nta"
+    ],
+    "date": "2026-12-15T05:07:59.493Z",
+    "updated": "2026-12-15T05:07:59.493Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/education/news/neet-paper-leak-case-nta-lists-exam-reforms-sc-says-it-must-not-remain-on-paper-101797310072004.html",
+      "title": "NEET paper leak case: NTA lists exam reforms, SC says it must not remain on paper",
+      "published": "2026-12-15T04:52:14.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-news-2026-12-15",
     "slug": "daily-briefing-15-december-2026",
     "kind": "briefing",
