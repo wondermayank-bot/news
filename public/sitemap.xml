@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://news.thunderstudy.online/</loc><lastmod>2026-12-14T02:15:26.220Z</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://news.thunderstudy.online/</loc><lastmod>2026-12-15T02:10:13.464Z</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
   <url><loc>https://news.thunderstudy.online/study/</loc><lastmod>2026-12-14T05:15:10.746Z</lastmod><changefreq>hourly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://news.thunderstudy.online/category/india/</loc><lastmod>2026-12-05T01:52:12.411Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://news.thunderstudy.online/category/world/</loc><lastmod>2026-12-06T01:41:15.474Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://news.thunderstudy.online/category/india/</loc><lastmod>2026-12-15T02:10:12.464Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://news.thunderstudy.online/category/world/</loc><lastmod>2026-12-15T02:09:12.464Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/business/</loc><lastmod>2026-12-14T02:15:26.220Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/technology/</loc><lastmod>2026-12-08T01:46:41.594Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/science/</loc><lastmod>2026-12-05T01:54:12.411Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/sports/</loc><lastmod>2026-12-11T02:09:13.844Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://news.thunderstudy.online/category/briefing/</loc><lastmod>2026-12-11T02:12:14.844Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://news.thunderstudy.online/category/briefing/</loc><lastmod>2026-12-15T02:10:13.464Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/cbse/</loc><lastmod>2026-12-12T04:53:51.680Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/jee/</loc><lastmod>2026-12-14T05:14:09.746Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/neet/</loc><lastmod>2026-12-08T04:33:34.693Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -17,13 +17,16 @@
   <url><loc>https://news.thunderstudy.online/category/mp/</loc><lastmod>2026-11-17T04:21:31.161Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/more/</loc><lastmod>2026-12-13T05:28:55.978Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/study-briefing/</loc><lastmod>2026-12-14T05:15:10.746Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://news.thunderstudy.online/archive/</loc><lastmod>2026-12-14T05:15:10.746Z</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://news.thunderstudy.online/about/</loc><lastmod>2026-12-14T05:15:10.746Z</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://news.thunderstudy.online/contact/</loc><lastmod>2026-12-14T05:15:10.746Z</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://news.thunderstudy.online/privacy/</loc><lastmod>2026-12-14T05:15:10.746Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://news.thunderstudy.online/terms/</loc><lastmod>2026-12-14T05:15:10.746Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://news.thunderstudy.online/disclaimer/</loc><lastmod>2026-12-14T05:15:10.746Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://news.thunderstudy.online/corrections/</loc><lastmod>2026-12-14T05:15:10.746Z</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://news.thunderstudy.online/archive/</loc><lastmod>2026-12-15T02:10:13.464Z</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://news.thunderstudy.online/about/</loc><lastmod>2026-12-15T02:10:13.464Z</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://news.thunderstudy.online/contact/</loc><lastmod>2026-12-15T02:10:13.464Z</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://news.thunderstudy.online/privacy/</loc><lastmod>2026-12-15T02:10:13.464Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://news.thunderstudy.online/terms/</loc><lastmod>2026-12-15T02:10:13.464Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://news.thunderstudy.online/disclaimer/</loc><lastmod>2026-12-15T02:10:13.464Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://news.thunderstudy.online/corrections/</loc><lastmod>2026-12-15T02:10:13.464Z</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://news.thunderstudy.online/news/daily-briefing-15-december-2026/</loc><lastmod>2026-12-15T02:10:13.464Z</lastmod><changefreq>never</changefreq><priority>0.6</priority><image:image><image:loc>https://news.thunderstudy.online/og/daily-briefing-15-december-2026.png</image:loc><image:title>Daily Briefing: 2 stories to know on 15 December 2026</image:title></image:image></url>
+  <url><loc>https://news.thunderstudy.online/news/families-clash-with-police-near-bengal-mine-where-workers-trapped/</loc><lastmod>2026-12-15T02:10:12.464Z</lastmod><changefreq>never</changefreq><priority>0.7</priority><image:image><image:loc>https://news.thunderstudy.online/og/families-clash-with-police-near-bengal-mine-where-workers-trapped.png</image:loc><image:title>Families clash with police near Bengal mine where workers trapped</image:title></image:image></url>
+  <url><loc>https://news.thunderstudy.online/news/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/</loc><lastmod>2026-12-15T02:09:12.464Z</lastmod><changefreq>never</changefreq><priority>0.7</priority><image:image><image:loc>https://news.thunderstudy.online/og/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua.png</image:loc><image:title>Colombia cuts diplomatic ties with Cuba and Nicaragua</image:title></image:image></url>
   <url><loc>https://news.thunderstudy.online/study/study-briefing-14-december-2026/</loc><lastmod>2026-12-14T05:15:10.746Z</lastmod><changefreq>never</changefreq><priority>0.6</priority><image:image><image:loc>https://news.thunderstudy.online/og/study-briefing-14-december-2026.png</image:loc><image:title>Study Briefing: 2 exam and job updates for 14 December 2026</image:title></image:image></url>
   <url><loc>https://news.thunderstudy.online/study/sbi-careers-gm-and-chief-ai-officer-interview-schedule/</loc><lastmod>2026-12-14T05:15:09.746Z</lastmod><changefreq>never</changefreq><priority>0.7</priority><image:image><image:loc>https://news.thunderstudy.online/og/sbi-careers-gm-and-chief-ai-officer-interview-schedule.png</image:loc><image:title>SBI Careers: GM &amp; CHIEF AI OFFICER – INTERVIEW SCHEDULE</image:title></image:image></url>
   <url><loc>https://news.thunderstudy.online/study/cgbse-may-reschedule-class-12-exams-due-to-jee-main-clash/</loc><lastmod>2026-12-14T05:14:09.746Z</lastmod><changefreq>never</changefreq><priority>0.7</priority><image:image><image:loc>https://news.thunderstudy.online/og/cgbse-may-reschedule-class-12-exams-due-to-jee-main-clash.png</image:loc><image:title>CGBSE may reschedule Class 12 exams due to JEE Main clash</image:title></image:image></url>

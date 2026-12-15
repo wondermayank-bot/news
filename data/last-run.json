@@ -1,28 +1,28 @@
 {
-  "at": "2026-12-14T05:21:33.761Z",
-  "section": "study",
-  "sectionName": "Study News",
-  "time": "9:00 AM IST",
+  "at": "2026-12-15T02:14:26.434Z",
+  "section": "news",
+  "sectionName": "News",
+  "time": "6:00 AM IST",
   "added": 2,
-  "sectionUrl": "https://news.thunderstudy.online/study/",
-  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-14-december-2026/",
+  "sectionUrl": "https://news.thunderstudy.online/",
+  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-15-december-2026/",
   "items": [
     {
-      "title": "SBI Careers: GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE",
-      "url": "https://news.thunderstudy.online/study/sbi-careers-gm-and-chief-ai-officer-interview-schedule/",
-      "category": "Banking",
-      "official": true
+      "title": "Families clash with police near Bengal mine where workers trapped",
+      "url": "https://news.thunderstudy.online/news/families-clash-with-police-near-bengal-mine-where-workers-trapped/",
+      "category": "India",
+      "official": false
     },
     {
-      "title": "CGBSE may reschedule Class 12 exams due to JEE Main clash",
-      "url": "https://news.thunderstudy.online/study/cgbse-may-reschedule-class-12-exams-due-to-jee-main-clash/",
-      "category": "JEE",
+      "title": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
+      "url": "https://news.thunderstudy.online/news/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/",
+      "category": "World",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/sbi-careers-gm-and-chief-ai-officer-interview-schedule/",
-    "https://news.thunderstudy.online/study/cgbse-may-reschedule-class-12-exams-due-to-jee-main-clash/",
+    "https://news.thunderstudy.online/news/families-clash-with-police-near-bengal-mine-where-workers-trapped/",
+    "https://news.thunderstudy.online/news/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",

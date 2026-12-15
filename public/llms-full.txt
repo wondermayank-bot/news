@@ -1,5 +1,38 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Daily Briefing: 2 stories to know on 15 December 2026
+URL: https://news.thunderstudy.online/news/daily-briefing-15-december-2026/
+Published: 2026-12-15T02:10:13.464Z
+Topic: Daily Briefing
+Quick answer: Top stories on 15 December 2026: Families clash with police near Bengal mine where workers trapped; Colombia cuts diplomatic ties with Cuba and Nicaragua.
+Key points:
+- Families clash with police near Bengal mine where workers trapped
+- Colombia cuts diplomatic ties with Cuba and Nicaragua
+
+## Families clash with police near Bengal mine where workers trapped
+URL: https://news.thunderstudy.online/news/families-clash-with-police-near-bengal-mine-where-workers-trapped/
+Published: 2026-12-15T02:10:12.464Z
+Topic: India
+Quick answer: Families of workers trapped in a mine at Chinakuri near Asansol clashed with police while demanding answers. Authorities imposed prohibitory orders to prevent large gatherings. Relatives accuse mine operators of neglecting safety precautions.
+Key points:
+- Workers trapped in Chinakuri mine near Asansol
+- Families protest and clash with police
+- Prohibitory orders ban large gatherings
+- Operators accused of safety failures
+Original source: The Hindu - https://www.thehindu.com/news/national/west-bengal/sleepless-night-anxious-wait-families-keep-vigil-as-48-workers-remain-trapped-in-asansol-mine/article71812671.ece
+
+## Colombia cuts diplomatic ties with Cuba and Nicaragua
+URL: https://news.thunderstudy.online/news/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/
+Published: 2026-12-15T02:09:12.464Z
+Topic: World
+Quick answer: Colombia's president announced the severing of diplomatic relations with Cuba and Nicaragua, citing alleged human rights violations in both leftist-led nations. Cuban and Nicaraguan diplomatic personnel were given a 24-hour deadline to depart Colombia.
+Key points:
+- Colombia severs diplomatic relations with Cuba and Nicaragua
+- President cites alleged human rights violations in both countries
+- Cuban and Nicaraguan diplomats ordered to leave within 24 hours
+- Cuba and Nicaragua described as leftist-led governments
+Original source: The Hindu - https://www.thehindu.com/news/international/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-president/article71816367.ece
+
 ## Study Briefing: 2 exam and job updates for 14 December 2026
 URL: https://news.thunderstudy.online/study/study-briefing-14-december-2026/
 Published: 2026-12-14T05:15:10.746Z
@@ -649,35 +682,3 @@ Key points:
 - Exchange followed evacuation warnings
 - Both sides confirmed their respective strikes
 Original source: The Hindu - https://www.thehindu.com/news/international/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings/article71758870.ece
-
-## Study Briefing: 2 exam and job updates for 29 November 2026
-URL: https://news.thunderstudy.online/study/study-briefing-29-november-2026/
-Published: 2026-11-29T04:27:04.135Z
-Topic: Study Briefing
-Quick answer: Exam and job updates on 29 November 2026: IBPS: SIDBI Recruitment of Officers Registration From 21-Nov-2026; NEET required for Allied Health courses; check NCAHP portal.
-Key points:
-- IBPS: SIDBI Recruitment of Officers Registration From 21-Nov-2026
-- NEET required for Allied Health courses; check NCAHP portal
-
-## IBPS: SIDBI Recruitment of Officers Registration From 21-Nov-2026
-URL: https://news.thunderstudy.online/study/ibps-sidbi-recruitment-of-officers-registration-from-21-nov-2026/
-Published: 2026-11-29T04:27:03.135Z
-Topic: Banking
-Quick answer: IBPS has posted a new official notice titled "SIDBI Recruitment of Officers Registration From 21-Nov-2026". This page links to the official source so you can read the full details.
-Key points:
-- Issued by: IBPS
-- Notice title: SIDBI Recruitment of Officers Registration From 21-Nov-2026
-- Always confirm dates, eligibility and fees on the official website.
-Original source: IBPS - https://ibpsreg.ibps.in/sidbimay26/
-
-## NEET required for Allied Health courses; check NCAHP portal
-URL: https://news.thunderstudy.online/study/neet-required-for-allied-health-courses-check-ncahp-portal/
-Published: 2026-11-29T04:26:03.135Z
-Topic: NEET
-Quick answer: Students applying for Allied Health programmes should monitor the NCAHP portal for curriculum notifications specific to their intended course, as NEET is required for admission.
-Key points:
-- NEET mandatory for Allied Health admissions
-- Check NCAHP portal for curriculum notifications
-- Notifications vary by specific course
-- The Hindu reported this on November 29, 2026
-Original source: The Hindu - https://www.thehindu.com/education/what-the-neet-requirement-for-allied-health-programmes-means-for-students/article71723857.ece
