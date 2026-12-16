@@ -1,5 +1,18 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Jharkhand student with disability admitted to IIT Delhi computer science
+URL: https://news.thunderstudy.online/study/jharkhand-student-with-disability-admitted-to-iit-delhi-computer-science/
+Published: 2026-12-16T14:35:26.974Z
+Topic: JEE
+Quick answer: Lakhan Mahali, from a low-income family in rural Jharkhand, gained admission to IIT Delhi's computer science program in 2025. He has a disability that makes extended writing painful.
+Key points:
+- Lakhan Mahali is from rural Jharkhand
+- He comes from a low-income family
+- Admitted to IIT Delhi in 2025
+- Studies computer science
+- Has a condition causing pain when writing for long periods
+Original source: Hindustan Times - https://www.hindustantimes.com/education/success-stories/from-rural-jharkhand-to-iit-delhi-how-lakhan-mahali-overcame-disability-to-secure-admission-to-computer-science-101797420001782.html
+
 ## Daily Briefing: 5 stories to know on 16 December 2026
 URL: https://news.thunderstudy.online/news/daily-briefing-16-december-2026/
 Published: 2026-12-16T11:50:46.584Z
@@ -676,15 +689,3 @@ Key points:
 - Cut-off rate stood at 5.51% and weighted average rate at 5.52%.
 - No partial allotment applied at the cut-off rate.
 Original source: RBI - https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64109
-
-## Nvidia counsel testifies on Huang affair security probe
-URL: https://news.thunderstudy.online/news/nvidia-counsel-testifies-on-huang-affair-security-probe/
-Published: 2026-12-03T02:58:55.323Z
-Topic: Business
-Quick answer: Nvidia's general counsel Tim Teter testified behind closed doors to House committees investigating potential national security risks stemming from CEO Jensen Huang's affair with a businesswoman. Representative Meeks disclosed that a person described as a Chinese spy had sought employment from Huang.
-Key points:
-- Tim Teter testified in closed-door House interview
-- Probe examines national security risks from Huang affair
-- Rep Meeks revealed alleged Chinese spy sought job from Huang
-- Session lasted a full day
-Original source: Mint - https://www.livemint.com/companies/news/chinese-spy-asked-jensen-huang-for-job-what-nvidias-tim-teter-told-us-lawmakers-during-testimony-rep-meeks-reveals-11796265184602.html

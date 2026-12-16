@@ -1,5 +1,54 @@
 [
   {
+    "id": "65595851da",
+    "slug": "jharkhand-student-with-disability-admitted-to-iit-delhi-computer-science",
+    "kind": "news",
+    "category": "jee",
+    "title": "Jharkhand student with disability admitted to IIT Delhi computer science",
+    "description": "Lakhan Mahali from rural Jharkhand secured IIT Delhi admission in 2025 despite a condition causing pain during extended writing.",
+    "quick": "Lakhan Mahali, from a low-income family in rural Jharkhand, gained admission to IIT Delhi's computer science program in 2025. He has a disability that makes extended writing painful.",
+    "points": [
+      "Lakhan Mahali is from rural Jharkhand",
+      "He comes from a low-income family",
+      "Admitted to IIT Delhi in 2025",
+      "Studies computer science",
+      "Has a condition causing pain when writing for long periods"
+    ],
+    "body": [
+      "Lakhan Mahali, a student from a low-income family in rural Jharkhand, has been admitted to the computer science program at IIT Delhi for the 2025 academic year.",
+      "Mahali has a disability that makes extended writing painful, which presented additional challenges during his preparation and examination process."
+    ],
+    "faq": [
+      {
+        "q": "Who is Lakhan Mahali?",
+        "a": "A student from a low-income family in rural Jharkhand who was admitted to IIT Delhi's computer science program in 2025."
+      },
+      {
+        "q": "What disability does Lakhan Mahali have?",
+        "a": "A condition that makes extended writing painful."
+      }
+    ],
+    "keywords": [
+      "iit delhi",
+      "jharkhand",
+      "disability",
+      "computer science",
+      "jee",
+      "low-income"
+    ],
+    "date": "2026-12-16T14:35:26.974Z",
+    "updated": "2026-12-16T14:35:26.974Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/education/success-stories/from-rural-jharkhand-to-iit-delhi-how-lakhan-mahali-overcame-disability-to-secure-admission-to-computer-science-101797420001782.html",
+      "title": "From rural Jharkhand to IIT Delhi: How Lakhan Mahali overcame disability to secure admission to computer science",
+      "published": "2026-12-16T11:23:34.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-news-2026-12-16",
     "slug": "daily-briefing-16-december-2026",
     "kind": "briefing",
