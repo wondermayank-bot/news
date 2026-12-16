@@ -1,5 +1,78 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Daily Briefing: 5 stories to know on 16 December 2026
+URL: https://news.thunderstudy.online/news/daily-briefing-16-december-2026/
+Published: 2026-12-16T11:50:46.584Z
+Topic: Daily Briefing
+Quick answer: Top stories on 16 December 2026: Trump hosts Xi at Florida club amid trade tensions; VIP launches Savoy Paris premium luggage line; Delhi NCR tops Uber India markets in 2026; ISRO tests Gaganyaan main parachute with new reefing system; LSG buys Siddharth Joon for ₹19.75 crore, record for uncapped player.
+Key points:
+- Trump hosts Xi at Florida club amid trade tensions
+- VIP launches Savoy Paris premium luggage line
+- Delhi NCR tops Uber India markets in 2026
+- ISRO tests Gaganyaan main parachute with new reefing system
+- LSG buys Siddharth Joon for ₹19.75 crore, record for uncapped player
+
+## Trump hosts Xi at Florida club amid trade tensions
+URL: https://news.thunderstudy.online/news/trump-hosts-xi-at-florida-club-amid-trade-tensions/
+Published: 2026-12-16T11:50:45.584Z
+Topic: World
+Quick answer: U.S. President Donald Trump hosted Chinese President Xi Jinping at his Miami-area golf club during the G20 summit, providing VIP treatment despite ongoing friction over trade and global conflicts. Their meetings produced little substantive outcome.
+Key points:
+- Trump hosted Xi at his Florida golf club during G20
+- VIP treatment given despite trade and geopolitical tensions
+- Meetings yielded minimal substantive results
+- Trump's hosting focus centered on Xi
+Original source: The Hindu - https://www.thehindu.com/news/international/trump-gives-xi-the-vip-treatment-at-g20-but-little-substance-followed-their-meetings/article71820028.ece
+
+## VIP launches Savoy Paris premium luggage line
+URL: https://news.thunderstudy.online/news/vip-launches-savoy-paris-premium-luggage-line/
+Published: 2026-12-16T11:49:45.584Z
+Topic: Business
+Quick answer: VIP Industries has launched a new premium luggage brand called Savoy Paris. The move aims to recapture high-end market position after the company exited the Carlton brand, which rival Safari Industries has now taken over in India. VIP is targeting higher profit margins through premium products.
+Key points:
+- VIP launches Savoy Paris premium luggage brand
+- Move follows VIP's exit from Carlton brand
+- Safari Industries takes over Carlton in India
+- VIP targets higher margins with premium products
+- Company aims to reclaim premium market position
+Original source: Mint - https://www.livemint.com/companies/news/vip-launches-savoy-paris-to-reclaim-premium-ground-after-carlton-exit-11797411986691.html
+
+## Delhi NCR tops Uber India markets in 2026
+URL: https://news.thunderstudy.online/news/delhi-ncr-tops-uber-india-markets-in-2026/
+Published: 2026-12-16T11:48:45.584Z
+Topic: Technology
+Quick answer: Uber's 2026 India data shows Delhi NCR is its busiest market. Friday recorded the highest average daily trips, while Sunday had the lowest overall daily average despite capturing the highest share of late-night travel across the week.
+Key points:
+- Delhi NCR is Uber's busiest market in India for 2026
+- Friday logged the highest average daily trips
+- Sunday recorded the lowest overall daily average
+- Sunday captured highest share of late-night travel
+Original source: The Hindu - https://www.thehindu.com/sci-tech/technology/how-india-ubered-2026-delhi-ncr-ubers-busiest-market-in-india/article71821710.ece
+
+## ISRO tests Gaganyaan main parachute with new reefing system
+URL: https://news.thunderstudy.online/news/isro-tests-gaganyaan-main-parachute-with-new-reefing-system/
+Published: 2026-12-16T11:47:45.584Z
+Topic: Science
+Quick answer: ISRO conducted a test in Sheopur, Madhya Pradesh, to validate the main parachute design for the Gaganyaan mission. The test introduced a two-stage reefing configuration in a parachute system for the first time in India, according to the space agency.
+Key points:
+- ISRO tested Gaganyaan main parachute design in Sheopur, Madhya Pradesh
+- Test used two-stage reefing configuration for first time in India
+- Space agency said test validates parachute system for human spaceflight
+Original source: The Hindu - https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece
+
+## LSG buys Siddharth Joon for ₹19.75 crore, record for uncapped player
+URL: https://news.thunderstudy.online/news/lsg-buys-siddharth-joon-for-19-75-crore-record-for-uncapped-player/
+Published: 2026-12-16T11:46:45.584Z
+Topic: Sports
+Quick answer: At the IPL 2027 mini-auction, Lucknow Super Giants bought wicketkeeper Siddharth Joon for ₹19.75 crore, setting a new record for the most expensive uncapped player in IPL history. Earlier, Mumbai Indians acquired Matheesha Pathirana for ₹28 crore, the highest bid ever in IPL history.
+Key points:
+- LSG signs Siddharth Joon for ₹19.75 crore at IPL 2027 mini-auction
+- Joon becomes most expensive uncapped player in IPL history
+- Joon is a wicketkeeper
+- Mumbai Indians bought Matheesha Pathirana for ₹28 crore earlier
+- Pathirana's bid is highest in IPL history
+Original source: The Hindu - https://www.thehindu.com/sport/cricket/indian-premier-league-2027-mini-auction-live-updates-december-16-2026/article71820743.ece
+
 ## Supreme Court seeks cybersecurity details for NEET digital exams
 URL: https://news.thunderstudy.online/study/supreme-court-seeks-cybersecurity-details-for-neet-digital-exams/
 Published: 2026-12-15T05:07:59.493Z
@@ -615,71 +688,3 @@ Key points:
 - Rep Meeks revealed alleged Chinese spy sought job from Huang
 - Session lasted a full day
 Original source: Mint - https://www.livemint.com/companies/news/chinese-spy-asked-jensen-huang-for-job-what-nvidias-tim-teter-told-us-lawmakers-during-testimony-rep-meeks-reveals-11796265184602.html
-
-## IBPS: Link for Selecting Examination Centre for Direct Recruitment of Server…
-URL: https://news.thunderstudy.online/study/ibps-link-for-selecting-examination-centre-for-direct-recruitment-of/
-Published: 2026-12-02T05:35:45.420Z
-Topic: Banking
-Quick answer: IBPS has posted a new official notice titled "Link for Selecting Examination Centre for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis in IBPS". This page links to the official source so you can read the full details.
-Key points:
-- Issued by: IBPS
-- Notice title: Link for Selecting Examination Centre for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis in IBPS
-- Always confirm dates, eligibility and fees on the official website.
-Original source: IBPS - https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26/
-
-## Republican chairs criticize Nvidia CEO after Congress hearing
-URL: https://news.thunderstudy.online/news/republican-chairs-criticize-nvidia-ceo-after-congress-hearing/
-Published: 2026-12-02T02:46:49.731Z
-Topic: World
-Quick answer: Two Republican committee chairmen accused Nvidia CEO Jensen Huang of willful blindness following a congressional grilling. Their criticism contrasts with President Donald Trump, who has continued to support Huang throughout the situation.
-Key points:
-- Republican chairs accuse Nvidia CEO of willful blindness
-- Criticism follows congressional hearing
-- Trump maintains support for Huang
-- Chairs' stance differs from president's position
-Original source: The Hindu - https://www.thehindu.com/news/international/nvidia-chief-accused-of-willful-blindness-after-us-congress-grilling/article71767697.ece
-
-## SBI Careers: APPLY ONLINE (30.11.2026 TO 20.12.2026)
-URL: https://news.thunderstudy.online/study/sbi-careers-apply-online-30-11-2026-to-20-12-2026/
-Published: 2026-12-01T05:34:39.327Z
-Topic: Banking
-Quick answer: SBI Careers has posted a new official notice titled "APPLY ONLINE (30.11.2026 TO 20.12.2026)". This page links to the official source so you can read the full details.
-Key points:
-- Issued by: SBI Careers
-- Notice title: APPLY ONLINE (30.11.2026 TO 20.12.2026)
-- Always confirm dates, eligibility and fees on the official website.
-Original source: SBI Careers - https://ibpsreg.ibps.in/sbirajmoct26/
-
-## Daily Briefing: 3 stories to know on 30 November 2026
-URL: https://news.thunderstudy.online/news/daily-briefing-30-november-2026/
-Published: 2026-11-30T01:52:49.592Z
-Topic: Daily Briefing
-Quick answer: Top stories on 30 November 2026: Smartphone prices up about 17% in 12 months, laptops and tablets also rise; Special Parliament session on delimitation; amendment bill likely today; Saudi coalition and Houthis exchange strikes after warnings.
-Key points:
-- Smartphone prices up about 17% in 12 months, laptops and tablets also rise
-- Special Parliament session on delimitation; amendment bill likely today
-- Saudi coalition and Houthis exchange strikes after warnings
-
-## Smartphone prices up about 17% in 12 months, laptops and tablets also rise
-URL: https://news.thunderstudy.online/news/smartphone-prices-up-about-17-in-12-months-laptops-and-tablets-also-rise/
-Published: 2026-11-30T01:52:48.592Z
-Topic: Technology
-Quick answer: Smartphone prices climbed around 17% in the last 12 months, while laptops and tablets rose 13.5% and 13.3% respectively. Chipmaker SK hynix expects memory demand to exceed supply through 2030, and research firm Techarc expects cost pressures on memory-intensive electronics to continue through 2027.
-Key points:
-- Smartphone prices increased around 17% over the last 12 months.
-- Laptop prices rose 13.5% and tablet prices 13.3% in the same period.
-- SK hynix projects memory demand will exceed supply through 2030.
-- Techarc expects cost pressures on memory-intensive electronics to persist through 2027.
-Original source: The Hindu - https://www.thehindu.com/sci-tech/technology/smartphone-prices-surged-around-17-in-last-12-months-laptops-and-tablets-rose-135-and-133/article71753854.ece
-
-## Special Parliament session on delimitation; amendment bill likely today
-URL: https://news.thunderstudy.online/news/special-parliament-session-on-delimitation-amendment-bill-likely-today/
-Published: 2026-11-30T01:49:48.592Z
-Topic: India
-Quick answer: A special parliamentary session on delimitation began today with the government likely to table a Constitutional Amendment Bill. Official sources say the ruling NDA is confident of securing 371 votes in favour of the legislation.
-Key points:
-- Special Parliament session on delimitation convened
-- Constitutional Amendment Bill expected to be tabled today
-- Government sources claim NDA has 371 votes for the bill
-- Session held on November 30, 2026
-Original source: The Hindu - https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece

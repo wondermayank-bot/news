@@ -1,5 +1,315 @@
 [
   {
+    "id": "briefing-news-2026-12-16",
+    "slug": "daily-briefing-16-december-2026",
+    "kind": "briefing",
+    "category": "briefing",
+    "title": "Daily Briefing: 5 stories to know on 16 December 2026",
+    "description": "Your 16 December 2026 news briefing: Trump hosts Xi at Florida club amid trade tensions; VIP launches Savoy Paris premium luggage line; Delhi NCR tops Uber…",
+    "quick": "Top stories on 16 December 2026: Trump hosts Xi at Florida club amid trade tensions; VIP launches Savoy Paris premium luggage line; Delhi NCR tops Uber India markets in 2026; ISRO tests Gaganyaan main parachute with new reefing system; LSG buys Siddharth Joon for ₹19.75 crore, record for uncapped player.",
+    "points": [
+      "Trump hosts Xi at Florida club amid trade tensions",
+      "VIP launches Savoy Paris premium luggage line",
+      "Delhi NCR tops Uber India markets in 2026",
+      "ISRO tests Gaganyaan main parachute with new reefing system",
+      "LSG buys Siddharth Joon for ₹19.75 crore, record for uncapped player"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "trump-hosts-xi-at-florida-club-amid-trade-tensions",
+        "title": "Trump hosts Xi at Florida club amid trade tensions",
+        "description": "U.S. President Trump gave Chinese leader Xi Jinping VIP treatment at his Miami-area golf club during G20, but meetings yielded little substantive progress on…",
+        "category": "world"
+      },
+      {
+        "slug": "vip-launches-savoy-paris-premium-luggage-line",
+        "title": "VIP launches Savoy Paris premium luggage line",
+        "description": "Luggage maker VIP introduces Savoy Paris brand to regain premium market share after losing Carlton to rival Safari Industries in India.",
+        "category": "business"
+      },
+      {
+        "slug": "delhi-ncr-tops-uber-india-markets-in-2026",
+        "title": "Delhi NCR tops Uber India markets in 2026",
+        "description": "Uber's 2026 India report reveals Delhi NCR as its busiest market, with Fridays recording highest daily trips and Sundays leading late-night travel share.",
+        "category": "technology"
+      },
+      {
+        "slug": "isro-tests-gaganyaan-main-parachute-with-new-reefing-system",
+        "title": "ISRO tests Gaganyaan main parachute with new reefing system",
+        "description": "ISRO conducted a test in Sheopur, Madhya Pradesh, validating the main parachute design for India's Gaganyaan mission using a two-stage reefing configuration.",
+        "category": "science"
+      },
+      {
+        "slug": "lsg-buys-siddharth-joon-for-19-75-crore-record-for-uncapped-player",
+        "title": "LSG buys Siddharth Joon for ₹19.75 crore, record for uncapped player",
+        "description": "Lucknow Super Giants purchase wicketkeeper Siddharth Joon for ₹19.75 crore at IPL 2027 mini-auction, making him the most expensive uncapped player in IPL…",
+        "category": "sports"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top news stories on 16 December 2026?",
+        "a": "The top stories on 16 December 2026 are: Trump hosts Xi at Florida club amid trade tensions; VIP launches Savoy Paris premium luggage line; Delhi NCR tops Uber India markets in 2026; ISRO tests Gaganyaan main parachute with new reefing system; LSG buys Siddharth Joon for ₹19.75 crore, record for uncapped player."
+      },
+      {
+        "q": "When is the daily briefing published?",
+        "a": "The ThunderStudy News daily briefing is published every morning at 6:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "daily news briefing",
+      "today headlines",
+      "india news today",
+      "top stories"
+    ],
+    "date": "2026-12-16T11:50:46.584Z",
+    "updated": "2026-12-16T11:50:46.584Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "d70b3ec600",
+    "slug": "trump-hosts-xi-at-florida-club-amid-trade-tensions",
+    "kind": "news",
+    "category": "world",
+    "title": "Trump hosts Xi at Florida club amid trade tensions",
+    "description": "U.S. President Trump gave Chinese leader Xi Jinping VIP treatment at his Miami-area golf club during G20, but meetings yielded little substantive progress on…",
+    "quick": "U.S. President Donald Trump hosted Chinese President Xi Jinping at his Miami-area golf club during the G20 summit, providing VIP treatment despite ongoing friction over trade and global conflicts. Their meetings produced little substantive outcome.",
+    "points": [
+      "Trump hosted Xi at his Florida golf club during G20",
+      "VIP treatment given despite trade and geopolitical tensions",
+      "Meetings yielded minimal substantive results",
+      "Trump's hosting focus centered on Xi"
+    ],
+    "body": [
+      "U.S. President Donald Trump hosted Chinese President Xi Jinping at his Miami-area golf club during the G20 summit. Trump's hosting duties were notably focused on Xi despite existing friction between the two nations.",
+      "The leaders have ongoing disagreements over trade policies and global conflicts. According to the report, Trump extended VIP treatment to Xi during the visit.",
+      "However, the meetings between the two leaders resulted in little substantive progress on the issues dividing them. The diplomatic engagement did not produce significant outcomes on trade or geopolitical disputes."
+    ],
+    "faq": [
+      {
+        "q": "Where did Trump meet Xi during the G20?",
+        "a": "At Trump's Miami-area golf club in Florida."
+      },
+      {
+        "q": "Did the Trump-Xi meetings produce any major agreements?",
+        "a": "No, the meetings yielded little substantive progress on trade or global conflicts."
+      }
+    ],
+    "keywords": [
+      "trump",
+      "xi jinping",
+      "g20",
+      "trade tensions",
+      "florida",
+      "diplomacy"
+    ],
+    "date": "2026-12-16T11:50:45.584Z",
+    "updated": "2026-12-16T11:50:45.584Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/trump-gives-xi-the-vip-treatment-at-g20-but-little-substance-followed-their-meetings/article71820028.ece",
+      "title": "Trump gives Xi the VIP treatment at G20, but little substance followed their meetings",
+      "published": "2026-12-16T10:49:11.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "709e71808e",
+    "slug": "vip-launches-savoy-paris-premium-luggage-line",
+    "kind": "news",
+    "category": "business",
+    "title": "VIP launches Savoy Paris premium luggage line",
+    "description": "Luggage maker VIP introduces Savoy Paris brand to regain premium market share after losing Carlton to rival Safari Industries in India.",
+    "quick": "VIP Industries has launched a new premium luggage brand called Savoy Paris. The move aims to recapture high-end market position after the company exited the Carlton brand, which rival Safari Industries has now taken over in India. VIP is targeting higher profit margins through premium products.",
+    "points": [
+      "VIP launches Savoy Paris premium luggage brand",
+      "Move follows VIP's exit from Carlton brand",
+      "Safari Industries takes over Carlton in India",
+      "VIP targets higher margins with premium products",
+      "Company aims to reclaim premium market position"
+    ],
+    "body": [
+      "VIP Industries has introduced a new premium luggage brand named Savoy Paris. The launch comes after the company exited its previous premium brand, Carlton.",
+      "Rival company Safari Industries has taken over the Carlton brand in India. VIP is now focusing on premium products to achieve higher profit margins and regain its position in the high-end luggage segment."
+    ],
+    "faq": [
+      {
+        "q": "What is Savoy Paris?",
+        "a": "Savoy Paris is a new premium luggage brand launched by VIP Industries."
+      },
+      {
+        "q": "Why did VIP launch a new premium brand?",
+        "a": "VIP launched Savoy Paris to reclaim premium market ground after exiting the Carlton brand, which Safari Industries now operates in India."
+      }
+    ],
+    "keywords": [
+      "vip industries",
+      "savoy paris",
+      "luggage",
+      "premium brands",
+      "safari industries",
+      "carlton"
+    ],
+    "date": "2026-12-16T11:49:45.584Z",
+    "updated": "2026-12-16T11:49:45.584Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "Mint",
+      "url": "https://www.livemint.com/companies/news/vip-launches-savoy-paris-to-reclaim-premium-ground-after-carlton-exit-11797411986691.html",
+      "title": "VIP launches Savoy Paris to reclaim premium ground after Carlton exit",
+      "published": "2026-12-16T11:40:04.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "659c060e32",
+    "slug": "delhi-ncr-tops-uber-india-markets-in-2026",
+    "kind": "news",
+    "category": "technology",
+    "title": "Delhi NCR tops Uber India markets in 2026",
+    "description": "Uber's 2026 India report reveals Delhi NCR as its busiest market, with Fridays recording highest daily trips and Sundays leading late-night travel share.",
+    "quick": "Uber's 2026 India data shows Delhi NCR is its busiest market. Friday recorded the highest average daily trips, while Sunday had the lowest overall daily average despite capturing the highest share of late-night travel across the week.",
+    "points": [
+      "Delhi NCR is Uber's busiest market in India for 2026",
+      "Friday logged the highest average daily trips",
+      "Sunday recorded the lowest overall daily average",
+      "Sunday captured highest share of late-night travel"
+    ],
+    "body": [
+      "Uber's 2026 India report identifies Delhi NCR as the company's busiest market in the country. The data covers weekly trip patterns across the year.",
+      "Friday recorded the highest average daily trips, while Sunday showed the lowest overall daily average. However, Sunday captured the highest share of late-night travel across all days of the week."
+    ],
+    "faq": [
+      {
+        "q": "Which city is Uber's busiest market in India?",
+        "a": "Delhi NCR is Uber's busiest market in India according to 2026 data."
+      },
+      {
+        "q": "Which day has the most Uber trips in India?",
+        "a": "Friday logged the highest average daily trips in Uber's 2026 India data."
+      }
+    ],
+    "keywords": [
+      "uber india",
+      "delhi ncr",
+      "2026 report",
+      "trip data",
+      "ride sharing"
+    ],
+    "date": "2026-12-16T11:48:45.584Z",
+    "updated": "2026-12-16T11:48:45.584Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/technology/how-india-ubered-2026-delhi-ncr-ubers-busiest-market-in-india/article71821710.ece",
+      "title": "How India Ubered 2026? Delhi NCR Uber’s busiest market in India",
+      "published": "2026-12-16T08:11:59.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "68713e3d6c",
+    "slug": "isro-tests-gaganyaan-main-parachute-with-new-reefing-system",
+    "kind": "news",
+    "category": "science",
+    "title": "ISRO tests Gaganyaan main parachute with new reefing system",
+    "description": "ISRO conducted a test in Sheopur, Madhya Pradesh, validating the main parachute design for India's Gaganyaan mission using a two-stage reefing configuration.",
+    "quick": "ISRO conducted a test in Sheopur, Madhya Pradesh, to validate the main parachute design for the Gaganyaan mission. The test introduced a two-stage reefing configuration in a parachute system for the first time in India, according to the space agency.",
+    "points": [
+      "ISRO tested Gaganyaan main parachute design in Sheopur, Madhya Pradesh",
+      "Test used two-stage reefing configuration for first time in India",
+      "Space agency said test validates parachute system for human spaceflight"
+    ],
+    "body": [
+      "ISRO carried out a new test to validate the main parachute design for the Gaganyaan mission. The test took place in Sheopur, Madhya Pradesh.",
+      "The space agency stated this was the first time a two-stage reefing configuration has been introduced in a parachute system in India. The test aims to confirm the parachute design for crewed flights."
+    ],
+    "faq": [
+      {
+        "q": "Where was the Gaganyaan parachute test conducted?",
+        "a": "The test was conducted in Sheopur, Madhya Pradesh."
+      },
+      {
+        "q": "What was new about this parachute test?",
+        "a": "It was the first time a two-stage reefing configuration was used in a parachute system in India."
+      }
+    ],
+    "keywords": [
+      "isro",
+      "gaganyaan",
+      "parachute test",
+      "human spaceflight",
+      "sheopur"
+    ],
+    "date": "2026-12-16T11:47:45.584Z",
+    "updated": "2026-12-16T11:47:45.584Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece",
+      "title": "Gaganyaan: ISRO conducts new test to validate design of main parachute",
+      "published": "2026-12-16T03:59:50.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "88a56a65fd",
+    "slug": "lsg-buys-siddharth-joon-for-19-75-crore-record-for-uncapped-player",
+    "kind": "news",
+    "category": "sports",
+    "title": "LSG buys Siddharth Joon for ₹19.75 crore, record for uncapped player",
+    "description": "Lucknow Super Giants purchase wicketkeeper Siddharth Joon for ₹19.75 crore at IPL 2027 mini-auction, making him the most expensive uncapped player in IPL…",
+    "quick": "At the IPL 2027 mini-auction, Lucknow Super Giants bought wicketkeeper Siddharth Joon for ₹19.75 crore, setting a new record for the most expensive uncapped player in IPL history. Earlier, Mumbai Indians acquired Matheesha Pathirana for ₹28 crore, the highest bid ever in IPL history.",
+    "points": [
+      "LSG signs Siddharth Joon for ₹19.75 crore at IPL 2027 mini-auction",
+      "Joon becomes most expensive uncapped player in IPL history",
+      "Joon is a wicketkeeper",
+      "Mumbai Indians bought Matheesha Pathirana for ₹28 crore earlier",
+      "Pathirana's bid is highest in IPL history"
+    ],
+    "body": [
+      "Lucknow Super Giants secured wicketkeeper Siddharth Joon for ₹19.75 crore during the IPL 2027 mini-auction. The bid makes Joon the most expensive uncapped player in the tournament's history.",
+      "Earlier in the auction, Mumbai Indians purchased Matheesha Pathirana for ₹28 crore, which stands as the highest bid ever recorded in IPL history. Both transactions highlight significant spending by franchises during the mini-auction."
+    ],
+    "faq": [
+      {
+        "q": "Who is the most expensive uncapped player in IPL history?",
+        "a": "Siddharth Joon, bought by Lucknow Super Giants for ₹19.75 crore at the IPL 2027 mini-auction."
+      },
+      {
+        "q": "What is the highest bid ever in IPL history?",
+        "a": "₹28 crore, paid by Mumbai Indians for Matheesha Pathirana at the IPL 2027 mini-auction."
+      }
+    ],
+    "keywords": [
+      "ipl 2027",
+      "mini-auction",
+      "siddharth joon",
+      "lucknow super giants",
+      "matheesha pathirana",
+      "mumbai indians"
+    ],
+    "date": "2026-12-16T11:46:45.584Z",
+    "updated": "2026-12-16T11:46:45.584Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/sport/cricket/indian-premier-league-2027-mini-auction-live-updates-december-16-2026/article71820743.ece",
+      "title": "IPL 2027 mini-auction LIVE: Siddharth Joon is most expensive uncapped player ever as LSG buys keeper for ₹19.75 crore",
+      "published": "2026-12-16T11:32:49.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "a5de6ca4f5",
     "slug": "supreme-court-seeks-cybersecurity-details-for-neet-digital-exams",
     "kind": "news",

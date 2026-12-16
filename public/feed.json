@@ -9,6 +9,121 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/news/daily-briefing-16-december-2026/",
+      "url": "https://news.thunderstudy.online/news/daily-briefing-16-december-2026/",
+      "title": "Daily Briefing: 5 stories to know on 16 December 2026",
+      "summary": "Your 16 December 2026 news briefing: Trump hosts Xi at Florida club amid trade tensions; VIP launches Savoy Paris premium luggage line; Delhi NCR tops Uber…",
+      "content_text": "Top stories on 16 December 2026: Trump hosts Xi at Florida club amid trade tensions; VIP launches Savoy Paris premium luggage line; Delhi NCR tops Uber India markets in 2026; ISRO tests Gaganyaan main parachute with new reefing system; LSG buys Siddharth Joon for ₹19.75 crore, record for uncapped player.\n- Trump hosts Xi at Florida club amid trade tensions\n- VIP launches Savoy Paris premium luggage line\n- Delhi NCR tops Uber India markets in 2026\n- ISRO tests Gaganyaan main parachute with new reefing system\n- LSG buys Siddharth Joon for ₹19.75 crore, record for uncapped player",
+      "date_published": "2026-12-16T11:50:46.584Z",
+      "date_modified": "2026-12-16T11:50:46.584Z",
+      "tags": [
+        "Daily Briefing",
+        "daily news briefing",
+        "today headlines",
+        "india news today",
+        "top stories"
+      ],
+      "image": "https://news.thunderstudy.online/og/daily-briefing-16-december-2026.png"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/trump-hosts-xi-at-florida-club-amid-trade-tensions/",
+      "url": "https://news.thunderstudy.online/news/trump-hosts-xi-at-florida-club-amid-trade-tensions/",
+      "title": "Trump hosts Xi at Florida club amid trade tensions",
+      "summary": "U.S. President Trump gave Chinese leader Xi Jinping VIP treatment at his Miami-area golf club during G20, but meetings yielded little substantive progress on…",
+      "content_text": "U.S. President Donald Trump hosted Chinese President Xi Jinping at his Miami-area golf club during the G20 summit, providing VIP treatment despite ongoing friction over trade and global conflicts. Their meetings produced little substantive outcome.\n- Trump hosted Xi at his Florida golf club during G20\n- VIP treatment given despite trade and geopolitical tensions\n- Meetings yielded minimal substantive results\n- Trump's hosting focus centered on Xi",
+      "date_published": "2026-12-16T11:50:45.584Z",
+      "date_modified": "2026-12-16T11:50:45.584Z",
+      "tags": [
+        "World",
+        "trump",
+        "xi jinping",
+        "g20",
+        "trade tensions",
+        "florida",
+        "diplomacy"
+      ],
+      "image": "https://news.thunderstudy.online/og/trump-hosts-xi-at-florida-club-amid-trade-tensions.png",
+      "external_url": "https://www.thehindu.com/news/international/trump-gives-xi-the-vip-treatment-at-g20-but-little-substance-followed-their-meetings/article71820028.ece"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/vip-launches-savoy-paris-premium-luggage-line/",
+      "url": "https://news.thunderstudy.online/news/vip-launches-savoy-paris-premium-luggage-line/",
+      "title": "VIP launches Savoy Paris premium luggage line",
+      "summary": "Luggage maker VIP introduces Savoy Paris brand to regain premium market share after losing Carlton to rival Safari Industries in India.",
+      "content_text": "VIP Industries has launched a new premium luggage brand called Savoy Paris. The move aims to recapture high-end market position after the company exited the Carlton brand, which rival Safari Industries has now taken over in India. VIP is targeting higher profit margins through premium products.\n- VIP launches Savoy Paris premium luggage brand\n- Move follows VIP's exit from Carlton brand\n- Safari Industries takes over Carlton in India\n- VIP targets higher margins with premium products\n- Company aims to reclaim premium market position",
+      "date_published": "2026-12-16T11:49:45.584Z",
+      "date_modified": "2026-12-16T11:49:45.584Z",
+      "tags": [
+        "Business",
+        "vip industries",
+        "savoy paris",
+        "luggage",
+        "premium brands",
+        "safari industries",
+        "carlton"
+      ],
+      "image": "https://news.thunderstudy.online/og/vip-launches-savoy-paris-premium-luggage-line.png",
+      "external_url": "https://www.livemint.com/companies/news/vip-launches-savoy-paris-to-reclaim-premium-ground-after-carlton-exit-11797411986691.html"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/delhi-ncr-tops-uber-india-markets-in-2026/",
+      "url": "https://news.thunderstudy.online/news/delhi-ncr-tops-uber-india-markets-in-2026/",
+      "title": "Delhi NCR tops Uber India markets in 2026",
+      "summary": "Uber's 2026 India report reveals Delhi NCR as its busiest market, with Fridays recording highest daily trips and Sundays leading late-night travel share.",
+      "content_text": "Uber's 2026 India data shows Delhi NCR is its busiest market. Friday recorded the highest average daily trips, while Sunday had the lowest overall daily average despite capturing the highest share of late-night travel across the week.\n- Delhi NCR is Uber's busiest market in India for 2026\n- Friday logged the highest average daily trips\n- Sunday recorded the lowest overall daily average\n- Sunday captured highest share of late-night travel",
+      "date_published": "2026-12-16T11:48:45.584Z",
+      "date_modified": "2026-12-16T11:48:45.584Z",
+      "tags": [
+        "Technology",
+        "uber india",
+        "delhi ncr",
+        "2026 report",
+        "trip data",
+        "ride sharing"
+      ],
+      "image": "https://news.thunderstudy.online/og/delhi-ncr-tops-uber-india-markets-in-2026.png",
+      "external_url": "https://www.thehindu.com/sci-tech/technology/how-india-ubered-2026-delhi-ncr-ubers-busiest-market-in-india/article71821710.ece"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/isro-tests-gaganyaan-main-parachute-with-new-reefing-system/",
+      "url": "https://news.thunderstudy.online/news/isro-tests-gaganyaan-main-parachute-with-new-reefing-system/",
+      "title": "ISRO tests Gaganyaan main parachute with new reefing system",
+      "summary": "ISRO conducted a test in Sheopur, Madhya Pradesh, validating the main parachute design for India's Gaganyaan mission using a two-stage reefing configuration.",
+      "content_text": "ISRO conducted a test in Sheopur, Madhya Pradesh, to validate the main parachute design for the Gaganyaan mission. The test introduced a two-stage reefing configuration in a parachute system for the first time in India, according to the space agency.\n- ISRO tested Gaganyaan main parachute design in Sheopur, Madhya Pradesh\n- Test used two-stage reefing configuration for first time in India\n- Space agency said test validates parachute system for human spaceflight",
+      "date_published": "2026-12-16T11:47:45.584Z",
+      "date_modified": "2026-12-16T11:47:45.584Z",
+      "tags": [
+        "Science",
+        "isro",
+        "gaganyaan",
+        "parachute test",
+        "human spaceflight",
+        "sheopur"
+      ],
+      "image": "https://news.thunderstudy.online/og/isro-tests-gaganyaan-main-parachute-with-new-reefing-system.png",
+      "external_url": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/lsg-buys-siddharth-joon-for-19-75-crore-record-for-uncapped-player/",
+      "url": "https://news.thunderstudy.online/news/lsg-buys-siddharth-joon-for-19-75-crore-record-for-uncapped-player/",
+      "title": "LSG buys Siddharth Joon for ₹19.75 crore, record for uncapped player",
+      "summary": "Lucknow Super Giants purchase wicketkeeper Siddharth Joon for ₹19.75 crore at IPL 2027 mini-auction, making him the most expensive uncapped player in IPL…",
+      "content_text": "At the IPL 2027 mini-auction, Lucknow Super Giants bought wicketkeeper Siddharth Joon for ₹19.75 crore, setting a new record for the most expensive uncapped player in IPL history. Earlier, Mumbai Indians acquired Matheesha Pathirana for ₹28 crore, the highest bid ever in IPL history.\n- LSG signs Siddharth Joon for ₹19.75 crore at IPL 2027 mini-auction\n- Joon becomes most expensive uncapped player in IPL history\n- Joon is a wicketkeeper\n- Mumbai Indians bought Matheesha Pathirana for ₹28 crore earlier\n- Pathirana's bid is highest in IPL history",
+      "date_published": "2026-12-16T11:46:45.584Z",
+      "date_modified": "2026-12-16T11:46:45.584Z",
+      "tags": [
+        "Sports",
+        "ipl 2027",
+        "mini-auction",
+        "siddharth joon",
+        "lucknow super giants",
+        "matheesha pathirana",
+        "mumbai indians"
+      ],
+      "image": "https://news.thunderstudy.online/og/lsg-buys-siddharth-joon-for-19-75-crore-record-for-uncapped-player.png",
+      "external_url": "https://www.thehindu.com/sport/cricket/indian-premier-league-2027-mini-auction-live-updates-december-16-2026/article71820743.ece"
+    },
+    {
       "id": "https://news.thunderstudy.online/study/supreme-court-seeks-cybersecurity-details-for-neet-digital-exams/",
       "url": "https://news.thunderstudy.online/study/supreme-court-seeks-cybersecurity-details-for-neet-digital-exams/",
       "title": "Supreme Court seeks cybersecurity details for NEET digital exams",
@@ -636,117 +751,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/uk-plans-social-media-ban-for-under-16s-bbc-outlines-key-questions.png",
       "external_url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/uppsc-recruitment-legal-row-leaves-up-job-aspirants-uncertain/",
-      "url": "https://news.thunderstudy.online/study/uppsc-recruitment-legal-row-leaves-up-job-aspirants-uncertain/",
-      "title": "UPPSC recruitment legal row leaves UP job aspirants uncertain",
-      "summary": "Legal challenges to Uttar Pradesh's government-job recruitment exercise have left young aspirants unsure about their future, with many waiting on a better…",
-      "content_text": "Uttar Pradesh's government-job recruitment exercise, linked to the UPPSC exam, is facing legal challenges. Because of this, young job aspirants in the state say they are uncertain about what the future holds for them, and many are waiting for the matter to be resolved before they can plan ahead.\n- Uttar Pradesh's government-job recruitment exercise is facing legal challenges.\n- The recruitment exercise is connected to the UPPSC exam.\n- Young job aspirants in the state are uncertain about their future.\n- Aspirants are waiting for a better outcome as the matter continues.",
-      "date_published": "2026-12-07T04:40:45.444Z",
-      "date_modified": "2026-12-07T04:40:45.444Z",
-      "tags": [
-        "More Exams",
-        "uppsc",
-        "uttar pradesh",
-        "government jobs",
-        "recruitment",
-        "job aspirants"
-      ],
-      "image": "https://news.thunderstudy.online/og/uppsc-recruitment-legal-row-leaves-up-job-aspirants-uncertain.png",
-      "external_url": "https://www.thehindu.com/news/national/uttar-pradesh/uppsc-exam-row-waiting-list-for-a-better-future/article71783621.ece"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/rbi-restricts-nagar-sahakari-bank-maharajganj-for-six-months/",
-      "url": "https://news.thunderstudy.online/study/rbi-restricts-nagar-sahakari-bank-maharajganj-for-six-months/",
-      "title": "RBI restricts Nagar Sahakari Bank Maharajganj for six months",
-      "summary": "RBI has barred Nagar Sahakari Bank Ltd., Maharajganj, U.P., from fresh lending and deposit withdrawals from December 4, 2026, for six months.",
-      "content_text": "RBI has issued directions to Nagar Sahakari Bank Ltd., Maharajganj, U.P., effective close of business on December 4, 2026. The bank cannot grant loans, take fresh deposits or allow withdrawals without RBI approval. The directions stay in force six months. Eligible depositors can claim up to Rs 5 lakh under DICGC insurance.\n- RBI directive dated December 3, 2026, bars the bank from lending, investing or accepting fresh deposits without approval.\n- Withdrawals from savings, current and other accounts are not allowed; loans may be set off against deposits.\n- Eligible depositors can claim up to Rs 5 lakh from DICGC; 99.54% were fully covered as on November 27, 2026.\n- The bank may spend on salaries, rent and electricity bills as specified in the directions.\n- RBI said the directions are not cancellation of the bank's licence and it will keep monitoring the bank.",
-      "date_published": "2026-12-06T04:24:34.549Z",
-      "date_modified": "2026-12-06T04:24:34.549Z",
-      "tags": [
-        "Banking",
-        "rbi",
-        "nagar sahakari bank",
-        "maharajganj",
-        "deposit insurance",
-        "dicgc",
-        "banking regulation act"
-      ],
-      "image": "https://news.thunderstudy.online/og/rbi-restricts-nagar-sahakari-bank-maharajganj-for-six-months.png",
-      "external_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64130"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/daily-briefing-6-december-2026/",
-      "url": "https://news.thunderstudy.online/news/daily-briefing-6-december-2026/",
-      "title": "Daily Briefing: 2 stories to know on 6 December 2026",
-      "summary": "Your 6 December 2026 news briefing: 2026 in video games: hits, misses and hidden gems; Luigi Mangione apologizes for killing UnitedHealthcare CEO Brian…",
-      "content_text": "Top stories on 6 December 2026: 2026 in video games: hits, misses and hidden gems; Luigi Mangione apologizes for killing UnitedHealthcare CEO Brian Thompson.\n- 2026 in video games: hits, misses and hidden gems\n- Luigi Mangione apologizes for killing UnitedHealthcare CEO Brian Thompson",
-      "date_published": "2026-12-06T01:45:16.474Z",
-      "date_modified": "2026-12-06T01:45:16.474Z",
-      "tags": [
-        "Daily Briefing",
-        "daily news briefing",
-        "today headlines",
-        "india news today",
-        "top stories"
-      ],
-      "image": "https://news.thunderstudy.online/og/daily-briefing-6-december-2026.png"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/2026-in-video-games-hits-misses-and-hidden-gems/",
-      "url": "https://news.thunderstudy.online/news/2026-in-video-games-hits-misses-and-hidden-gems/",
-      "title": "2026 in video games: hits, misses and hidden gems",
-      "summary": "A year-end review of 2026's video games looks at the titles that stood out, the ones that fell short, and what they suggest about the wider industry.",
-      "content_text": "A technology review published on 6 December 2026 looks back at the video games that defined the year, grouping them as hits, misses and lesser-known titles. The piece uses those games to draw wider conclusions about the state of the video game industry rather than simply ranking them.\n- The review was published on 6 December 2026 in a technology section.\n- It sorts the year's games into hits, misses and hidden gems.\n- The article uses these titles to comment on the wider games industry.\n- No specific game titles are named in the publisher's summary.",
-      "date_published": "2026-12-06T01:45:15.474Z",
-      "date_modified": "2026-12-06T01:45:15.474Z",
-      "tags": [
-        "Technology",
-        "video games 2026",
-        "games review",
-        "gaming industry",
-        "hidden gems",
-        "year in games"
-      ],
-      "image": "https://news.thunderstudy.online/og/2026-in-video-games-hits-misses-and-hidden-gems.png",
-      "external_url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo-brian/",
-      "url": "https://news.thunderstudy.online/news/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo-brian/",
-      "title": "Luigi Mangione apologizes for killing UnitedHealthcare CEO Brian Thompson",
-      "summary": "Luigi Mangione admitted in court to traveling to New York and shooting UnitedHealthcare CEO Brian Thompson from behind on a Manhattan street in December 2024.",
-      "content_text": "Luigi Mangione appeared in court and admitted he traveled to New York specifically to kill UnitedHealthcare CEO Brian Thompson, shooting him from behind on a Manhattan street on December 4, 2024. Mangione stated he is not a hero and apologized for the killing.\n- Mangione admitted planning the killing in court\n- He traveled to New York to target Thompson\n- Thompson was shot from behind on Manhattan street\n- The shooting occurred December 4, 2024\n- Mangione apologized and denied being a hero",
-      "date_published": "2026-12-06T01:41:15.474Z",
-      "date_modified": "2026-12-06T01:41:15.474Z",
-      "tags": [
-        "World",
-        "luigi mangione",
-        "brian thompson",
-        "unitedhealthcare ceo",
-        "manhattan shooting",
-        "court admission"
-      ],
-      "image": "https://news.thunderstudy.online/og/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo-brian.png",
-      "external_url": "https://www.thehindu.com/news/international/luigi-mangione-says-hes-not-a-hero-apologises-for-killing-unitedhealthcare-ceo/article71782970.ece"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/study-briefing-5-december-2026/",
-      "url": "https://news.thunderstudy.online/study/study-briefing-5-december-2026/",
-      "title": "Study Briefing: 2 exam and job updates for 5 December 2026",
-      "summary": "Your 5 December 2026 study briefing: IIT Guwahati placements: 850 offers from 135 firms in two days; Supreme Court to hear plea on NEET-UG qualifying marks.",
-      "content_text": "Exam and job updates on 5 December 2026: IIT Guwahati placements: 850 offers from 135 firms in two days; Supreme Court to hear plea on NEET-UG qualifying marks.\n- IIT Guwahati placements: 850 offers from 135 firms in two days\n- Supreme Court to hear plea on NEET-UG qualifying marks",
-      "date_published": "2026-12-05T04:29:46.103Z",
-      "date_modified": "2026-12-05T04:29:46.103Z",
-      "tags": [
-        "Study Briefing",
-        "study news",
-        "exam updates today",
-        "govt exam notices",
-        "study briefing"
-      ],
-      "image": "https://news.thunderstudy.online/og/study-briefing-5-december-2026.png"
     }
   ]
 }
