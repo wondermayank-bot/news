@@ -1,5 +1,17 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Migrant worker's son wins IIT Roorkee gold medal, pursues US doctorate
+URL: https://news.thunderstudy.online/study/migrant-workers-son-wins-iit-roorkee-gold-medal-pursues-us-doctorate/
+Published: 2026-12-17T10:11:36.783Z
+Topic: JEE
+Quick answer: Rahul Kumar, the son of a migrant worker, overcame financial hardship, a serious spinal condition, and social challenges to win a gold medal at IIT Roorkee. He has now moved to the United States for doctoral research.
+Key points:
+- Rahul Kumar is the son of a migrant worker
+- He earned a gold medal at IIT Roorkee
+- He overcame financial hardship and a spinal condition
+- He is now pursuing doctoral research in the US
+Original source: Hindustan Times - https://www.hindustantimes.com/education/success-stories/meet-rahul-kumar-migrant-worker-s-son-iit-roorkee-gold-medallists-journey-to-doctoral-research-in-us-university-101797500818430.html
+
 ## Daily Briefing: 2 stories to know on 17 December 2026
 URL: https://news.thunderstudy.online/news/daily-briefing-17-december-2026/
 Published: 2026-12-17T06:18:43.448Z
@@ -677,15 +689,3 @@ Key points:
 - Inspired by Tesla and Chinese EV makers
 - Aims to create trusted homegrown brand
 Original source: Mint - https://www.livemint.com/companies/mint-interview-sajjan-jindal-s-3-billion-jsw-mg-11796305416362.html
-
-## Ex-Nasa contractor accused of stealing moon rover wheel
-URL: https://news.thunderstudy.online/news/ex-nasa-contractor-accused-of-stealing-moon-rover-wheel/
-Published: 2026-12-04T02:45:35.238Z
-Topic: Science
-Quick answer: A former contractor for Nasa is accused of taking a wheel from a moon rover and putting it up for sale on Facebook for $2,000. According to the BBC, the person could be sentenced to as long as ten years in prison over the attempt to sell the item online.
-Key points:
-- The person involved previously worked as a contractor for Nasa.
-- A moon rover wheel was taken and offered for sale on Facebook.
-- The asking price for the wheel was $2,000.
-- The former contractor could face up to ten years in prison.
-Original source: BBC News - https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o?at_medium=RSS&at_campaign=rss

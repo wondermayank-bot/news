@@ -1,5 +1,52 @@
 [
   {
+    "id": "7c4e22c317",
+    "slug": "migrant-workers-son-wins-iit-roorkee-gold-medal-pursues-us-doctorate",
+    "kind": "news",
+    "category": "jee",
+    "title": "Migrant worker's son wins IIT Roorkee gold medal, pursues US doctorate",
+    "description": "Rahul Kumar overcame financial hardship and a spinal condition to earn a gold medal at IIT Roorkee and begin doctoral research in the United States.",
+    "quick": "Rahul Kumar, the son of a migrant worker, overcame financial hardship, a serious spinal condition, and social challenges to win a gold medal at IIT Roorkee. He has now moved to the United States for doctoral research.",
+    "points": [
+      "Rahul Kumar is the son of a migrant worker",
+      "He earned a gold medal at IIT Roorkee",
+      "He overcame financial hardship and a spinal condition",
+      "He is now pursuing doctoral research in the US"
+    ],
+    "body": [
+      "Rahul Kumar, whose father works as a migrant labourer, has completed his studies at IIT Roorkee with a gold medal. His academic journey was marked by significant obstacles including limited financial resources and a serious spinal condition.",
+      "Despite these challenges, Kumar secured admission for doctoral research at a university in the United States. His story highlights the possibility of academic advancement through perseverance despite socioeconomic barriers."
+    ],
+    "faq": [
+      {
+        "q": "Who is Rahul Kumar?",
+        "a": "Rahul Kumar is the son of a migrant worker who won a gold medal at IIT Roorkee and is now pursuing doctoral research in the United States."
+      },
+      {
+        "q": "What challenges did Rahul Kumar face?",
+        "a": "He faced financial hardship, a serious spinal condition, and social challenges during his education."
+      }
+    ],
+    "keywords": [
+      "iit roorkee",
+      "gold medal",
+      "doctoral research",
+      "migrant worker",
+      "united states"
+    ],
+    "date": "2026-12-17T10:11:36.783Z",
+    "updated": "2026-12-17T10:11:36.783Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/education/success-stories/meet-rahul-kumar-migrant-worker-s-son-iit-roorkee-gold-medallists-journey-to-doctoral-research-in-us-university-101797500818430.html",
+      "title": "Migrant worker’s son, IIT Roorkee gold medallist: Rahul Kumar’s journey to doctoral research in US university",
+      "published": "2026-12-17T09:52:19.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-news-2026-12-17",
     "slug": "daily-briefing-17-december-2026",
     "kind": "briefing",

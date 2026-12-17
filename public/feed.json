@@ -9,6 +9,25 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/study/migrant-workers-son-wins-iit-roorkee-gold-medal-pursues-us-doctorate/",
+      "url": "https://news.thunderstudy.online/study/migrant-workers-son-wins-iit-roorkee-gold-medal-pursues-us-doctorate/",
+      "title": "Migrant worker's son wins IIT Roorkee gold medal, pursues US doctorate",
+      "summary": "Rahul Kumar overcame financial hardship and a spinal condition to earn a gold medal at IIT Roorkee and begin doctoral research in the United States.",
+      "content_text": "Rahul Kumar, the son of a migrant worker, overcame financial hardship, a serious spinal condition, and social challenges to win a gold medal at IIT Roorkee. He has now moved to the United States for doctoral research.\n- Rahul Kumar is the son of a migrant worker\n- He earned a gold medal at IIT Roorkee\n- He overcame financial hardship and a spinal condition\n- He is now pursuing doctoral research in the US",
+      "date_published": "2026-12-17T10:11:36.783Z",
+      "date_modified": "2026-12-17T10:11:36.783Z",
+      "tags": [
+        "JEE",
+        "iit roorkee",
+        "gold medal",
+        "doctoral research",
+        "migrant worker",
+        "united states"
+      ],
+      "image": "https://news.thunderstudy.online/og/migrant-workers-son-wins-iit-roorkee-gold-medal-pursues-us-doctorate.png",
+      "external_url": "https://www.hindustantimes.com/education/success-stories/meet-rahul-kumar-migrant-worker-s-son-iit-roorkee-gold-medallists-journey-to-doctoral-research-in-us-university-101797500818430.html"
+    },
+    {
       "id": "https://news.thunderstudy.online/news/daily-briefing-17-december-2026/",
       "url": "https://news.thunderstudy.online/news/daily-briefing-17-december-2026/",
       "title": "Daily Briefing: 2 stories to know on 17 December 2026",
@@ -733,24 +752,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/ibps-result-status-of-online-main-examination-for-crp-spl-xvi.png",
       "external_url": "http://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/ibps-rcf-recruitment-of-various-posts-registration-from-05-dec-2026/",
-      "url": "https://news.thunderstudy.online/study/ibps-rcf-recruitment-of-various-posts-registration-from-05-dec-2026/",
-      "title": "IBPS: RCF Recruitment of Various Posts Registration From 05-Dec-2026",
-      "summary": "IBPS has published a new notice: RCF Recruitment of Various Posts Registration From 05-Dec-2026. Check the official notice for dates, eligibility and how to…",
-      "content_text": "IBPS has posted a new official notice titled \"RCF Recruitment of Various Posts Registration From 05-Dec-2026\". This page links to the official source so you can read the full details.\n- Issued by: IBPS\n- Notice title: RCF Recruitment of Various Posts Registration From 05-Dec-2026\n- Always confirm dates, eligibility and fees on the official website.",
-      "date_published": "2026-12-09T04:57:12.068Z",
-      "date_modified": "2026-12-09T04:57:12.068Z",
-      "tags": [
-        "Banking",
-        "banking",
-        "ibps",
-        "official notice",
-        "exam update"
-      ],
-      "image": "https://news.thunderstudy.online/og/ibps-rcf-recruitment-of-various-posts-registration-from-05-dec-2026.png",
-      "external_url": "https://ibpsreg.ibps.in/rcfvpjul26/"
     }
   ]
 }
