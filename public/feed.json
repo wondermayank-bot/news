@@ -9,6 +9,62 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/news/daily-briefing-17-december-2026/",
+      "url": "https://news.thunderstudy.online/news/daily-briefing-17-december-2026/",
+      "title": "Daily Briefing: 2 stories to know on 17 December 2026",
+      "summary": "Your 17 December 2026 news briefing: Rising food prices strain families despite 3.6% inflation; Italy joins global crackdown on children's social media use.",
+      "content_text": "Top stories on 17 December 2026: Rising food prices strain families despite 3.6% inflation; Italy joins global crackdown on children's social media use.\n- Rising food prices strain families despite 3.6% inflation\n- Italy joins global crackdown on children's social media use",
+      "date_published": "2026-12-17T06:18:43.448Z",
+      "date_modified": "2026-12-17T06:18:43.448Z",
+      "tags": [
+        "Daily Briefing",
+        "daily news briefing",
+        "today headlines",
+        "india news today",
+        "top stories"
+      ],
+      "image": "https://news.thunderstudy.online/og/daily-briefing-17-december-2026.png"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/rising-food-prices-strain-families-despite-3-6-inflation/",
+      "url": "https://news.thunderstudy.online/news/rising-food-prices-strain-families-despite-3-6-inflation/",
+      "title": "Rising food prices strain families despite 3.6% inflation",
+      "summary": "UK inflation holds at 3.6% but Coventry residents report relying on food banks as grocery costs climb",
+      "content_text": "UK inflation remains at 3.6% yet rising food prices are deepening financial pressure on households. In Coventry, residents say they still depend on food banks to feed themselves despite the official inflation rate.\n- UK inflation rate stays at 3.6%\n- Food prices continue rising despite overall inflation figure\n- Coventry residents report ongoing reliance on food banks\n- Families face deeper pressure from grocery costs",
+      "date_published": "2026-12-17T06:18:42.448Z",
+      "date_modified": "2026-12-17T06:18:42.448Z",
+      "tags": [
+        "Business",
+        "food prices",
+        "inflation",
+        "food banks",
+        "cost of living",
+        "coventry"
+      ],
+      "image": "https://news.thunderstudy.online/og/rising-food-prices-strain-families-despite-3-6-inflation.png",
+      "external_url": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/italy-joins-global-crackdown-on-childrens-social-media-use/",
+      "url": "https://news.thunderstudy.online/news/italy-joins-global-crackdown-on-childrens-social-media-use/",
+      "title": "Italy joins global crackdown on children's social media use",
+      "summary": "Italy joins international regulatory efforts targeting children's social media use, increasing pressure on platforms like TikTok, YouTube, Instagram and…",
+      "content_text": "Italy has joined a worldwide regulatory crackdown on children's social media usage. The move increases pressure on major platforms including TikTok, YouTube, Instagram and Facebook as governments globally scrutinize their impact on young users.\n- Italy joins global regulatory action on children's social media use\n- Move adds to growing pressure on major social media platforms\n- TikTok, YouTube, Instagram and Facebook specifically named in summary\n- Part of international trend scrutinizing platforms' impact on youth",
+      "date_published": "2026-12-17T06:17:42.448Z",
+      "date_modified": "2026-12-17T06:17:42.448Z",
+      "tags": [
+        "Technology",
+        "italy",
+        "social media regulation",
+        "children online safety",
+        "tiktok",
+        "youtube",
+        "meta"
+      ],
+      "image": "https://news.thunderstudy.online/og/italy-joins-global-crackdown-on-childrens-social-media-use.png",
+      "external_url": "https://www.thehindu.com/sci-tech/technology/italy-joins-global-crackdown-on-childrens-social-media-use/article71825570.ece"
+    },
+    {
       "id": "https://news.thunderstudy.online/study/jharkhand-student-with-disability-admitted-to-iit-delhi-computer-science/",
       "url": "https://news.thunderstudy.online/study/jharkhand-student-with-disability-admitted-to-iit-delhi-computer-science/",
       "title": "Jharkhand student with disability admitted to IIT Delhi computer science",
@@ -695,63 +751,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/ibps-rcf-recruitment-of-various-posts-registration-from-05-dec-2026.png",
       "external_url": "https://ibpsreg.ibps.in/rcfvpjul26/"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/ibps-ippb-recruitment-of-cyber-security-experts-registration-from-05/",
-      "url": "https://news.thunderstudy.online/study/ibps-ippb-recruitment-of-cyber-security-experts-registration-from-05/",
-      "title": "IBPS: IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
-      "summary": "IBPS has published a new notice: IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026. Check the official notice for dates, eligibility…",
-      "content_text": "IBPS has posted a new official notice titled \"IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026\". This page links to the official source so you can read the full details.\n- Issued by: IBPS\n- Notice title: IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026\n- Always confirm dates, eligibility and fees on the official website.",
-      "date_published": "2026-12-09T04:56:12.068Z",
-      "date_modified": "2026-12-09T04:56:12.068Z",
-      "tags": [
-        "Banking",
-        "banking",
-        "ibps",
-        "official notice",
-        "exam update"
-      ],
-      "image": "https://news.thunderstudy.online/og/ibps-ippb-recruitment-of-cyber-security-experts-registration-from-05.png",
-      "external_url": "https://ibpsreg.ibps.in/ippbcsenov26/"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/himachal-seeks-centres-aid-for-high-altitude-hostels-kvs-rie/",
-      "url": "https://news.thunderstudy.online/study/himachal-seeks-centres-aid-for-high-altitude-hostels-kvs-rie/",
-      "title": "Himachal seeks Centre's aid for high-altitude hostels, KVs, RIE",
-      "summary": "Himachal Pradesh requests central funding for high-altitude sports hostels, Kendriya Vidyalayas in four district headquarters, and a Regional Institute of…",
-      "content_text": "Himachal Pradesh's Rohit Thakur has asked the central government to fund sports and boarding hostels in high-altitude areas, establish Kendriya Vidyalayas in four district headquarters, and set up a Regional Institute of Education.\n- Himachal requests central funding for high-altitude sports and boarding hostels.\n- Seeks Kendriya Vidyalayas in four district headquarters.\n- Asks for a Regional Institute of Education.\n- Request made by Rohit Thakur.",
-      "date_published": "2026-12-09T04:54:12.068Z",
-      "date_modified": "2026-12-09T04:54:12.068Z",
-      "tags": [
-        "More Exams",
-        "himachal pradesh",
-        "central funding",
-        "high-altitude hostels",
-        "kendriya vidyalayas",
-        "regional institute of education",
-        "rohit thakur"
-      ],
-      "image": "https://news.thunderstudy.online/og/himachal-seeks-centres-aid-for-high-altitude-hostels-kvs-rie.png",
-      "external_url": "https://www.hindustantimes.com/education/news/himachal-seeks-centres-aid-for-high-altitude-hostels-kvs-education-infrastructure-101796788514482.html"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/neet-ss-2026-admit-cards-released-today-on-natboard-edu-in/",
-      "url": "https://news.thunderstudy.online/study/neet-ss-2026-admit-cards-released-today-on-natboard-edu-in/",
-      "title": "NEET SS 2026 admit cards released today on natboard.edu.in",
-      "summary": "NBEMS has issued NEET SS 2026 hall tickets for download on December 7. Medical candidates can access them by logging into the official website.",
-      "content_text": "The National Board of Examinations in Medical Sciences (NBEMS) released NEET SS 2026 admit cards on December 7. Candidates appearing for the super-specialty entrance exam can now download their hall tickets from natboard.edu.in after logging in with their credentials.\n- NBEMS issued NEET SS 2026 admit cards on December 7\n- Hall tickets available at natboard.edu.in\n- Candidates must log in to download\n- Exam is for medical super-specialty courses",
-      "date_published": "2026-12-08T04:33:34.693Z",
-      "date_modified": "2026-12-08T04:33:34.693Z",
-      "tags": [
-        "NEET",
-        "neet ss 2026",
-        "admit card",
-        "nbe",
-        "medical entrance",
-        "natboard.edu.in"
-      ],
-      "image": "https://news.thunderstudy.online/og/neet-ss-2026-admit-cards-released-today-on-natboard-edu-in.png",
-      "external_url": "https://www.hindustantimes.com/education/competitive-exams/neet-ss-admit-card-2026-releasing-today-at-natboard-edu-in-here-s-how-to-download-hall-tickets-101796621495775.html"
     }
   ]
 }

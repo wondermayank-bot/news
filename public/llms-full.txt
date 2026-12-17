@@ -1,5 +1,38 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Daily Briefing: 2 stories to know on 17 December 2026
+URL: https://news.thunderstudy.online/news/daily-briefing-17-december-2026/
+Published: 2026-12-17T06:18:43.448Z
+Topic: Daily Briefing
+Quick answer: Top stories on 17 December 2026: Rising food prices strain families despite 3.6% inflation; Italy joins global crackdown on children's social media use.
+Key points:
+- Rising food prices strain families despite 3.6% inflation
+- Italy joins global crackdown on children's social media use
+
+## Rising food prices strain families despite 3.6% inflation
+URL: https://news.thunderstudy.online/news/rising-food-prices-strain-families-despite-3-6-inflation/
+Published: 2026-12-17T06:18:42.448Z
+Topic: Business
+Quick answer: UK inflation remains at 3.6% yet rising food prices are deepening financial pressure on households. In Coventry, residents say they still depend on food banks to feed themselves despite the official inflation rate.
+Key points:
+- UK inflation rate stays at 3.6%
+- Food prices continue rising despite overall inflation figure
+- Coventry residents report ongoing reliance on food banks
+- Families face deeper pressure from grocery costs
+Original source: BBC News - https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&at_campaign=rss
+
+## Italy joins global crackdown on children's social media use
+URL: https://news.thunderstudy.online/news/italy-joins-global-crackdown-on-childrens-social-media-use/
+Published: 2026-12-17T06:17:42.448Z
+Topic: Technology
+Quick answer: Italy has joined a worldwide regulatory crackdown on children's social media usage. The move increases pressure on major platforms including TikTok, YouTube, Instagram and Facebook as governments globally scrutinize their impact on young users.
+Key points:
+- Italy joins global regulatory action on children's social media use
+- Move adds to growing pressure on major social media platforms
+- TikTok, YouTube, Instagram and Facebook specifically named in summary
+- Part of international trend scrutinizing platforms' impact on youth
+Original source: The Hindu - https://www.thehindu.com/sci-tech/technology/italy-joins-global-crackdown-on-childrens-social-media-use/article71825570.ece
+
 ## Jharkhand student with disability admitted to IIT Delhi computer science
 URL: https://news.thunderstudy.online/study/jharkhand-student-with-disability-admitted-to-iit-delhi-computer-science/
 Published: 2026-12-16T14:35:26.974Z
@@ -656,36 +689,3 @@ Key points:
 - The asking price for the wheel was $2,000.
 - The former contractor could face up to ten years in prison.
 Original source: BBC News - https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o?at_medium=RSS&at_campaign=rss
-
-## Study Briefing: 2 exam and job updates for 3 December 2026
-URL: https://news.thunderstudy.online/study/study-briefing-3-december-2026/
-Published: 2026-12-03T05:45:30.095Z
-Topic: Study Briefing
-Quick answer: Exam and job updates on 3 December 2026: IBPS: PSB Lateral Recruitment of Specialist Officers Registration From…; RBI allots ₹88,150 crore in overnight variable rate repo auction.
-Key points:
-- IBPS: PSB Lateral Recruitment of Specialist Officers Registration From…
-- RBI allots ₹88,150 crore in overnight variable rate repo auction
-
-## IBPS: PSB Lateral Recruitment of Specialist Officers Registration From…
-URL: https://news.thunderstudy.online/study/ibps-psb-lateral-recruitment-of-specialist-officers-registration-from/
-Published: 2026-12-03T05:45:29.095Z
-Topic: Banking
-Quick answer: IBPS has posted a new official notice titled "PSB Lateral Recruitment of Specialist Officers Registration From 01-Dec-2026". This page links to the official source so you can read the full details.
-Key points:
-- Issued by: IBPS
-- Notice title: PSB Lateral Recruitment of Specialist Officers Registration From 01-Dec-2026
-- Always confirm dates, eligibility and fees on the official website.
-Original source: IBPS - https://ibpsreg.ibps.in/psbltoct26/
-
-## RBI allots ₹88,150 crore in overnight variable rate repo auction
-URL: https://news.thunderstudy.online/study/rbi-allots-88-150-crore-in-overnight-variable-rate-repo-auction/
-Published: 2026-12-03T05:42:29.095Z
-Topic: Banking
-Quick answer: The Reserve Bank of India held an overnight variable rate repo auction on December 3, 2026, for a 1-day tenor. It had notified ₹1,00,000 crore, received bids worth ₹88,150 crore and allotted the full ₹88,150 crore. The cut-off rate was 5.51% and the weighted average rate 5.52%.
-Key points:
-- Notified amount for the 1-day auction was ₹1,00,000 crore.
-- Bids received totalled ₹88,150 crore, which was below the notified amount.
-- The entire ₹88,150 crore of bids was allotted.
-- Cut-off rate stood at 5.51% and weighted average rate at 5.52%.
-- No partial allotment applied at the cut-off rate.
-Original source: RBI - https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64109

@@ -1,5 +1,150 @@
 [
   {
+    "id": "briefing-news-2026-12-17",
+    "slug": "daily-briefing-17-december-2026",
+    "kind": "briefing",
+    "category": "briefing",
+    "title": "Daily Briefing: 2 stories to know on 17 December 2026",
+    "description": "Your 17 December 2026 news briefing: Rising food prices strain families despite 3.6% inflation; Italy joins global crackdown on children's social media use.",
+    "quick": "Top stories on 17 December 2026: Rising food prices strain families despite 3.6% inflation; Italy joins global crackdown on children's social media use.",
+    "points": [
+      "Rising food prices strain families despite 3.6% inflation",
+      "Italy joins global crackdown on children's social media use"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "rising-food-prices-strain-families-despite-3-6-inflation",
+        "title": "Rising food prices strain families despite 3.6% inflation",
+        "description": "UK inflation holds at 3.6% but Coventry residents report relying on food banks as grocery costs climb",
+        "category": "business"
+      },
+      {
+        "slug": "italy-joins-global-crackdown-on-childrens-social-media-use",
+        "title": "Italy joins global crackdown on children's social media use",
+        "description": "Italy joins international regulatory efforts targeting children's social media use, increasing pressure on platforms like TikTok, YouTube, Instagram and…",
+        "category": "technology"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top news stories on 17 December 2026?",
+        "a": "The top stories on 17 December 2026 are: Rising food prices strain families despite 3.6% inflation; Italy joins global crackdown on children's social media use."
+      },
+      {
+        "q": "When is the daily briefing published?",
+        "a": "The ThunderStudy News daily briefing is published every morning at 6:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "daily news briefing",
+      "today headlines",
+      "india news today",
+      "top stories"
+    ],
+    "date": "2026-12-17T06:18:43.448Z",
+    "updated": "2026-12-17T06:18:43.448Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "a840251d42",
+    "slug": "rising-food-prices-strain-families-despite-3-6-inflation",
+    "kind": "news",
+    "category": "business",
+    "title": "Rising food prices strain families despite 3.6% inflation",
+    "description": "UK inflation holds at 3.6% but Coventry residents report relying on food banks as grocery costs climb",
+    "quick": "UK inflation remains at 3.6% yet rising food prices are deepening financial pressure on households. In Coventry, residents say they still depend on food banks to feed themselves despite the official inflation rate.",
+    "points": [
+      "UK inflation rate stays at 3.6%",
+      "Food prices continue rising despite overall inflation figure",
+      "Coventry residents report ongoing reliance on food banks",
+      "Families face deeper pressure from grocery costs"
+    ],
+    "body": [
+      "UK inflation remained at 3.6% according to the latest data, but the headline figure masks continued pressure on household budgets. Food prices have kept climbing, adding to the strain on families.",
+      "In Coventry, people say they still need food banks to feed themselves. The local experience suggests that the official inflation rate does not reflect the reality of grocery costs for many households."
+    ],
+    "faq": [
+      {
+        "q": "What is the current UK inflation rate?",
+        "a": "The UK inflation rate is 3.6%."
+      },
+      {
+        "q": "Why are Coventry residents using food banks despite 3.6% inflation?",
+        "a": "Food prices have continued rising, creating pressure that the overall inflation figure does not capture for many families."
+      }
+    ],
+    "keywords": [
+      "food prices",
+      "inflation",
+      "food banks",
+      "cost of living",
+      "coventry"
+    ],
+    "date": "2026-12-17T06:18:42.448Z",
+    "updated": "2026-12-17T06:18:42.448Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&at_campaign=rss",
+      "title": "Rising food prices deepen pressure on families",
+      "published": "2026-12-17T06:15:52.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "8ae59841b1",
+    "slug": "italy-joins-global-crackdown-on-childrens-social-media-use",
+    "kind": "news",
+    "category": "technology",
+    "title": "Italy joins global crackdown on children's social media use",
+    "description": "Italy joins international regulatory efforts targeting children's social media use, increasing pressure on platforms like TikTok, YouTube, Instagram and…",
+    "quick": "Italy has joined a worldwide regulatory crackdown on children's social media usage. The move increases pressure on major platforms including TikTok, YouTube, Instagram and Facebook as governments globally scrutinize their impact on young users.",
+    "points": [
+      "Italy joins global regulatory action on children's social media use",
+      "Move adds to growing pressure on major social media platforms",
+      "TikTok, YouTube, Instagram and Facebook specifically named in summary",
+      "Part of international trend scrutinizing platforms' impact on youth"
+    ],
+    "body": [
+      "Italy has joined a growing international effort to regulate children's access to social media. The country's move aligns with a broader global crackdown targeting how platforms manage young users.",
+      "According to the report, this development increases regulatory pressure on major social media companies. Specific platforms mentioned include TikTok, Alphabet's YouTube, and Meta's Instagram and Facebook.",
+      "The action reflects mounting government scrutiny worldwide over social media's effects on children. As more nations implement restrictions, platforms face growing compliance challenges across different jurisdictions."
+    ],
+    "faq": [
+      {
+        "q": "Which countries are cracking down on children's social media use?",
+        "a": "Italy has joined a global crackdown, though the source does not name other specific countries."
+      },
+      {
+        "q": "Which social media platforms are affected by Italy's move?",
+        "a": "The regulatory pressure targets TikTok, YouTube, Instagram and Facebook according to the summary."
+      }
+    ],
+    "keywords": [
+      "italy",
+      "social media regulation",
+      "children online safety",
+      "tiktok",
+      "youtube",
+      "meta"
+    ],
+    "date": "2026-12-17T06:17:42.448Z",
+    "updated": "2026-12-17T06:17:42.448Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/technology/italy-joins-global-crackdown-on-childrens-social-media-use/article71825570.ece",
+      "title": "Italy joins global crackdown on children's social media use",
+      "published": "2026-12-17T05:30:05.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "65595851da",
     "slug": "jharkhand-student-with-disability-admitted-to-iit-delhi-computer-science",
     "kind": "news",

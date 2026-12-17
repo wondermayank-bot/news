@@ -1,21 +1,28 @@
 {
-  "at": "2026-12-16T14:49:56.337Z",
-  "section": "study",
-  "sectionName": "Study News",
-  "time": "9:00 AM IST",
-  "added": 1,
-  "sectionUrl": "https://news.thunderstudy.online/study/",
-  "briefingUrl": null,
+  "at": "2026-12-17T06:25:24.467Z",
+  "section": "news",
+  "sectionName": "News",
+  "time": "6:00 AM IST",
+  "added": 2,
+  "sectionUrl": "https://news.thunderstudy.online/",
+  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-17-december-2026/",
   "items": [
     {
-      "title": "Jharkhand student with disability admitted to IIT Delhi computer science",
-      "url": "https://news.thunderstudy.online/study/jharkhand-student-with-disability-admitted-to-iit-delhi-computer-science/",
-      "category": "JEE",
+      "title": "Rising food prices strain families despite 3.6% inflation",
+      "url": "https://news.thunderstudy.online/news/rising-food-prices-strain-families-despite-3-6-inflation/",
+      "category": "Business",
+      "official": false
+    },
+    {
+      "title": "Italy joins global crackdown on children's social media use",
+      "url": "https://news.thunderstudy.online/news/italy-joins-global-crackdown-on-childrens-social-media-use/",
+      "category": "Technology",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/jharkhand-student-with-disability-admitted-to-iit-delhi-computer-science/",
+    "https://news.thunderstudy.online/news/rising-food-prices-strain-families-despite-3-6-inflation/",
+    "https://news.thunderstudy.online/news/italy-joins-global-crackdown-on-childrens-social-media-use/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",

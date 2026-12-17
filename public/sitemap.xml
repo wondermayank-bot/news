@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://news.thunderstudy.online/</loc><lastmod>2026-12-16T11:50:46.584Z</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://news.thunderstudy.online/</loc><lastmod>2026-12-17T06:18:43.448Z</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
   <url><loc>https://news.thunderstudy.online/study/</loc><lastmod>2026-12-16T14:35:26.974Z</lastmod><changefreq>hourly</changefreq><priority>0.9</priority></url>
   <url><loc>https://news.thunderstudy.online/category/india/</loc><lastmod>2026-12-15T02:10:12.464Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/world/</loc><lastmod>2026-12-16T11:50:45.584Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://news.thunderstudy.online/category/business/</loc><lastmod>2026-12-16T11:49:45.584Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://news.thunderstudy.online/category/technology/</loc><lastmod>2026-12-16T11:48:45.584Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://news.thunderstudy.online/category/business/</loc><lastmod>2026-12-17T06:18:42.448Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://news.thunderstudy.online/category/technology/</loc><lastmod>2026-12-17T06:17:42.448Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/science/</loc><lastmod>2026-12-16T11:47:45.584Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/sports/</loc><lastmod>2026-12-16T11:46:45.584Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://news.thunderstudy.online/category/briefing/</loc><lastmod>2026-12-16T11:50:46.584Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://news.thunderstudy.online/category/briefing/</loc><lastmod>2026-12-17T06:18:43.448Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/cbse/</loc><lastmod>2026-12-12T04:53:51.680Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/jee/</loc><lastmod>2026-12-16T14:35:26.974Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/neet/</loc><lastmod>2026-12-15T05:07:59.493Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -17,13 +17,16 @@
   <url><loc>https://news.thunderstudy.online/category/mp/</loc><lastmod>2026-11-17T04:21:31.161Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/more/</loc><lastmod>2026-12-13T05:28:55.978Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://news.thunderstudy.online/category/study-briefing/</loc><lastmod>2026-12-14T05:15:10.746Z</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://news.thunderstudy.online/archive/</loc><lastmod>2026-12-16T14:35:26.974Z</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://news.thunderstudy.online/about/</loc><lastmod>2026-12-16T14:35:26.974Z</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://news.thunderstudy.online/contact/</loc><lastmod>2026-12-16T14:35:26.974Z</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://news.thunderstudy.online/privacy/</loc><lastmod>2026-12-16T14:35:26.974Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://news.thunderstudy.online/terms/</loc><lastmod>2026-12-16T14:35:26.974Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://news.thunderstudy.online/disclaimer/</loc><lastmod>2026-12-16T14:35:26.974Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://news.thunderstudy.online/corrections/</loc><lastmod>2026-12-16T14:35:26.974Z</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://news.thunderstudy.online/archive/</loc><lastmod>2026-12-17T06:18:43.448Z</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://news.thunderstudy.online/about/</loc><lastmod>2026-12-17T06:18:43.448Z</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://news.thunderstudy.online/contact/</loc><lastmod>2026-12-17T06:18:43.448Z</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://news.thunderstudy.online/privacy/</loc><lastmod>2026-12-17T06:18:43.448Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://news.thunderstudy.online/terms/</loc><lastmod>2026-12-17T06:18:43.448Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://news.thunderstudy.online/disclaimer/</loc><lastmod>2026-12-17T06:18:43.448Z</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://news.thunderstudy.online/corrections/</loc><lastmod>2026-12-17T06:18:43.448Z</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://news.thunderstudy.online/news/daily-briefing-17-december-2026/</loc><lastmod>2026-12-17T06:18:43.448Z</lastmod><changefreq>never</changefreq><priority>0.6</priority><image:image><image:loc>https://news.thunderstudy.online/og/daily-briefing-17-december-2026.png</image:loc><image:title>Daily Briefing: 2 stories to know on 17 December 2026</image:title></image:image></url>
+  <url><loc>https://news.thunderstudy.online/news/rising-food-prices-strain-families-despite-3-6-inflation/</loc><lastmod>2026-12-17T06:18:42.448Z</lastmod><changefreq>never</changefreq><priority>0.7</priority><image:image><image:loc>https://news.thunderstudy.online/og/rising-food-prices-strain-families-despite-3-6-inflation.png</image:loc><image:title>Rising food prices strain families despite 3.6% inflation</image:title></image:image></url>
+  <url><loc>https://news.thunderstudy.online/news/italy-joins-global-crackdown-on-childrens-social-media-use/</loc><lastmod>2026-12-17T06:17:42.448Z</lastmod><changefreq>never</changefreq><priority>0.7</priority><image:image><image:loc>https://news.thunderstudy.online/og/italy-joins-global-crackdown-on-childrens-social-media-use.png</image:loc><image:title>Italy joins global crackdown on children&#39;s social media use</image:title></image:image></url>
   <url><loc>https://news.thunderstudy.online/study/jharkhand-student-with-disability-admitted-to-iit-delhi-computer-science/</loc><lastmod>2026-12-16T14:35:26.974Z</lastmod><changefreq>never</changefreq><priority>0.7</priority><image:image><image:loc>https://news.thunderstudy.online/og/jharkhand-student-with-disability-admitted-to-iit-delhi-computer-science.png</image:loc><image:title>Jharkhand student with disability admitted to IIT Delhi computer science</image:title></image:image></url>
   <url><loc>https://news.thunderstudy.online/news/daily-briefing-16-december-2026/</loc><lastmod>2026-12-16T11:50:46.584Z</lastmod><changefreq>never</changefreq><priority>0.6</priority><image:image><image:loc>https://news.thunderstudy.online/og/daily-briefing-16-december-2026.png</image:loc><image:title>Daily Briefing: 5 stories to know on 16 December 2026</image:title></image:image></url>
   <url><loc>https://news.thunderstudy.online/news/trump-hosts-xi-at-florida-club-amid-trade-tensions/</loc><lastmod>2026-12-16T11:50:45.584Z</lastmod><changefreq>never</changefreq><priority>0.7</priority><image:image><image:loc>https://news.thunderstudy.online/og/trump-hosts-xi-at-florida-club-amid-trade-tensions.png</image:loc><image:title>Trump hosts Xi at Florida club amid trade tensions</image:title></image:image></url>
