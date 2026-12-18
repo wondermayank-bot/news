@@ -9,6 +9,82 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/news/daily-briefing-18-december-2026/",
+      "url": "https://news.thunderstudy.online/news/daily-briefing-18-december-2026/",
+      "title": "Daily Briefing: 3 stories to know on 18 December 2026",
+      "summary": "Your 18 December 2026 news briefing: Google requires sign-in to view multiple search result pages; Netflix secures U.S. broadcast rights for 2030 and 2034…",
+      "content_text": "Top stories on 18 December 2026: Google requires sign-in to view multiple search result pages; Netflix secures U.S. broadcast rights for 2030 and 2034 World Cups; Five women forced to do sit-ups for collecting wood in Madhya Pradesh; CM….\n- Google requires sign-in to view multiple search result pages\n- Netflix secures U.S. broadcast rights for 2030 and 2034 World Cups\n- Five women forced to do sit-ups for collecting wood in Madhya Pradesh; CM…",
+      "date_published": "2026-12-18T05:43:03.844Z",
+      "date_modified": "2026-12-18T05:43:03.844Z",
+      "tags": [
+        "Daily Briefing",
+        "daily news briefing",
+        "today headlines",
+        "india news today",
+        "top stories"
+      ],
+      "image": "https://news.thunderstudy.online/og/daily-briefing-18-december-2026.png"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/google-requires-sign-in-to-view-multiple-search-result-pages/",
+      "url": "https://news.thunderstudy.online/news/google-requires-sign-in-to-view-multiple-search-result-pages/",
+      "title": "Google requires sign-in to view multiple search result pages",
+      "summary": "Google now blocks users from browsing beyond the first page of search results unless they sign into a Google account.",
+      "content_text": "Google has started requiring users to sign into their Google accounts to view more than the first page of search results. A notice now blocks the screen when users attempt to navigate to subsequent pages, preventing access until authentication is completed.\n- Google blocks access to search result pages beyond the first\n- Users must sign into a Google account to continue browsing\n- A notice appears blocking the screen until sign-in completes\n- Change affects all users attempting multi-page searches",
+      "date_published": "2026-12-18T05:43:02.844Z",
+      "date_modified": "2026-12-18T05:43:02.844Z",
+      "tags": [
+        "Technology",
+        "google search",
+        "sign-in required",
+        "search results",
+        "authentication",
+        "google account"
+      ],
+      "image": "https://news.thunderstudy.online/og/google-requires-sign-in-to-view-multiple-search-result-pages.png",
+      "external_url": "https://www.thehindu.com/sci-tech/technology/google-makes-users-sign-in-to-view-more-search-results/article71829851.ece"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/netflix-secures-u-s-broadcast-rights-for-2030-and-2034-world-cups/",
+      "url": "https://news.thunderstudy.online/news/netflix-secures-u-s-broadcast-rights-for-2030-and-2034-world-cups/",
+      "title": "Netflix secures U.S. broadcast rights for 2030 and 2034 World Cups",
+      "summary": "FIFA awards Netflix U.S. broadcast rights for the 2030 and 2034 men's World Cups with a bid valued up to $4 billion, exceeding rivals by about $700 million.",
+      "content_text": "FIFA announced that Netflix won the U.S. broadcast rights for the 2030 and 2034 men's World Cups. The streaming service's bid was valued between $3.75 billion and $4 billion, approximately $700 million higher than competing offers.\n- Netflix wins U.S. broadcast rights for 2030 and 2034 men's World Cups\n- Winning bid valued between $3.75 billion and $4 billion\n- Bid exceeds rival offers by nearly $700 million\n- FIFA announced the decision on December 18, 2026",
+      "date_published": "2026-12-18T05:41:02.844Z",
+      "date_modified": "2026-12-18T05:41:02.844Z",
+      "tags": [
+        "Sports",
+        "netflix",
+        "fifa",
+        "world cup",
+        "broadcast rights",
+        "2030",
+        "2034"
+      ],
+      "image": "https://news.thunderstudy.online/og/netflix-secures-u-s-broadcast-rights-for-2030-and-2034-world-cups.png",
+      "external_url": "https://www.thehindu.com/sport/football/fifa-announces-netflix-wins-us-broadcast-rights-to-the-2030-and-2034-mens-world-cups/article71829894.ece"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/five-women-forced-to-do-sit-ups-for-collecting-wood-in-madhya-pradesh-cm/",
+      "url": "https://news.thunderstudy.online/news/five-women-forced-to-do-sit-ups-for-collecting-wood-in-madhya-pradesh-cm/",
+      "title": "Five women forced to do sit-ups for collecting wood in Madhya Pradesh; CM…",
+      "summary": "Madhya Pradesh Chief Minister orders investigation after video shows five women punished with sit-ups for collecting firewood; forest department assigns probe…",
+      "content_text": "A video circulated showing five women in Madhya Pradesh being forced to do sit-ups as punishment for collecting wood. The state Chief Minister ordered a probe, and the forest department directed Sub-Divisional Forest Officer Vinita Kurve of Baihar to investigate the incident.\n- Five women punished with sit-ups for collecting wood in Madhya Pradesh\n- Video of incident circulated on social media\n- Chief Minister ordered investigation into the matter\n- Forest department assigned probe to SDFO Vinita Kurve of Baihar",
+      "date_published": "2026-12-18T05:40:02.844Z",
+      "date_modified": "2026-12-18T05:40:02.844Z",
+      "tags": [
+        "India",
+        "madhya pradesh",
+        "women punished",
+        "sit-ups",
+        "collecting wood",
+        "cm probe",
+        "forest department"
+      ],
+      "image": "https://news.thunderstudy.online/og/five-women-forced-to-do-sit-ups-for-collecting-wood-in-madhya-pradesh-cm.png",
+      "external_url": "https://www.thehindu.com/news/national/madhya-pradesh/five-women-made-to-do-sit-ups-for-collecting-wood-in-mp-cm-orders-probe/article71829945.ece"
+    },
+    {
       "id": "https://news.thunderstudy.online/study/migrant-workers-son-wins-iit-roorkee-gold-medal-pursues-us-doctorate/",
       "url": "https://news.thunderstudy.online/study/migrant-workers-son-wins-iit-roorkee-gold-medal-pursues-us-doctorate/",
       "title": "Migrant worker's son wins IIT Roorkee gold medal, pursues US doctorate",
@@ -680,78 +756,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/ibps-dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026.png",
       "external_url": "https://ibpsreg.ibps.in/dpaaaesep26/"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/ugc-public-notice-inviting-suggestions-regarding-university-grants/",
-      "url": "https://news.thunderstudy.online/study/ugc-public-notice-inviting-suggestions-regarding-university-grants/",
-      "title": "UGC Public Notice Inviting suggestions regarding University Grants…",
-      "summary": "UGC has published a new notice: UGC Public Notice Inviting suggestions regarding University Grants Commission (Promotion of Equity in Higher Education…",
-      "content_text": "UGC has posted a new official notice titled \"UGC Public Notice Inviting suggestions regarding University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026 |\". This page links to the official source so you can read the full details.\n- Issued by: UGC\n- Notice title: UGC Public Notice Inviting suggestions regarding University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026 |\n- Always confirm dates, eligibility and fees on the official website.",
-      "date_published": "2026-12-10T05:11:33.643Z",
-      "date_modified": "2026-12-10T05:11:33.643Z",
-      "tags": [
-        "More Exams",
-        "more exams",
-        "ugc",
-        "official notice",
-        "exam update"
-      ],
-      "image": "https://news.thunderstudy.online/og/ugc-public-notice-inviting-suggestions-regarding-university-grants.png",
-      "external_url": "https://www.ugc.gov.in/pdfnews/2883876_Public-Notice-Equity.pdf"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/bbc-unveils-first-look-at-donaldson-scheffler-christmas-adaptation/",
-      "url": "https://news.thunderstudy.online/news/bbc-unveils-first-look-at-donaldson-scheffler-christmas-adaptation/",
-      "title": "BBC unveils first look at Donaldson-Scheffler Christmas adaptation",
-      "summary": "BBC releases first look at animated fairy-tale comedy featuring troll, ghost and witch from Julia Donaldson and Axel Scheffler's story on Christmas Day.",
-      "content_text": "BBC Sport published a first look at an animated adaptation of a Julia Donaldson and Axel Scheffler story featuring a troll, a ghost and a witch. The fairy-tale comedy was unveiled on Christmas Day 2026 as a seasonal release.\n- First look released Christmas Day 2026\n- Based on Donaldson and Scheffler story\n- Features troll, ghost and witch characters\n- Described as fairy-tale comedy\n- Published on BBC Sport platform",
-      "date_published": "2026-12-10T02:14:06.069Z",
-      "date_modified": "2026-12-10T02:14:06.069Z",
-      "tags": [
-        "Sports",
-        "bbc",
-        "julia donaldson",
-        "axel scheffler",
-        "christmas animation",
-        "fairy tale comedy"
-      ],
-      "image": "https://news.thunderstudy.online/og/bbc-unveils-first-look-at-donaldson-scheffler-christmas-adaptation.png",
-      "external_url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/study-briefing-9-december-2026/",
-      "url": "https://news.thunderstudy.online/study/study-briefing-9-december-2026/",
-      "title": "Study Briefing: 4 exam and job updates for 9 December 2026",
-      "summary": "Your 9 December 2026 study briefing: IBPS: Result Status of Online Main Examination for CRP-SPL-XVI; IBPS: RCF Recruitment of Various Posts Registration…",
-      "content_text": "Exam and job updates on 9 December 2026: IBPS: Result Status of Online Main Examination for CRP-SPL-XVI; IBPS: RCF Recruitment of Various Posts Registration From 05-Dec-2026; IBPS: IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026; Himachal seeks Centre's aid for high-altitude hostels, KVs, RIE.\n- IBPS: Result Status of Online Main Examination for CRP-SPL-XVI\n- IBPS: RCF Recruitment of Various Posts Registration From 05-Dec-2026\n- IBPS: IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026\n- Himachal seeks Centre's aid for high-altitude hostels, KVs, RIE",
-      "date_published": "2026-12-09T04:58:13.068Z",
-      "date_modified": "2026-12-09T04:58:13.068Z",
-      "tags": [
-        "Study Briefing",
-        "study news",
-        "exam updates today",
-        "govt exam notices",
-        "study briefing"
-      ],
-      "image": "https://news.thunderstudy.online/og/study-briefing-9-december-2026.png"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/ibps-result-status-of-online-main-examination-for-crp-spl-xvi/",
-      "url": "https://news.thunderstudy.online/study/ibps-result-status-of-online-main-examination-for-crp-spl-xvi/",
-      "title": "IBPS: Result Status of Online Main Examination for CRP-SPL-XVI",
-      "summary": "IBPS has published a new notice: Result Status of Online Main Examination for CRP-SPL-XVI. Check the official notice for dates, eligibility and how to apply.",
-      "content_text": "IBPS has posted a new official notice titled \"Result Status of Online Main Examination for CRP-SPL-XVI\". This page links to the official source so you can read the full details.\n- Issued by: IBPS\n- Notice title: Result Status of Online Main Examination for CRP-SPL-XVI\n- Always confirm dates, eligibility and fees on the official website.",
-      "date_published": "2026-12-09T04:58:12.068Z",
-      "date_modified": "2026-12-09T04:58:12.068Z",
-      "tags": [
-        "Banking",
-        "banking",
-        "ibps",
-        "official notice",
-        "exam update"
-      ],
-      "image": "https://news.thunderstudy.online/og/ibps-result-status-of-online-main-examination-for-crp-spl-xvi.png",
-      "external_url": "http://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499"
     }
   ]
 }

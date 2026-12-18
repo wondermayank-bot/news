@@ -1,5 +1,51 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Daily Briefing: 3 stories to know on 18 December 2026
+URL: https://news.thunderstudy.online/news/daily-briefing-18-december-2026/
+Published: 2026-12-18T05:43:03.844Z
+Topic: Daily Briefing
+Quick answer: Top stories on 18 December 2026: Google requires sign-in to view multiple search result pages; Netflix secures U.S. broadcast rights for 2030 and 2034 World Cups; Five women forced to do sit-ups for collecting wood in Madhya Pradesh; CM….
+Key points:
+- Google requires sign-in to view multiple search result pages
+- Netflix secures U.S. broadcast rights for 2030 and 2034 World Cups
+- Five women forced to do sit-ups for collecting wood in Madhya Pradesh; CM…
+
+## Google requires sign-in to view multiple search result pages
+URL: https://news.thunderstudy.online/news/google-requires-sign-in-to-view-multiple-search-result-pages/
+Published: 2026-12-18T05:43:02.844Z
+Topic: Technology
+Quick answer: Google has started requiring users to sign into their Google accounts to view more than the first page of search results. A notice now blocks the screen when users attempt to navigate to subsequent pages, preventing access until authentication is completed.
+Key points:
+- Google blocks access to search result pages beyond the first
+- Users must sign into a Google account to continue browsing
+- A notice appears blocking the screen until sign-in completes
+- Change affects all users attempting multi-page searches
+Original source: The Hindu - https://www.thehindu.com/sci-tech/technology/google-makes-users-sign-in-to-view-more-search-results/article71829851.ece
+
+## Netflix secures U.S. broadcast rights for 2030 and 2034 World Cups
+URL: https://news.thunderstudy.online/news/netflix-secures-u-s-broadcast-rights-for-2030-and-2034-world-cups/
+Published: 2026-12-18T05:41:02.844Z
+Topic: Sports
+Quick answer: FIFA announced that Netflix won the U.S. broadcast rights for the 2030 and 2034 men's World Cups. The streaming service's bid was valued between $3.75 billion and $4 billion, approximately $700 million higher than competing offers.
+Key points:
+- Netflix wins U.S. broadcast rights for 2030 and 2034 men's World Cups
+- Winning bid valued between $3.75 billion and $4 billion
+- Bid exceeds rival offers by nearly $700 million
+- FIFA announced the decision on December 18, 2026
+Original source: The Hindu - https://www.thehindu.com/sport/football/fifa-announces-netflix-wins-us-broadcast-rights-to-the-2030-and-2034-mens-world-cups/article71829894.ece
+
+## Five women forced to do sit-ups for collecting wood in Madhya Pradesh; CM…
+URL: https://news.thunderstudy.online/news/five-women-forced-to-do-sit-ups-for-collecting-wood-in-madhya-pradesh-cm/
+Published: 2026-12-18T05:40:02.844Z
+Topic: India
+Quick answer: A video circulated showing five women in Madhya Pradesh being forced to do sit-ups as punishment for collecting wood. The state Chief Minister ordered a probe, and the forest department directed Sub-Divisional Forest Officer Vinita Kurve of Baihar to investigate the incident.
+Key points:
+- Five women punished with sit-ups for collecting wood in Madhya Pradesh
+- Video of incident circulated on social media
+- Chief Minister ordered investigation into the matter
+- Forest department assigned probe to SDFO Vinita Kurve of Baihar
+Original source: The Hindu - https://www.thehindu.com/news/national/madhya-pradesh/five-women-made-to-do-sit-ups-for-collecting-wood-in-mp-cm-orders-probe/article71829945.ece
+
 ## Migrant worker's son wins IIT Roorkee gold medal, pursues US doctorate
 URL: https://news.thunderstudy.online/study/migrant-workers-son-wins-iit-roorkee-gold-medal-pursues-us-doctorate/
 Published: 2026-12-17T10:11:36.783Z
@@ -643,49 +689,3 @@ Key points:
 - Previous atomic clock failures weakened system
 - NVS-02 failed to reach intended orbit
 Original source: The Hindu - https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece
-
-## Gujarat doctors remove whistle from boy's windpipe
-URL: https://news.thunderstudy.online/news/gujarat-doctors-remove-whistle-from-boys-windpipe/
-Published: 2026-12-05T01:52:12.411Z
-Topic: India
-Quick answer: Doctors in Gujarat led by Dr. Mitesh Modi successfully removed a whistle from a 7-year-old boy's windpipe. The team overcame several difficulties during the complex extraction procedure.
-Key points:
-- Whistle stuck in 7-year-old's windpipe
-- Dr. Mitesh Modi led extraction team
-- Procedure described as complex
-- Team overcame multiple difficulties
-- Incident occurred in Gujarat
-Original source: NDTV - https://www.ndtv.com/india-news/gujarat-doctors-successfully-extract-whistle-from-7-year-old-boys-windpipe-12420039#publisher=newsstand
-
-## HC asks UPESSC when reserved candidates shift to unreserved in asst prof exam
-URL: https://news.thunderstudy.online/study/hc-asks-upessc-when-reserved-candidates-shift-to-unreserved-in-asst/
-Published: 2026-12-04T04:39:30.405Z
-Topic: SSC
-Quick answer: The Lucknow bench of the Allahabad High Court has asked the Uttar Pradesh Higher Education Services Commission to explain at what stage reserved-category candidates would be migrated to the unreserved category in the assistant professor examination. The court directed the commission's counsel to obtain instructions and inform…
-Key points:
-- Lucknow HC bench questioned UPESSC on category migration
-- Court seeks stage when reserved candidates move to unreserved
-- Commission counsel told to get instructions and report back
-- Matter relates to assistant professor recruitment exam
-Original source: Hindustan Times - https://www.hindustantimes.com/education/news/asst-prof-exam-when-would-reserved-candidates-be-migrated-to-unreserved-category-hc-asks-upessc-101796356532215.html
-
-## Daily Briefing: 2 stories to know on 4 December 2026
-URL: https://news.thunderstudy.online/news/daily-briefing-4-december-2026/
-Published: 2026-12-04T02:48:36.238Z
-Topic: Daily Briefing
-Quick answer: Top stories on 4 December 2026: JSW Group chairman Sajjan Jindal aims to build homegrown car brand; Ex-Nasa contractor accused of stealing moon rover wheel.
-Key points:
-- JSW Group chairman Sajjan Jindal aims to build homegrown car brand
-- Ex-Nasa contractor accused of stealing moon rover wheel
-
-## JSW Group chairman Sajjan Jindal aims to build homegrown car brand
-URL: https://news.thunderstudy.online/news/jsw-group-chairman-sajjan-jindal-aims-to-build-homegrown-car-brand/
-Published: 2026-12-04T02:47:35.238Z
-Topic: Business
-Quick answer: JSW Group chairman Sajjan Jindal said in a Mint interview he wants to replicate his steel success in the automotive sector. After acquiring a stake in MG Motor India, he plans to build a trusted homegrown car brand, drawing inspiration from Tesla and Chinese electric vehicle manufacturers.
-Key points:
-- Jindal wants to replicate steel success in cars
-- Acquired stake in MG Motor India
-- Inspired by Tesla and Chinese EV makers
-- Aims to create trusted homegrown brand
-Original source: Mint - https://www.livemint.com/companies/mint-interview-sajjan-jindal-s-3-billion-jsw-mg-11796305416362.html

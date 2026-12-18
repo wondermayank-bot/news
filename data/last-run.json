@@ -1,21 +1,35 @@
 {
-  "at": "2026-12-17T10:22:20.923Z",
-  "section": "study",
-  "sectionName": "Study News",
-  "time": "9:00 AM IST",
-  "added": 1,
-  "sectionUrl": "https://news.thunderstudy.online/study/",
-  "briefingUrl": null,
+  "at": "2026-12-18T05:47:35.423Z",
+  "section": "news",
+  "sectionName": "News",
+  "time": "6:00 AM IST",
+  "added": 3,
+  "sectionUrl": "https://news.thunderstudy.online/",
+  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-18-december-2026/",
   "items": [
     {
-      "title": "Migrant worker's son wins IIT Roorkee gold medal, pursues US doctorate",
-      "url": "https://news.thunderstudy.online/study/migrant-workers-son-wins-iit-roorkee-gold-medal-pursues-us-doctorate/",
-      "category": "JEE",
+      "title": "Google requires sign-in to view multiple search result pages",
+      "url": "https://news.thunderstudy.online/news/google-requires-sign-in-to-view-multiple-search-result-pages/",
+      "category": "Technology",
+      "official": false
+    },
+    {
+      "title": "Netflix secures U.S. broadcast rights for 2030 and 2034 World Cups",
+      "url": "https://news.thunderstudy.online/news/netflix-secures-u-s-broadcast-rights-for-2030-and-2034-world-cups/",
+      "category": "Sports",
+      "official": false
+    },
+    {
+      "title": "Five women forced to do sit-ups for collecting wood in Madhya Pradesh; CM…",
+      "url": "https://news.thunderstudy.online/news/five-women-forced-to-do-sit-ups-for-collecting-wood-in-madhya-pradesh-cm/",
+      "category": "India",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/migrant-workers-son-wins-iit-roorkee-gold-medal-pursues-us-doctorate/",
+    "https://news.thunderstudy.online/news/google-requires-sign-in-to-view-multiple-search-result-pages/",
+    "https://news.thunderstudy.online/news/netflix-secures-u-s-broadcast-rights-for-2030-and-2034-world-cups/",
+    "https://news.thunderstudy.online/news/five-women-forced-to-do-sit-ups-for-collecting-wood-in-madhya-pradesh-cm/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",

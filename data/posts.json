@@ -1,5 +1,209 @@
 [
   {
+    "id": "briefing-news-2026-12-18",
+    "slug": "daily-briefing-18-december-2026",
+    "kind": "briefing",
+    "category": "briefing",
+    "title": "Daily Briefing: 3 stories to know on 18 December 2026",
+    "description": "Your 18 December 2026 news briefing: Google requires sign-in to view multiple search result pages; Netflix secures U.S. broadcast rights for 2030 and 2034…",
+    "quick": "Top stories on 18 December 2026: Google requires sign-in to view multiple search result pages; Netflix secures U.S. broadcast rights for 2030 and 2034 World Cups; Five women forced to do sit-ups for collecting wood in Madhya Pradesh; CM….",
+    "points": [
+      "Google requires sign-in to view multiple search result pages",
+      "Netflix secures U.S. broadcast rights for 2030 and 2034 World Cups",
+      "Five women forced to do sit-ups for collecting wood in Madhya Pradesh; CM…"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "google-requires-sign-in-to-view-multiple-search-result-pages",
+        "title": "Google requires sign-in to view multiple search result pages",
+        "description": "Google now blocks users from browsing beyond the first page of search results unless they sign into a Google account.",
+        "category": "technology"
+      },
+      {
+        "slug": "netflix-secures-u-s-broadcast-rights-for-2030-and-2034-world-cups",
+        "title": "Netflix secures U.S. broadcast rights for 2030 and 2034 World Cups",
+        "description": "FIFA awards Netflix U.S. broadcast rights for the 2030 and 2034 men's World Cups with a bid valued up to $4 billion, exceeding rivals by about $700 million.",
+        "category": "sports"
+      },
+      {
+        "slug": "five-women-forced-to-do-sit-ups-for-collecting-wood-in-madhya-pradesh-cm",
+        "title": "Five women forced to do sit-ups for collecting wood in Madhya Pradesh; CM…",
+        "description": "Madhya Pradesh Chief Minister orders investigation after video shows five women punished with sit-ups for collecting firewood; forest department assigns probe…",
+        "category": "india"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top news stories on 18 December 2026?",
+        "a": "The top stories on 18 December 2026 are: Google requires sign-in to view multiple search result pages; Netflix secures U.S. broadcast rights for 2030 and 2034 World Cups; Five women forced to do sit-ups for collecting wood in Madhya Pradesh; CM…."
+      },
+      {
+        "q": "When is the daily briefing published?",
+        "a": "The ThunderStudy News daily briefing is published every morning at 6:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "daily news briefing",
+      "today headlines",
+      "india news today",
+      "top stories"
+    ],
+    "date": "2026-12-18T05:43:03.844Z",
+    "updated": "2026-12-18T05:43:03.844Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "0de54caf2d",
+    "slug": "google-requires-sign-in-to-view-multiple-search-result-pages",
+    "kind": "news",
+    "category": "technology",
+    "title": "Google requires sign-in to view multiple search result pages",
+    "description": "Google now blocks users from browsing beyond the first page of search results unless they sign into a Google account.",
+    "quick": "Google has started requiring users to sign into their Google accounts to view more than the first page of search results. A notice now blocks the screen when users attempt to navigate to subsequent pages, preventing access until authentication is completed.",
+    "points": [
+      "Google blocks access to search result pages beyond the first",
+      "Users must sign into a Google account to continue browsing",
+      "A notice appears blocking the screen until sign-in completes",
+      "Change affects all users attempting multi-page searches"
+    ],
+    "body": [
+      "Google has implemented a new requirement that forces users to sign into their Google accounts to view search results beyond the first page. When users attempt to navigate to subsequent pages, a notice appears that blocks the screen until authentication is completed.",
+      "The change was reported by The Hindu on December 18, 2026. According to the report, users trying to view multiple pages of Google Search results now encounter a sign-in barrier that prevents further browsing without an account login."
+    ],
+    "faq": [
+      {
+        "q": "Why does Google require sign-in for multiple search pages?",
+        "a": "The source does not state the reason for this change."
+      },
+      {
+        "q": "Can I still view the first page of results without signing in?",
+        "a": "Yes, the first page of search results remains accessible without signing in."
+      },
+      {
+        "q": "When did this change take effect?",
+        "a": "The change was reported on December 18, 2026, but the exact implementation date is not specified."
+      }
+    ],
+    "keywords": [
+      "google search",
+      "sign-in required",
+      "search results",
+      "authentication",
+      "google account"
+    ],
+    "date": "2026-12-18T05:43:02.844Z",
+    "updated": "2026-12-18T05:43:02.844Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/technology/google-makes-users-sign-in-to-view-more-search-results/article71829851.ece",
+      "title": "Google makes users sign in to view more search results",
+      "published": "2026-12-18T04:53:51.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "e7b359ee3a",
+    "slug": "netflix-secures-u-s-broadcast-rights-for-2030-and-2034-world-cups",
+    "kind": "news",
+    "category": "sports",
+    "title": "Netflix secures U.S. broadcast rights for 2030 and 2034 World Cups",
+    "description": "FIFA awards Netflix U.S. broadcast rights for the 2030 and 2034 men's World Cups with a bid valued up to $4 billion, exceeding rivals by about $700 million.",
+    "quick": "FIFA announced that Netflix won the U.S. broadcast rights for the 2030 and 2034 men's World Cups. The streaming service's bid was valued between $3.75 billion and $4 billion, approximately $700 million higher than competing offers.",
+    "points": [
+      "Netflix wins U.S. broadcast rights for 2030 and 2034 men's World Cups",
+      "Winning bid valued between $3.75 billion and $4 billion",
+      "Bid exceeds rival offers by nearly $700 million",
+      "FIFA announced the decision on December 18, 2026"
+    ],
+    "body": [
+      "FIFA has awarded Netflix the United States broadcast rights for the 2030 and 2034 men's World Cup tournaments. The announcement was made on December 18, 2026.",
+      "According to the report, Netflix's winning bid was valued between $3.75 billion and $4 billion. This amount is nearly $700 million more than the next highest competing offers.",
+      "The deal marks a significant shift as a streaming platform secures exclusive U.S. rights to the world's most-watched sporting event for two consecutive editions."
+    ],
+    "faq": [
+      {
+        "q": "How much did Netflix bid for the World Cup rights?",
+        "a": "Netflix's winning bid was valued between $3.75 billion and $4 billion."
+      },
+      {
+        "q": "Which World Cups does the deal cover?",
+        "a": "The agreement covers the 2030 and 2034 men's World Cups in the United States."
+      }
+    ],
+    "keywords": [
+      "netflix",
+      "fifa",
+      "world cup",
+      "broadcast rights",
+      "2030",
+      "2034"
+    ],
+    "date": "2026-12-18T05:41:02.844Z",
+    "updated": "2026-12-18T05:41:02.844Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/sport/football/fifa-announces-netflix-wins-us-broadcast-rights-to-the-2030-and-2034-mens-world-cups/article71829894.ece",
+      "title": "FIFA announces Netflix wins U.S. broadcast rights to the 2030 and 2034 men’s World Cups",
+      "published": "2026-12-18T05:19:43.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "3f06fc6b65",
+    "slug": "five-women-forced-to-do-sit-ups-for-collecting-wood-in-madhya-pradesh-cm",
+    "kind": "news",
+    "category": "india",
+    "title": "Five women forced to do sit-ups for collecting wood in Madhya Pradesh; CM…",
+    "description": "Madhya Pradesh Chief Minister orders investigation after video shows five women punished with sit-ups for collecting firewood; forest department assigns probe…",
+    "quick": "A video circulated showing five women in Madhya Pradesh being forced to do sit-ups as punishment for collecting wood. The state Chief Minister ordered a probe, and the forest department directed Sub-Divisional Forest Officer Vinita Kurve of Baihar to investigate the incident.",
+    "points": [
+      "Five women punished with sit-ups for collecting wood in Madhya Pradesh",
+      "Video of incident circulated on social media",
+      "Chief Minister ordered investigation into the matter",
+      "Forest department assigned probe to SDFO Vinita Kurve of Baihar"
+    ],
+    "body": [
+      "Five women in Madhya Pradesh were made to perform sit-ups as punishment for collecting wood. A video of the incident spread online, drawing official attention.",
+      "Following the video's circulation, the state Chief Minister ordered an investigation. The forest department then directed Vinita Kurve, the Sub-Divisional Forest Officer for Baihar, to conduct the probe."
+    ],
+    "faq": [
+      {
+        "q": "What punishment were the women given for collecting wood?",
+        "a": "The five women were forced to do sit-ups as punishment for collecting wood."
+      },
+      {
+        "q": "Who is investigating the incident?",
+        "a": "Vinita Kurve, the Sub-Divisional Forest Officer for Baihar, has been directed by the forest department to investigate."
+      }
+    ],
+    "keywords": [
+      "madhya pradesh",
+      "women punished",
+      "sit-ups",
+      "collecting wood",
+      "cm probe",
+      "forest department"
+    ],
+    "date": "2026-12-18T05:40:02.844Z",
+    "updated": "2026-12-18T05:40:02.844Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/madhya-pradesh/five-women-made-to-do-sit-ups-for-collecting-wood-in-mp-cm-orders-probe/article71829945.ece",
+      "title": "Five women made to do sit-ups for collecting wood in MP; CM orders probe",
+      "published": "2026-12-18T05:38:05.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "7c4e22c317",
     "slug": "migrant-workers-son-wins-iit-roorkee-gold-medal-pursues-us-doctorate",
     "kind": "news",
