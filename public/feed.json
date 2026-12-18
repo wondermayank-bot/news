@@ -9,6 +9,77 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/study/study-briefing-18-december-2026/",
+      "url": "https://news.thunderstudy.online/study/study-briefing-18-december-2026/",
+      "title": "Study Briefing: 3 exam and job updates for 18 December 2026",
+      "summary": "Your 18 December 2026 study briefing: IBPS: Result Status of Online Preliminary Examination for CRP-CSA-XVI; IBPS: Renewal of Redhat Enterprise Linux…",
+      "content_text": "Exam and job updates on 18 December 2026: IBPS: Result Status of Online Preliminary Examination for CRP-CSA-XVI; IBPS: Renewal of Redhat Enterprise Linux Licenses; IBPS: CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration….\n- IBPS: Result Status of Online Preliminary Examination for CRP-CSA-XVI\n- IBPS: Renewal of Redhat Enterprise Linux Licenses\n- IBPS: CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration…",
+      "date_published": "2026-12-18T09:54:48.344Z",
+      "date_modified": "2026-12-18T09:54:48.344Z",
+      "tags": [
+        "Study Briefing",
+        "study news",
+        "exam updates today",
+        "govt exam notices",
+        "study briefing"
+      ],
+      "image": "https://news.thunderstudy.online/og/study-briefing-18-december-2026.png"
+    },
+    {
+      "id": "https://news.thunderstudy.online/study/ibps-result-status-of-online-preliminary-examination-for-crp-csa-xvi/",
+      "url": "https://news.thunderstudy.online/study/ibps-result-status-of-online-preliminary-examination-for-crp-csa-xvi/",
+      "title": "IBPS: Result Status of Online Preliminary Examination for CRP-CSA-XVI",
+      "summary": "IBPS has published a new notice: Result Status of Online Preliminary Examination for CRP-CSA-XVI. Check the official notice for dates, eligibility and how…",
+      "content_text": "IBPS has posted a new official notice titled \"Result Status of Online Preliminary Examination for CRP-CSA-XVI\". This page links to the official source so you can read the full details.\n- Issued by: IBPS\n- Notice title: Result Status of Online Preliminary Examination for CRP-CSA-XVI\n- Always confirm dates, eligibility and fees on the official website.",
+      "date_published": "2026-12-18T09:54:47.344Z",
+      "date_modified": "2026-12-18T09:54:47.344Z",
+      "tags": [
+        "Banking",
+        "banking",
+        "ibps",
+        "official notice",
+        "exam update"
+      ],
+      "image": "https://news.thunderstudy.online/og/ibps-result-status-of-online-preliminary-examination-for-crp-csa-xvi.png",
+      "external_url": "http://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d"
+    },
+    {
+      "id": "https://news.thunderstudy.online/study/ibps-renewal-of-redhat-enterprise-linux-licenses/",
+      "url": "https://news.thunderstudy.online/study/ibps-renewal-of-redhat-enterprise-linux-licenses/",
+      "title": "IBPS: Renewal of Redhat Enterprise Linux Licenses",
+      "summary": "IBPS has published a new notice: Renewal of Redhat Enterprise Linux Licenses. Check the official notice for dates, eligibility and how to apply.",
+      "content_text": "IBPS has posted a new official notice titled \"Renewal of Redhat Enterprise Linux Licenses\". This page links to the official source so you can read the full details.\n- Issued by: IBPS\n- Notice title: Renewal of Redhat Enterprise Linux Licenses\n- Always confirm dates, eligibility and fees on the official website.",
+      "date_published": "2026-12-18T09:53:47.344Z",
+      "date_modified": "2026-12-18T09:53:47.344Z",
+      "tags": [
+        "Banking",
+        "banking",
+        "ibps",
+        "official notice",
+        "exam update"
+      ],
+      "image": "https://news.thunderstudy.online/og/ibps-renewal-of-redhat-enterprise-linux-licenses.png",
+      "external_url": "https://www.ibps.in/wp-content/uploads/Tender-for-renewal-of-RedHat-Enterprise-Linux-Server-Licenses_December-2.pdf"
+    },
+    {
+      "id": "https://news.thunderstudy.online/study/ibps-crnssbl-recruitment-of-junior-officers-clerical-grade-registration/",
+      "url": "https://news.thunderstudy.online/study/ibps-crnssbl-recruitment-of-junior-officers-clerical-grade-registration/",
+      "title": "IBPS: CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration…",
+      "summary": "IBPS has published a new notice: CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026. Check the official notice for dates…",
+      "content_text": "IBPS has posted a new official notice titled \"CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026\". This page links to the official source so you can read the full details.\n- Issued by: IBPS\n- Notice title: CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026\n- Always confirm dates, eligibility and fees on the official website.",
+      "date_published": "2026-12-18T09:52:47.344Z",
+      "date_modified": "2026-12-18T09:52:47.344Z",
+      "tags": [
+        "Banking",
+        "banking",
+        "ibps",
+        "official notice",
+        "exam update"
+      ],
+      "image": "https://news.thunderstudy.online/og/ibps-crnssbl-recruitment-of-junior-officers-clerical-grade-registration.png",
+      "external_url": "https://ibpsreg.ibps.in/crnssbloct26/"
+    },
+    {
       "id": "https://news.thunderstudy.online/news/daily-briefing-18-december-2026/",
       "url": "https://news.thunderstudy.online/news/daily-briefing-18-december-2026/",
       "title": "Daily Briefing: 3 stories to know on 18 December 2026",
@@ -681,81 +752,6 @@
         "top stories"
       ],
       "image": "https://news.thunderstudy.online/og/daily-briefing-11-december-2026.png"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/nvidia-to-retain-ownership-of-ai-systems-sold-to-foreign-cloud-firms/",
-      "url": "https://news.thunderstudy.online/news/nvidia-to-retain-ownership-of-ai-systems-sold-to-foreign-cloud-firms/",
-      "title": "Nvidia to retain ownership of AI systems sold to foreign cloud firms",
-      "summary": "Nvidia CEO Jensen Huang tells US lawmakers the company will keep ownership of AI computers sold overseas and inspect their use, affecting cloud providers.",
-      "content_text": "Nvidia CEO Jensen Huang informed US lawmakers that the company will retain ownership of AI computers provided to overseas cloud companies and conduct physical inspections to verify their location and usage, tightening control over its hardware deployment abroad.\n- Nvidia keeps ownership of AI systems sold to foreign cloud firms\n- Physical inspections will verify hardware location and usage\n- CEO Jensen Huang announced policy to US lawmakers\n- Move tightens control over overseas chip deployment",
-      "date_published": "2026-12-11T02:12:13.844Z",
-      "date_modified": "2026-12-11T02:12:13.844Z",
-      "tags": [
-        "Business",
-        "nvidia",
-        "ai chips",
-        "jensen huang",
-        "cloud computing",
-        "export controls",
-        "hardware ownership"
-      ],
-      "image": "https://news.thunderstudy.online/og/nvidia-to-retain-ownership-of-ai-systems-sold-to-foreign-cloud-firms.png",
-      "external_url": "https://www.livemint.com/companies/news/jensen-huang-plans-to-tighten-nvidias-grip-on-ai-chips-what-changes-and-why-indias-yotta-neysa-could-face-hurdles-11796952882533.html"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/uzbek-sindarov-21-crowned-19th-world-chess-champion/",
-      "url": "https://news.thunderstudy.online/news/uzbek-sindarov-21-crowned-19th-world-chess-champion/",
-      "title": "Uzbek Sindarov, 21, crowned 19th World Chess Champion",
-      "summary": "Uzbek grandmaster Javokhir Sindarov defeats Gukesh to become the 19th World Chess Champion in the youngest-ever title match.",
-      "content_text": "Uzbek grandmaster Javokhir Sindarov, aged 21, won the World Chess Championship on December 11, 2026, ending Gukesh's reign. The match was the youngest-ever contest for the title, and Sindarov secured victory with one game remaining.\n- Sindarov becomes 19th World Chess Champion\n- Uzbek player is 21 years old\n- Ends Gukesh's championship reign\n- Youngest-ever world title match\n- Won with a game to spare",
-      "date_published": "2026-12-11T02:09:13.844Z",
-      "date_modified": "2026-12-11T02:09:13.844Z",
-      "tags": [
-        "Sports",
-        "chess",
-        "world championship",
-        "sindarov",
-        "gukesh",
-        "uzbekistan",
-        "sports"
-      ],
-      "image": "https://news.thunderstudy.online/og/uzbek-sindarov-21-crowned-19th-world-chess-champion.png",
-      "external_url": "https://www.thehindu.com/sport/sindarov-the-new-monarch-on-the-chess-throne/article71801495.ece"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/study-briefing-10-december-2026/",
-      "url": "https://news.thunderstudy.online/study/study-briefing-10-december-2026/",
-      "title": "Study Briefing: 2 exam and job updates for 10 December 2026",
-      "summary": "Your 10 December 2026 study briefing: IBPS: DPA Recruitment of AEE and ATM Registration From 05-Dec-2026; UGC Public Notice Inviting suggestions regarding…",
-      "content_text": "Exam and job updates on 10 December 2026: IBPS: DPA Recruitment of AEE and ATM Registration From 05-Dec-2026; UGC Public Notice Inviting suggestions regarding University Grants….\n- IBPS: DPA Recruitment of AEE and ATM Registration From 05-Dec-2026\n- UGC Public Notice Inviting suggestions regarding University Grants…",
-      "date_published": "2026-12-10T05:12:34.643Z",
-      "date_modified": "2026-12-10T05:12:34.643Z",
-      "tags": [
-        "Study Briefing",
-        "study news",
-        "exam updates today",
-        "govt exam notices",
-        "study briefing"
-      ],
-      "image": "https://news.thunderstudy.online/og/study-briefing-10-december-2026.png"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/ibps-dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026/",
-      "url": "https://news.thunderstudy.online/study/ibps-dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026/",
-      "title": "IBPS: DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
-      "summary": "IBPS has published a new notice: DPA Recruitment of AEE and ATM Registration From 05-Dec-2026. Check the official notice for dates, eligibility and how to…",
-      "content_text": "IBPS has posted a new official notice titled \"DPA Recruitment of AEE and ATM Registration From 05-Dec-2026\". This page links to the official source so you can read the full details.\n- Issued by: IBPS\n- Notice title: DPA Recruitment of AEE and ATM Registration From 05-Dec-2026\n- Always confirm dates, eligibility and fees on the official website.",
-      "date_published": "2026-12-10T05:12:33.643Z",
-      "date_modified": "2026-12-10T05:12:33.643Z",
-      "tags": [
-        "Banking",
-        "banking",
-        "ibps",
-        "official notice",
-        "exam update"
-      ],
-      "image": "https://news.thunderstudy.online/og/ibps-dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026.png",
-      "external_url": "https://ibpsreg.ibps.in/dpaaaesep26/"
     }
   ]
 }

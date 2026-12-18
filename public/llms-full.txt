@@ -1,5 +1,48 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Study Briefing: 3 exam and job updates for 18 December 2026
+URL: https://news.thunderstudy.online/study/study-briefing-18-december-2026/
+Published: 2026-12-18T09:54:48.344Z
+Topic: Study Briefing
+Quick answer: Exam and job updates on 18 December 2026: IBPS: Result Status of Online Preliminary Examination for CRP-CSA-XVI; IBPS: Renewal of Redhat Enterprise Linux Licenses; IBPS: CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration….
+Key points:
+- IBPS: Result Status of Online Preliminary Examination for CRP-CSA-XVI
+- IBPS: Renewal of Redhat Enterprise Linux Licenses
+- IBPS: CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration…
+
+## IBPS: Result Status of Online Preliminary Examination for CRP-CSA-XVI
+URL: https://news.thunderstudy.online/study/ibps-result-status-of-online-preliminary-examination-for-crp-csa-xvi/
+Published: 2026-12-18T09:54:47.344Z
+Topic: Banking
+Quick answer: IBPS has posted a new official notice titled "Result Status of Online Preliminary Examination for CRP-CSA-XVI". This page links to the official source so you can read the full details.
+Key points:
+- Issued by: IBPS
+- Notice title: Result Status of Online Preliminary Examination for CRP-CSA-XVI
+- Always confirm dates, eligibility and fees on the official website.
+Original source: IBPS - http://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d
+
+## IBPS: Renewal of Redhat Enterprise Linux Licenses
+URL: https://news.thunderstudy.online/study/ibps-renewal-of-redhat-enterprise-linux-licenses/
+Published: 2026-12-18T09:53:47.344Z
+Topic: Banking
+Quick answer: IBPS has posted a new official notice titled "Renewal of Redhat Enterprise Linux Licenses". This page links to the official source so you can read the full details.
+Key points:
+- Issued by: IBPS
+- Notice title: Renewal of Redhat Enterprise Linux Licenses
+- Always confirm dates, eligibility and fees on the official website.
+Original source: IBPS - https://www.ibps.in/wp-content/uploads/Tender-for-renewal-of-RedHat-Enterprise-Linux-Server-Licenses_December-2.pdf
+
+## IBPS: CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration…
+URL: https://news.thunderstudy.online/study/ibps-crnssbl-recruitment-of-junior-officers-clerical-grade-registration/
+Published: 2026-12-18T09:52:47.344Z
+Topic: Banking
+Quick answer: IBPS has posted a new official notice titled "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026". This page links to the official source so you can read the full details.
+Key points:
+- Issued by: IBPS
+- Notice title: CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026
+- Always confirm dates, eligibility and fees on the official website.
+Original source: IBPS - https://ibpsreg.ibps.in/crnssbloct26/
+
 ## Daily Briefing: 3 stories to know on 18 December 2026
 URL: https://news.thunderstudy.online/news/daily-briefing-18-december-2026/
 Published: 2026-12-18T05:43:03.844Z
@@ -642,50 +685,3 @@ Key points:
 - The first two days were about 10% ahead of the same period last year.
 - AI and software roles were in demand during the drive.
 Original source: Hindustan Times - https://www.hindustantimes.com/education/news/iit-guwahati-placement-2027-850-offers-from-135-companies-made-in-first-two-days-ai-software-roles-in-demand-101796373661080.html
-
-## Supreme Court to hear plea on NEET-UG qualifying marks
-URL: https://news.thunderstudy.online/study/supreme-court-to-hear-plea-on-neet-ug-qualifying-marks/
-Published: 2026-12-05T04:27:45.103Z
-Topic: NEET
-Quick answer: The Supreme Court is set to hear a plea asking for a reduction in the NEET-UG qualifying marks. The petition also seeks more time to finish MBBS admissions for the 2026-2027 academic session. The source does not give a hearing date or the name of the petitioner.
-Key points:
-- Plea seeks a reduction in NEET-UG qualifying marks.
-- It also asks for an extension of the MBBS admission schedule.
-- The admissions in question are for the 2026-2027 academic session.
-- The Supreme Court is to hear the matter.
-- The source did not name the petitioner or give a hearing date.
-Original source: The Hindu - https://www.thehindu.com/news/national/supreme-court-to-hear-plea-seeking-reduction-in-neet-ug-qualifying-marks/article71776529.ece
-
-## Daily Briefing: 3 stories to know on 5 December 2026
-URL: https://news.thunderstudy.online/news/daily-briefing-5-december-2026/
-Published: 2026-12-05T01:56:13.411Z
-Topic: Daily Briefing
-Quick answer: Top stories on 5 December 2026: Nvidia misses quarterly filing deadline for first time in 20 years; India's NVS-03 satellite operationalised, restoring NavIC services; Gujarat doctors remove whistle from boy's windpipe.
-Key points:
-- Nvidia misses quarterly filing deadline for first time in 20 years
-- India's NVS-03 satellite operationalised, restoring NavIC services
-- Gujarat doctors remove whistle from boy's windpipe
-
-## Nvidia misses quarterly filing deadline for first time in 20 years
-URL: https://news.thunderstudy.online/news/nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years/
-Published: 2026-12-05T01:56:12.411Z
-Topic: Business
-Quick answer: Nvidia missed its quarterly filing deadline for the first time in nearly 20 years. The company stated it expects to submit the report by Wednesday, according to a Mint report published December 5, 2026.
-Key points:
-- First missed quarterly filing in nearly 20 years
-- Company expects to submit report by Wednesday
-- Report published by Mint on December 5, 2026
-- Headline references Jensen Huang controversy
-Original source: Mint - https://www.livemint.com/companies/news/nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years-amid-jensen-huang-controversy-what-we-know-so-far-11796433618680.html
-
-## India's NVS-03 satellite operationalised, restoring NavIC services
-URL: https://news.thunderstudy.online/news/indias-nvs-03-satellite-operationalised-restoring-navic-services/
-Published: 2026-12-05T01:54:12.411Z
-Topic: Science
-Quick answer: India's NVS-03 navigation satellite has been operationalised, restoring the NavIC constellation's Position, Navigation and Timing services. The constellation had been weakened by repeated atomic clock failures and the earlier failure to place NVS-02 in its intended orbit.
-Key points:
-- NVS-03 satellite now operational
-- NavIC constellation services restored
-- Previous atomic clock failures weakened system
-- NVS-02 failed to reach intended orbit
-Original source: The Hindu - https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece
