@@ -1,5 +1,264 @@
 [
   {
+    "id": "briefing-news-2026-12-19",
+    "slug": "daily-briefing-19-december-2026",
+    "kind": "briefing",
+    "category": "briefing",
+    "title": "Daily Briefing: 4 stories to know on 19 December 2026",
+    "description": "Your 19 December 2026 news briefing: Mudslide kills at least 21 in Peruvian Andes; French GM Fressinet discusses Gukesh, Sindarov and Carlsen's successor…",
+    "quick": "Top stories on 19 December 2026: Mudslide kills at least 21 in Peruvian Andes; French GM Fressinet discusses Gukesh, Sindarov and Carlsen's successor; West Bengal mine explosion: 34 of 42 bodies recovered, rescue ongoing; Ukraine strikes bridge linking Russia to Crimea, train services halted.",
+    "points": [
+      "Mudslide kills at least 21 in Peruvian Andes",
+      "French GM Fressinet discusses Gukesh, Sindarov and Carlsen's successor",
+      "West Bengal mine explosion: 34 of 42 bodies recovered, rescue ongoing",
+      "Ukraine strikes bridge linking Russia to Crimea, train services halted"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "mudslide-kills-at-least-21-in-peruvian-andes",
+        "title": "Mudslide kills at least 21 in Peruvian Andes",
+        "description": "At least 21 people have died after a mudslide triggered by heavy El Niño rains buried homes under a three-storey torrent of mud and rocks in the Peruvian Andes.",
+        "category": "science"
+      },
+      {
+        "slug": "french-gm-fressinet-discusses-gukesh-sindarov-and-carlsens-successor",
+        "title": "French GM Fressinet discusses Gukesh, Sindarov and Carlsen's successor",
+        "description": "French Grandmaster Laurent Fressinet shares insights on Gukesh's resilience, new champion Sindarov, and potential successors to Magnus Carlsen.",
+        "category": "sports"
+      },
+      {
+        "slug": "west-bengal-mine-explosion-34-of-42-bodies-recovered-rescue-ongoing",
+        "title": "West Bengal mine explosion: 34 of 42 bodies recovered, rescue ongoing",
+        "description": "Rescue teams have recovered 34 bodies and reached areas where more workers may be trapped after a mine explosion in West Bengal.",
+        "category": "india"
+      },
+      {
+        "slug": "ukraine-strikes-bridge-linking-russia-to-crimea-train-services-halted",
+        "title": "Ukraine strikes bridge linking Russia to Crimea, train services halted",
+        "description": "Russia says Ukraine attacked a bridge to Crimea, suspending train services temporarily while damage remains unclear.",
+        "category": "world"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top news stories on 19 December 2026?",
+        "a": "The top stories on 19 December 2026 are: Mudslide kills at least 21 in Peruvian Andes; French GM Fressinet discusses Gukesh, Sindarov and Carlsen's successor; West Bengal mine explosion: 34 of 42 bodies recovered, rescue ongoing; Ukraine strikes bridge linking Russia to Crimea, train services halted."
+      },
+      {
+        "q": "When is the daily briefing published?",
+        "a": "The ThunderStudy News daily briefing is published every morning at 6:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "daily news briefing",
+      "today headlines",
+      "india news today",
+      "top stories"
+    ],
+    "date": "2026-12-19T05:32:41.107Z",
+    "updated": "2026-12-19T05:32:41.107Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "8da0d76881",
+    "slug": "mudslide-kills-at-least-21-in-peruvian-andes",
+    "kind": "news",
+    "category": "science",
+    "title": "Mudslide kills at least 21 in Peruvian Andes",
+    "description": "At least 21 people have died after a mudslide triggered by heavy El Niño rains buried homes under a three-storey torrent of mud and rocks in the Peruvian Andes.",
+    "quick": "A mudslide caused by excessive rain worsened by El Niño struck the Peruvian Andes, burying houses under a three-storey torrent of mud and rocks and killing at least 21 people, according to reports from the region.",
+    "points": [
+      "At least 21 people killed in Peruvian Andes mudslide.",
+      "Heavy rains intensified by El Niño triggered the landslide.",
+      "Houses buried under three-storey high mud and rock torrent.",
+      "Event occurred in the Peruvian Andes mountain region."
+    ],
+    "body": [
+      "A mudslide in the Peruvian Andes has killed at least 21 people. The disaster buried houses under a torrent of mud and rocks reaching three storeys high.",
+      "The landslide was caused by excessive rainfall that was exacerbated by the El Niño weather phenomenon. The heavy rains triggered the massive flow of mud and debris.",
+      "The event highlights the deadly impact of extreme weather patterns amplified by El Niño in vulnerable mountainous regions. Rescue and recovery efforts are likely underway in the affected communities."
+    ],
+    "faq": [
+      {
+        "q": "What caused the mudslide in the Peruvian Andes?",
+        "a": "Excessive rainfall intensified by the El Niño weather phenomenon triggered the mudslide."
+      },
+      {
+        "q": "How many people died in the Peruvian Andes mudslide?",
+        "a": "At least 21 people were killed."
+      },
+      {
+        "q": "What damage did the mudslide cause?",
+        "a": "Houses were buried under a three-storey high torrent of mud and rocks."
+      }
+    ],
+    "keywords": [
+      "mudslide",
+      "peruvian andes",
+      "el niño",
+      "landslide",
+      "extreme weather",
+      "fatalities"
+    ],
+    "date": "2026-12-19T05:32:40.107Z",
+    "updated": "2026-12-19T05:32:40.107Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "title": "At least 21 killed by mudslide in Peruvian Andes",
+      "published": "2026-12-18T17:01:26.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "e04efc9c0d",
+    "slug": "french-gm-fressinet-discusses-gukesh-sindarov-and-carlsens-successor",
+    "kind": "news",
+    "category": "sports",
+    "title": "French GM Fressinet discusses Gukesh, Sindarov and Carlsen's successor",
+    "description": "French Grandmaster Laurent Fressinet shares insights on Gukesh's resilience, new champion Sindarov, and potential successors to Magnus Carlsen.",
+    "quick": "French Grandmaster Laurent Fressinet, a former second to Magnus Carlsen, commented on Indian player Gukesh's fightback, praised new champion Sindarov, and discussed who might become the next Carlsen in a recent interview.",
+    "points": [
+      "Fressinet served as Carlsen's second for many years",
+      "He commented on Gukesh's resilience after setbacks",
+      "He discussed new champion Sindarov",
+      "He shared views on potential Carlsen successors"
+    ],
+    "body": [
+      "French Grandmaster Laurent Fressinet, who was a long-time second to Magnus Carlsen and reached a career-high ranking of World No. 27, gave an interview covering several current chess topics.",
+      "In the interview, Fressinet expressed hope that Gukesh's recent fightback will give him the strength to continue his chess career, discussed the new champion Sindarov, and offered his perspective on who might emerge as the next Carlsen."
+    ],
+    "faq": [
+      {
+        "q": "Who is Laurent Fressinet?",
+        "a": "A French Grandmaster, former World No. 27, and long-time second to Magnus Carlsen."
+      },
+      {
+        "q": "What did Fressinet say about Gukesh?",
+        "a": "He hopes Gukesh's fightback gives him the power to continue his chess career."
+      }
+    ],
+    "keywords": [
+      "laurent fressinet",
+      "gukesh",
+      "sindarov",
+      "magnus carlsen",
+      "chess"
+    ],
+    "date": "2026-12-19T05:31:40.107Z",
+    "updated": "2026-12-19T05:31:40.107Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/sport/laurent-fressinet-interview-sindarov-gukesh-magnus-carlsen/article71832769.ece",
+      "title": "Hope Gukesh’s fightback gives him the power to continue his chess: Laurent Fressinet",
+      "published": "2026-12-19T01:00:09.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "b6971b1db9",
+    "slug": "west-bengal-mine-explosion-34-of-42-bodies-recovered-rescue-ongoing",
+    "kind": "news",
+    "category": "india",
+    "title": "West Bengal mine explosion: 34 of 42 bodies recovered, rescue ongoing",
+    "description": "Rescue teams have recovered 34 bodies and reached areas where more workers may be trapped after a mine explosion in West Bengal.",
+    "quick": "A mine explosion in West Bengal has killed at least 42 workers. Rescue teams have recovered 34 bodies and located eight more inside the mine. Search operations continue for remaining trapped workers while efforts are underway to retrieve the bodies already found.",
+    "points": [
+      "34 of 42 bodies recovered from mine",
+      "Eight bodies located but not yet retrieved",
+      "Rescue teams reached areas with likely trapped workers",
+      "Search operations ongoing for remaining workers"
+    ],
+    "body": [
+      "A mine explosion in West Bengal has resulted in 42 worker fatalities. Rescue teams have so far recovered 34 bodies from the site.",
+      "Eight additional bodies have been located inside the mine but have not yet been retrieved. Rescue personnel have reached areas where more workers are believed to be trapped.",
+      "Search operations are continuing to locate any remaining trapped workers while recovery efforts for the located bodies are also underway."
+    ],
+    "faq": [
+      {
+        "q": "How many bodies have been recovered from the West Bengal mine explosion?",
+        "a": "34 bodies have been recovered out of 42 total fatalities."
+      },
+      {
+        "q": "Are there still workers trapped in the mine?",
+        "a": "Rescue teams have reached areas where more workers are likely trapped, and search operations are ongoing."
+      }
+    ],
+    "keywords": [
+      "west bengal",
+      "mine explosion",
+      "rescue operation",
+      "workers trapped",
+      "bodies recovered"
+    ],
+    "date": "2026-12-19T05:30:40.107Z",
+    "updated": "2026-12-19T05:30:40.107Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
+      "title": "West Bengal mine explosion LIVE: 34 of 42 bodies recovered; rescue teams reach areas where more workers likely trapped",
+      "published": "2026-12-19T05:29:19.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "a23ede57b5",
+    "slug": "ukraine-strikes-bridge-linking-russia-to-crimea-train-services-halted",
+    "kind": "news",
+    "category": "world",
+    "title": "Ukraine strikes bridge linking Russia to Crimea, train services halted",
+    "description": "Russia says Ukraine attacked a bridge to Crimea, suspending train services temporarily while damage remains unclear.",
+    "quick": "Russia reported that Ukraine struck a bridge connecting Russia to Crimea, prompting a temporary suspension of train services. The extent of damage to the bridge is not yet known, according to Russia's transport ministry.",
+    "points": [
+      "Ukraine attacked a bridge linking Russia to Crimea",
+      "Russia's transport ministry confirmed the strike",
+      "Train services were temporarily suspended",
+      "Damage assessment remains unclear"
+    ],
+    "body": [
+      "Russia said Ukraine carried out a strike on a bridge that connects Russian territory to the Crimean peninsula. The claim was made by Russian authorities on December 19.",
+      "The strike led to a temporary halt in train services across the bridge, according to Russia's transport ministry. Officials have not yet provided details on the severity of the damage or how long repairs might take."
+    ],
+    "faq": [
+      {
+        "q": "Which bridge was struck by Ukraine?",
+        "a": "A bridge connecting Russia to Crimea was struck, according to Russian authorities."
+      },
+      {
+        "q": "What was the immediate impact on transportation?",
+        "a": "Train services across the bridge were temporarily suspended, Russia's transport ministry said."
+      }
+    ],
+    "keywords": [
+      "ukraine",
+      "russia",
+      "crimea",
+      "bridge",
+      "strike",
+      "transport"
+    ],
+    "date": "2026-12-19T05:29:40.107Z",
+    "updated": "2026-12-19T05:29:40.107Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "published": "2026-12-19T05:13:33.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-study-2026-12-18",
     "slug": "study-briefing-18-december-2026",
     "kind": "briefing",

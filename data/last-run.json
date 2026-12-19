@@ -1,35 +1,42 @@
 {
-  "at": "2026-12-18T10:02:52.243Z",
-  "section": "study",
-  "sectionName": "Study News",
-  "time": "9:00 AM IST",
-  "added": 3,
-  "sectionUrl": "https://news.thunderstudy.online/study/",
-  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-18-december-2026/",
+  "at": "2026-12-19T05:37:54.957Z",
+  "section": "news",
+  "sectionName": "News",
+  "time": "6:00 AM IST",
+  "added": 4,
+  "sectionUrl": "https://news.thunderstudy.online/",
+  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-19-december-2026/",
   "items": [
     {
-      "title": "IBPS: Result Status of Online Preliminary Examination for CRP-CSA-XVI",
-      "url": "https://news.thunderstudy.online/study/ibps-result-status-of-online-preliminary-examination-for-crp-csa-xvi/",
-      "category": "Banking",
-      "official": true
+      "title": "Mudslide kills at least 21 in Peruvian Andes",
+      "url": "https://news.thunderstudy.online/news/mudslide-kills-at-least-21-in-peruvian-andes/",
+      "category": "Science",
+      "official": false
     },
     {
-      "title": "IBPS: Renewal of Redhat Enterprise Linux Licenses",
-      "url": "https://news.thunderstudy.online/study/ibps-renewal-of-redhat-enterprise-linux-licenses/",
-      "category": "Banking",
-      "official": true
+      "title": "French GM Fressinet discusses Gukesh, Sindarov and Carlsen's successor",
+      "url": "https://news.thunderstudy.online/news/french-gm-fressinet-discusses-gukesh-sindarov-and-carlsens-successor/",
+      "category": "Sports",
+      "official": false
     },
     {
-      "title": "IBPS: CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration…",
-      "url": "https://news.thunderstudy.online/study/ibps-crnssbl-recruitment-of-junior-officers-clerical-grade-registration/",
-      "category": "Banking",
-      "official": true
+      "title": "West Bengal mine explosion: 34 of 42 bodies recovered, rescue ongoing",
+      "url": "https://news.thunderstudy.online/news/west-bengal-mine-explosion-34-of-42-bodies-recovered-rescue-ongoing/",
+      "category": "India",
+      "official": false
+    },
+    {
+      "title": "Ukraine strikes bridge linking Russia to Crimea, train services halted",
+      "url": "https://news.thunderstudy.online/news/ukraine-strikes-bridge-linking-russia-to-crimea-train-services-halted/",
+      "category": "World",
+      "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/ibps-result-status-of-online-preliminary-examination-for-crp-csa-xvi/",
-    "https://news.thunderstudy.online/study/ibps-renewal-of-redhat-enterprise-linux-licenses/",
-    "https://news.thunderstudy.online/study/ibps-crnssbl-recruitment-of-junior-officers-clerical-grade-registration/",
+    "https://news.thunderstudy.online/news/mudslide-kills-at-least-21-in-peruvian-andes/",
+    "https://news.thunderstudy.online/news/french-gm-fressinet-discusses-gukesh-sindarov-and-carlsens-successor/",
+    "https://news.thunderstudy.online/news/west-bengal-mine-explosion-34-of-42-bodies-recovered-rescue-ongoing/",
+    "https://news.thunderstudy.online/news/ukraine-strikes-bridge-linking-russia-to-crimea-train-services-halted/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",

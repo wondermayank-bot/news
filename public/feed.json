@@ -9,6 +9,101 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/news/daily-briefing-19-december-2026/",
+      "url": "https://news.thunderstudy.online/news/daily-briefing-19-december-2026/",
+      "title": "Daily Briefing: 4 stories to know on 19 December 2026",
+      "summary": "Your 19 December 2026 news briefing: Mudslide kills at least 21 in Peruvian Andes; French GM Fressinet discusses Gukesh, Sindarov and Carlsen's successor…",
+      "content_text": "Top stories on 19 December 2026: Mudslide kills at least 21 in Peruvian Andes; French GM Fressinet discusses Gukesh, Sindarov and Carlsen's successor; West Bengal mine explosion: 34 of 42 bodies recovered, rescue ongoing; Ukraine strikes bridge linking Russia to Crimea, train services halted.\n- Mudslide kills at least 21 in Peruvian Andes\n- French GM Fressinet discusses Gukesh, Sindarov and Carlsen's successor\n- West Bengal mine explosion: 34 of 42 bodies recovered, rescue ongoing\n- Ukraine strikes bridge linking Russia to Crimea, train services halted",
+      "date_published": "2026-12-19T05:32:41.107Z",
+      "date_modified": "2026-12-19T05:32:41.107Z",
+      "tags": [
+        "Daily Briefing",
+        "daily news briefing",
+        "today headlines",
+        "india news today",
+        "top stories"
+      ],
+      "image": "https://news.thunderstudy.online/og/daily-briefing-19-december-2026.png"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/mudslide-kills-at-least-21-in-peruvian-andes/",
+      "url": "https://news.thunderstudy.online/news/mudslide-kills-at-least-21-in-peruvian-andes/",
+      "title": "Mudslide kills at least 21 in Peruvian Andes",
+      "summary": "At least 21 people have died after a mudslide triggered by heavy El Niño rains buried homes under a three-storey torrent of mud and rocks in the Peruvian Andes.",
+      "content_text": "A mudslide caused by excessive rain worsened by El Niño struck the Peruvian Andes, burying houses under a three-storey torrent of mud and rocks and killing at least 21 people, according to reports from the region.\n- At least 21 people killed in Peruvian Andes mudslide.\n- Heavy rains intensified by El Niño triggered the landslide.\n- Houses buried under three-storey high mud and rock torrent.\n- Event occurred in the Peruvian Andes mountain region.",
+      "date_published": "2026-12-19T05:32:40.107Z",
+      "date_modified": "2026-12-19T05:32:40.107Z",
+      "tags": [
+        "Science",
+        "mudslide",
+        "peruvian andes",
+        "el niño",
+        "landslide",
+        "extreme weather",
+        "fatalities"
+      ],
+      "image": "https://news.thunderstudy.online/og/mudslide-kills-at-least-21-in-peruvian-andes.png",
+      "external_url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/french-gm-fressinet-discusses-gukesh-sindarov-and-carlsens-successor/",
+      "url": "https://news.thunderstudy.online/news/french-gm-fressinet-discusses-gukesh-sindarov-and-carlsens-successor/",
+      "title": "French GM Fressinet discusses Gukesh, Sindarov and Carlsen's successor",
+      "summary": "French Grandmaster Laurent Fressinet shares insights on Gukesh's resilience, new champion Sindarov, and potential successors to Magnus Carlsen.",
+      "content_text": "French Grandmaster Laurent Fressinet, a former second to Magnus Carlsen, commented on Indian player Gukesh's fightback, praised new champion Sindarov, and discussed who might become the next Carlsen in a recent interview.\n- Fressinet served as Carlsen's second for many years\n- He commented on Gukesh's resilience after setbacks\n- He discussed new champion Sindarov\n- He shared views on potential Carlsen successors",
+      "date_published": "2026-12-19T05:31:40.107Z",
+      "date_modified": "2026-12-19T05:31:40.107Z",
+      "tags": [
+        "Sports",
+        "laurent fressinet",
+        "gukesh",
+        "sindarov",
+        "magnus carlsen",
+        "chess"
+      ],
+      "image": "https://news.thunderstudy.online/og/french-gm-fressinet-discusses-gukesh-sindarov-and-carlsens-successor.png",
+      "external_url": "https://www.thehindu.com/sport/laurent-fressinet-interview-sindarov-gukesh-magnus-carlsen/article71832769.ece"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/west-bengal-mine-explosion-34-of-42-bodies-recovered-rescue-ongoing/",
+      "url": "https://news.thunderstudy.online/news/west-bengal-mine-explosion-34-of-42-bodies-recovered-rescue-ongoing/",
+      "title": "West Bengal mine explosion: 34 of 42 bodies recovered, rescue ongoing",
+      "summary": "Rescue teams have recovered 34 bodies and reached areas where more workers may be trapped after a mine explosion in West Bengal.",
+      "content_text": "A mine explosion in West Bengal has killed at least 42 workers. Rescue teams have recovered 34 bodies and located eight more inside the mine. Search operations continue for remaining trapped workers while efforts are underway to retrieve the bodies already found.\n- 34 of 42 bodies recovered from mine\n- Eight bodies located but not yet retrieved\n- Rescue teams reached areas with likely trapped workers\n- Search operations ongoing for remaining workers",
+      "date_published": "2026-12-19T05:30:40.107Z",
+      "date_modified": "2026-12-19T05:30:40.107Z",
+      "tags": [
+        "India",
+        "west bengal",
+        "mine explosion",
+        "rescue operation",
+        "workers trapped",
+        "bodies recovered"
+      ],
+      "image": "https://news.thunderstudy.online/og/west-bengal-mine-explosion-34-of-42-bodies-recovered-rescue-ongoing.png",
+      "external_url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/ukraine-strikes-bridge-linking-russia-to-crimea-train-services-halted/",
+      "url": "https://news.thunderstudy.online/news/ukraine-strikes-bridge-linking-russia-to-crimea-train-services-halted/",
+      "title": "Ukraine strikes bridge linking Russia to Crimea, train services halted",
+      "summary": "Russia says Ukraine attacked a bridge to Crimea, suspending train services temporarily while damage remains unclear.",
+      "content_text": "Russia reported that Ukraine struck a bridge connecting Russia to Crimea, prompting a temporary suspension of train services. The extent of damage to the bridge is not yet known, according to Russia's transport ministry.\n- Ukraine attacked a bridge linking Russia to Crimea\n- Russia's transport ministry confirmed the strike\n- Train services were temporarily suspended\n- Damage assessment remains unclear",
+      "date_published": "2026-12-19T05:29:40.107Z",
+      "date_modified": "2026-12-19T05:29:40.107Z",
+      "tags": [
+        "World",
+        "ukraine",
+        "russia",
+        "crimea",
+        "bridge",
+        "strike",
+        "transport"
+      ],
+      "image": "https://news.thunderstudy.online/og/ukraine-strikes-bridge-linking-russia-to-crimea-train-services-halted.png",
+      "external_url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "id": "https://news.thunderstudy.online/study/study-briefing-18-december-2026/",
       "url": "https://news.thunderstudy.online/study/study-briefing-18-december-2026/",
       "title": "Study Briefing: 3 exam and job updates for 18 December 2026",
@@ -660,98 +755,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/cbse-may-reschedule-class-10-science-exam-in-kerala-due-to-festival.png",
       "external_url": "https://www.timesnownews.com/education/cbse-class-10-science-exam-on-february-22-may-be-rescheduled-in-keralam-heres-why-article-156655328"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/upsc-epfo-2026-admit-card-released-for-december-20-exam/",
-      "url": "https://news.thunderstudy.online/study/upsc-epfo-2026-admit-card-released-for-december-20-exam/",
-      "title": "UPSC EPFO 2026 admit card released for December 20 exam",
-      "summary": "The UPSC EPFO 2026 admit card for the written test is now available for download at upsc.gov.in. The pen-and-paper exam is set for December 20, 2026, from…",
-      "content_text": "The Union Public Service Commission has released the admit card for the EPFO 2026 written test. Candidates can download it from the official website upsc.gov.in. The pen-and-paper examination is scheduled for December 20, 2026, from 11:30 am to 1:30 pm.\n- Admit card for UPSC EPFO 2026 written test released online.\n- Download available at upsc.gov.in.\n- Exam date: December 20, 2026.\n- Exam time: 11:30 am to 1:30 pm.\n- Pen-and-paper mode.",
-      "date_published": "2026-12-12T04:50:51.680Z",
-      "date_modified": "2026-12-12T04:50:51.680Z",
-      "tags": [
-        "More Exams",
-        "upsc epfo",
-        "admit card 2026",
-        "written test",
-        "december 20 2026",
-        "upsc.gov.in"
-      ],
-      "image": "https://news.thunderstudy.online/og/upsc-epfo-2026-admit-card-released-for-december-20-exam.png",
-      "external_url": "https://www.hindustantimes.com/education/competitive-exams/upsc-epfo-admit-card-2026-for-written-test-out-at-upsc-gov-in-download-link-here-101796980875543.html"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/study-briefing-11-december-2026/",
-      "url": "https://news.thunderstudy.online/study/study-briefing-11-december-2026/",
-      "title": "Study Briefing: 2 exam and job updates for 11 December 2026",
-      "summary": "Your 11 December 2026 study briefing: CBSE releases CTET December 2026 admit card for Dec 12-13 exams; IIT Kharagpur partners BSNL for private 5G smart…",
-      "content_text": "Exam and job updates on 11 December 2026: CBSE releases CTET December 2026 admit card for Dec 12-13 exams; IIT Kharagpur partners BSNL for private 5G smart campus.\n- CBSE releases CTET December 2026 admit card for Dec 12-13 exams\n- IIT Kharagpur partners BSNL for private 5G smart campus",
-      "date_published": "2026-12-11T05:05:12.982Z",
-      "date_modified": "2026-12-11T05:05:12.982Z",
-      "tags": [
-        "Study Briefing",
-        "study news",
-        "exam updates today",
-        "govt exam notices",
-        "study briefing"
-      ],
-      "image": "https://news.thunderstudy.online/og/study-briefing-11-december-2026.png"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/cbse-releases-ctet-december-2026-admit-card-for-dec-12-13-exams/",
-      "url": "https://news.thunderstudy.online/study/cbse-releases-ctet-december-2026-admit-card-for-dec-12-13-exams/",
-      "title": "CBSE releases CTET December 2026 admit card for Dec 12-13 exams",
-      "summary": "CBSE has released admit cards for the Central Teacher Eligibility Test (CTET) December 2026 session, scheduled for December 12-13. Candidates can download…",
-      "content_text": "The Central Board of Secondary Education has released admit cards for the CTET December 2026 examination. The test is scheduled for December 12 and 13, 2026. Candidates can download their hall tickets from the official website ctet.nic.in.\n- CTET December 2026 admit cards released on December 10, 2026\n- Examination scheduled for December 12 and 13, 2026\n- Hall tickets available for download at ctet.nic.in\n- Central Board of Secondary Education conducts the test",
-      "date_published": "2026-12-11T05:04:11.982Z",
-      "date_modified": "2026-12-11T05:04:11.982Z",
-      "tags": [
-        "CBSE",
-        "cbse ctet",
-        "ctet admit card",
-        "ctet december 2026",
-        "teacher eligibility test",
-        "ctet.nic.in"
-      ],
-      "image": "https://news.thunderstudy.online/og/cbse-releases-ctet-december-2026-admit-card-for-dec-12-13-exams.png",
-      "external_url": "https://www.indiatvnews.com/education/news/cbse-ctet-december-admit-card-2026-out-at-ctet-nic-in-check-exam-dates-paper-pattern-guidelines-2026-12-10-1061532"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/iit-kharagpur-partners-bsnl-for-private-5g-smart-campus/",
-      "url": "https://news.thunderstudy.online/study/iit-kharagpur-partners-bsnl-for-private-5g-smart-campus/",
-      "title": "IIT Kharagpur partners BSNL for private 5G smart campus",
-      "summary": "IIT Kharagpur and BSNL collaborate to build a private 5G-enabled smart campus with expanded optical fiber and CCTV surveillance for better digital connectivity.",
-      "content_text": "IIT Kharagpur and BSNL have agreed to jointly develop a private 5G-enabled smart campus. The project includes expanding the optical fiber cable backbone and deploying an integrated CCTV surveillance network to strengthen digital connectivity across the institute.\n- IIT Kharagpur and BSNL partner for private 5G smart campus\n- Project includes optical fiber backbone expansion\n- Integrated CCTV surveillance network to be deployed\n- Aim is to bolster digital connectivity",
-      "date_published": "2026-12-11T05:03:11.982Z",
-      "date_modified": "2026-12-11T05:03:11.982Z",
-      "tags": [
-        "JEE",
-        "iit kharagpur",
-        "bsnl",
-        "private 5g",
-        "smart campus",
-        "optical fiber",
-        "cctv surveillance"
-      ],
-      "image": "https://news.thunderstudy.online/og/iit-kharagpur-partners-bsnl-for-private-5g-smart-campus.png",
-      "external_url": "https://www.hindustantimes.com/education/news/iit-kharagpur-bsnl-join-hands-to-build-private-5g-enabled-smart-campus-101796961424250.html"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/daily-briefing-11-december-2026/",
-      "url": "https://news.thunderstudy.online/news/daily-briefing-11-december-2026/",
-      "title": "Daily Briefing: 2 stories to know on 11 December 2026",
-      "summary": "Your 11 December 2026 news briefing: Nvidia to retain ownership of AI systems sold to foreign cloud firms; Uzbek Sindarov, 21, crowned 19th World Chess…",
-      "content_text": "Top stories on 11 December 2026: Nvidia to retain ownership of AI systems sold to foreign cloud firms; Uzbek Sindarov, 21, crowned 19th World Chess Champion.\n- Nvidia to retain ownership of AI systems sold to foreign cloud firms\n- Uzbek Sindarov, 21, crowned 19th World Chess Champion",
-      "date_published": "2026-12-11T02:12:14.844Z",
-      "date_modified": "2026-12-11T02:12:14.844Z",
-      "tags": [
-        "Daily Briefing",
-        "daily news briefing",
-        "today headlines",
-        "india news today",
-        "top stories"
-      ],
-      "image": "https://news.thunderstudy.online/og/daily-briefing-11-december-2026.png"
     }
   ]
 }
