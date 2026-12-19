@@ -9,6 +9,24 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/study/ibps-nsel-direct-recruitment-of-various-posts-registration-from-09-dec/",
+      "url": "https://news.thunderstudy.online/study/ibps-nsel-direct-recruitment-of-various-posts-registration-from-09-dec/",
+      "title": "IBPS: NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
+      "summary": "IBPS has published a new notice: NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026. Check the official notice for dates, eligibility…",
+      "content_text": "IBPS has posted a new official notice titled \"NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026\". This page links to the official source so you can read the full details.\n- Issued by: IBPS\n- Notice title: NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026\n- Always confirm dates, eligibility and fees on the official website.",
+      "date_published": "2026-12-19T09:29:47.332Z",
+      "date_modified": "2026-12-19T09:29:47.332Z",
+      "tags": [
+        "Banking",
+        "banking",
+        "ibps",
+        "official notice",
+        "exam update"
+      ],
+      "image": "https://news.thunderstudy.online/og/ibps-nsel-direct-recruitment-of-various-posts-registration-from-09-dec.png",
+      "external_url": "https://ibpsreg.ibps.in/nseclnove26/"
+    },
+    {
       "id": "https://news.thunderstudy.online/news/daily-briefing-19-december-2026/",
       "url": "https://news.thunderstudy.online/news/daily-briefing-19-december-2026/",
       "title": "Daily Briefing: 4 stories to know on 19 December 2026",
@@ -735,26 +753,6 @@
         "study briefing"
       ],
       "image": "https://news.thunderstudy.online/og/study-briefing-12-december-2026.png"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/cbse-may-reschedule-class-10-science-exam-in-kerala-due-to-festival/",
-      "url": "https://news.thunderstudy.online/study/cbse-may-reschedule-class-10-science-exam-in-kerala-due-to-festival/",
-      "title": "CBSE may reschedule Class 10 Science exam in Kerala due to festival clash",
-      "summary": "CBSE considering date change for Class 10 Science paper on February 22 in Kerala as it conflicts with Attukal Pongala festival.",
-      "content_text": "CBSE is reportedly considering rescheduling the Class 10 Science board exam scheduled for February 22 in Kerala because the date clashes with the Attukal Pongala festival. The board may revise the timetable for this single paper.\n- CBSE Class 10 Science exam set for February 22\n- Exam date conflicts with Attukal Pongala festival in Kerala\n- CBSE considering rescheduling only this paper\n- Change would apply only to Kerala students",
-      "date_published": "2026-12-12T04:53:51.680Z",
-      "date_modified": "2026-12-12T04:53:51.680Z",
-      "tags": [
-        "CBSE",
-        "cbse class 10",
-        "science exam",
-        "kerala",
-        "attukal pongala",
-        "exam reschedule",
-        "board exams"
-      ],
-      "image": "https://news.thunderstudy.online/og/cbse-may-reschedule-class-10-science-exam-in-kerala-due-to-festival.png",
-      "external_url": "https://www.timesnownews.com/education/cbse-class-10-science-exam-on-february-22-may-be-rescheduled-in-keralam-heres-why-article-156655328"
     }
   ]
 }

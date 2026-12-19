@@ -1,42 +1,21 @@
 {
-  "at": "2026-12-19T05:37:54.957Z",
-  "section": "news",
-  "sectionName": "News",
-  "time": "6:00 AM IST",
-  "added": 4,
-  "sectionUrl": "https://news.thunderstudy.online/",
-  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-19-december-2026/",
+  "at": "2026-12-19T09:35:44.462Z",
+  "section": "study",
+  "sectionName": "Study News",
+  "time": "9:00 AM IST",
+  "added": 1,
+  "sectionUrl": "https://news.thunderstudy.online/study/",
+  "briefingUrl": null,
   "items": [
     {
-      "title": "Mudslide kills at least 21 in Peruvian Andes",
-      "url": "https://news.thunderstudy.online/news/mudslide-kills-at-least-21-in-peruvian-andes/",
-      "category": "Science",
-      "official": false
-    },
-    {
-      "title": "French GM Fressinet discusses Gukesh, Sindarov and Carlsen's successor",
-      "url": "https://news.thunderstudy.online/news/french-gm-fressinet-discusses-gukesh-sindarov-and-carlsens-successor/",
-      "category": "Sports",
-      "official": false
-    },
-    {
-      "title": "West Bengal mine explosion: 34 of 42 bodies recovered, rescue ongoing",
-      "url": "https://news.thunderstudy.online/news/west-bengal-mine-explosion-34-of-42-bodies-recovered-rescue-ongoing/",
-      "category": "India",
-      "official": false
-    },
-    {
-      "title": "Ukraine strikes bridge linking Russia to Crimea, train services halted",
-      "url": "https://news.thunderstudy.online/news/ukraine-strikes-bridge-linking-russia-to-crimea-train-services-halted/",
-      "category": "World",
-      "official": false
+      "title": "IBPS: NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
+      "url": "https://news.thunderstudy.online/study/ibps-nsel-direct-recruitment-of-various-posts-registration-from-09-dec/",
+      "category": "Banking",
+      "official": true
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/news/mudslide-kills-at-least-21-in-peruvian-andes/",
-    "https://news.thunderstudy.online/news/french-gm-fressinet-discusses-gukesh-sindarov-and-carlsens-successor/",
-    "https://news.thunderstudy.online/news/west-bengal-mine-explosion-34-of-42-bodies-recovered-rescue-ongoing/",
-    "https://news.thunderstudy.online/news/ukraine-strikes-bridge-linking-russia-to-crimea-train-services-halted/",
+    "https://news.thunderstudy.online/study/ibps-nsel-direct-recruitment-of-various-posts-registration-from-09-dec/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",
