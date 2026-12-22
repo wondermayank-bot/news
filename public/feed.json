@@ -9,6 +9,79 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/study/study-briefing-22-december-2026/",
+      "url": "https://news.thunderstudy.online/study/study-briefing-22-december-2026/",
+      "title": "Study Briefing: 3 exam and job updates for 22 December 2026",
+      "summary": "Your 22 December 2026 study briefing: IBPS: Online Exam Call Letter for Direct Recruitment of Server…; IIT Mandi opens MBA in Data Science and AI…",
+      "content_text": "Exam and job updates on 22 December 2026: IBPS: Online Exam Call Letter for Direct Recruitment of Server…; IIT Mandi opens MBA in Data Science and AI admissions; RBI Issues Final Directions on Control Functions.\n- IBPS: Online Exam Call Letter for Direct Recruitment of Server…\n- IIT Mandi opens MBA in Data Science and AI admissions\n- RBI Issues Final Directions on Control Functions",
+      "date_published": "2026-12-22T10:34:25.003Z",
+      "date_modified": "2026-12-22T10:34:25.003Z",
+      "tags": [
+        "Study Briefing",
+        "study news",
+        "exam updates today",
+        "govt exam notices",
+        "study briefing"
+      ],
+      "image": "https://news.thunderstudy.online/og/study-briefing-22-december-2026.png"
+    },
+    {
+      "id": "https://news.thunderstudy.online/study/ibps-online-exam-call-letter-for-direct-recruitment-of-server/",
+      "url": "https://news.thunderstudy.online/study/ibps-online-exam-call-letter-for-direct-recruitment-of-server/",
+      "title": "IBPS: Online Exam Call Letter for Direct Recruitment of Server…",
+      "summary": "IBPS has published a new notice: Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis.…",
+      "content_text": "IBPS has posted a new official notice titled \"Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis\". This page links to the official source so you can read the full details.\n- Issued by: IBPS\n- Notice title: Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis\n- Always confirm dates, eligibility and fees on the official website.",
+      "date_published": "2026-12-22T10:34:24.003Z",
+      "date_modified": "2026-12-22T10:34:24.003Z",
+      "tags": [
+        "Banking",
+        "banking",
+        "ibps",
+        "official notice",
+        "exam update"
+      ],
+      "image": "https://news.thunderstudy.online/og/ibps-online-exam-call-letter-for-direct-recruitment-of-server.png",
+      "external_url": "https://www.ibps.in/index.php/careers/"
+    },
+    {
+      "id": "https://news.thunderstudy.online/study/iit-mandi-opens-mba-in-data-science-and-ai-admissions/",
+      "url": "https://news.thunderstudy.online/study/iit-mandi-opens-mba-in-data-science-and-ai-admissions/",
+      "title": "IIT Mandi opens MBA in Data Science and AI admissions",
+      "summary": "IIT Mandi has started admissions for its interdisciplinary MBA program combining management with AI, machine learning, and NLP; applications close January 25.",
+      "content_text": "IIT Mandi has begun accepting applications for its new MBA in Data Science and Artificial Intelligence program. The interdisciplinary curriculum merges management education with AI, machine learning, deep learning, and natural language processing. The deadline to apply is January 25.\n- IIT Mandi launches MBA in Data Science and AI.\n- Program blends management with AI, ML, deep learning, NLP.\n- Applications open; deadline is January 25.\n- Admissions began December 22, 2026.",
+      "date_published": "2026-12-22T10:32:24.003Z",
+      "date_modified": "2026-12-22T10:32:24.003Z",
+      "tags": [
+        "JEE",
+        "iit mandi",
+        "mba data science",
+        "artificial intelligence",
+        "admissions",
+        "january 25 deadline"
+      ],
+      "image": "https://news.thunderstudy.online/og/iit-mandi-opens-mba-in-data-science-and-ai-admissions.png",
+      "external_url": "https://www.hindustantimes.com/education/admissions/iit-mandi-begins-admission-for-mba-in-data-science-and-artificial-intelligence-program-apply-till-january-25-101797926619062.html"
+    },
+    {
+      "id": "https://news.thunderstudy.online/study/rbi-issues-final-directions-on-control-functions/",
+      "url": "https://news.thunderstudy.online/study/rbi-issues-final-directions-on-control-functions/",
+      "title": "RBI Issues Final Directions on Control Functions",
+      "summary": "The Reserve Bank of India has released final amendment directions to consolidate control functions for various regulated financial entities.",
+      "content_text": "The Reserve Bank of India (RBI) has issued final amendment directions to harmonise and consolidate instructions on control functions. These rules apply to a wide range of regulated entities, including various types of banks, non-banking financial companies, and credit information companies, following a period of public and…\n- RBI released final directions on December 22, 2026.\n- The rules consolidate instructions regarding control functions.\n- Directions apply to multiple regulated financial entities.\n- Final versions incorporate feedback from stakeholders and the public.",
+      "date_published": "2026-12-22T10:29:24.003Z",
+      "date_modified": "2026-12-22T10:29:24.003Z",
+      "tags": [
+        "Banking",
+        "rbi",
+        "control functions",
+        "banking regulations",
+        "financial entities",
+        "governance"
+      ],
+      "image": "https://news.thunderstudy.online/og/rbi-issues-final-directions-on-control-functions.png",
+      "external_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236"
+    },
+    {
       "id": "https://news.thunderstudy.online/study/ibps-online-main-exam-call-letter-for-crp-csa-xvi/",
       "url": "https://news.thunderstudy.online/study/ibps-online-main-exam-call-letter-for-crp-csa-xvi/",
       "title": "IBPS: Online Main Exam Call Letter for CRP-CSA-XVI",
@@ -680,80 +753,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/sbi-careers-apply-online-10-12-2026-to-31-12-2026-new.png",
       "external_url": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-33/apply"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/sbi-careers-apply-online-10-12-2026-to-31-12-2026-new-2/",
-      "url": "https://news.thunderstudy.online/study/sbi-careers-apply-online-10-12-2026-to-31-12-2026-new-2/",
-      "title": "SBI Careers: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)",
-      "summary": "SBI Careers has published a new notice: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW). Check the official notice for dates, eligibility and how to apply.",
-      "content_text": "SBI Careers has posted a new official notice titled \"APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)\". This page links to the official source so you can read the full details.\n- Issued by: SBI Careers\n- Notice title: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)\n- Always confirm dates, eligibility and fees on the official website.",
-      "date_published": "2026-12-13T05:31:55.978Z",
-      "date_modified": "2026-12-13T05:31:55.978Z",
-      "tags": [
-        "Banking",
-        "banking",
-        "sbi careers",
-        "official notice",
-        "exam update"
-      ],
-      "image": "https://news.thunderstudy.online/og/sbi-careers-apply-online-10-12-2026-to-31-12-2026-new-2.png",
-      "external_url": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-35/apply"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/sbi-careers-interview-schedule/",
-      "url": "https://news.thunderstudy.online/study/sbi-careers-interview-schedule/",
-      "title": "SBI Careers: INTERVIEW SCHEDULE",
-      "summary": "SBI Careers has published a new notice: INTERVIEW SCHEDULE. Check the official notice for dates, eligibility and how to apply.",
-      "content_text": "SBI Careers has posted a new official notice titled \"INTERVIEW SCHEDULE\". This page links to the official source so you can read the full details.\n- Issued by: SBI Careers\n- Notice title: INTERVIEW SCHEDULE\n- Always confirm dates, eligibility and fees on the official website.",
-      "date_published": "2026-12-13T05:30:55.978Z",
-      "date_modified": "2026-12-13T05:30:55.978Z",
-      "tags": [
-        "Banking",
-        "banking",
-        "sbi careers",
-        "official notice",
-        "exam update"
-      ],
-      "image": "https://news.thunderstudy.online/og/sbi-careers-interview-schedule.png",
-      "external_url": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_26_INT_SCH.pdf/6b4b02bd-d4ca-5285-d82f-d50ed4e489ca?t=1796366353811"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/indian-student-reflects-on-adapting-to-study-in-australia/",
-      "url": "https://news.thunderstudy.online/study/indian-student-reflects-on-adapting-to-study-in-australia/",
-      "title": "Indian student reflects on adapting to study in Australia",
-      "summary": "Havish Annamaraju shares his experience studying at University of New South Wales in Sydney, focusing on cultural adaptation.",
-      "content_text": "Indian student Havish Annamaraju wrote about his experience studying at the University of New South Wales in Sydney, reflecting on how he adapted to life in a foreign country while maintaining his identity.\n- Student from India studied at UNSW Sydney\n- Wrote about adapting to foreign country\n- Focused on not losing himself culturally\n- Published in The Hindu on December 12, 2026",
-      "date_published": "2026-12-13T05:28:55.978Z",
-      "date_modified": "2026-12-13T05:28:55.978Z",
-      "tags": [
-        "More Exams",
-        "indian student",
-        "unsw sydney",
-        "study abroad",
-        "cultural adaptation",
-        "australia education"
-      ],
-      "image": "https://news.thunderstudy.online/og/indian-student-reflects-on-adapting-to-study-in-australia.png",
-      "external_url": "https://www.thehindu.com/education/havish-annamaraju-on-his-experiences-of-studying-in-the-university-of-new-south-wales-sydney-australia/article71788718.ece"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/anthropics-first-investor-warns-ai-safety-lagging-behind-development/",
-      "url": "https://news.thunderstudy.online/news/anthropics-first-investor-warns-ai-safety-lagging-behind-development/",
-      "title": "Anthropic's first investor warns AI safety lagging behind development",
-      "summary": "Jaan Tallinn urges pause on training advanced AI models until safety research catches up with market-driven capabilities.",
-      "content_text": "Anthropic's first major investor Jaan Tallinn warns that AI companies are prioritizing market pressure over safety research. He calls for pausing training of more capable models until researchers better understand the risks, describing the current approach as Russian roulette.\n- Jaan Tallinn is Anthropic's first major investor\n- He says market pressure outruns AI safety research\n- Tallinn calls for pause on training advanced models\n- He compares current AI development to Russian roulette\n- Wants safety research to catch up with capabilities",
-      "date_published": "2026-12-13T02:09:45.488Z",
-      "date_modified": "2026-12-13T02:09:45.488Z",
-      "tags": [
-        "Business",
-        "ai safety",
-        "anthropic",
-        "jaan tallinn",
-        "ai regulation",
-        "ai pause"
-      ],
-      "image": "https://news.thunderstudy.online/og/anthropics-first-investor-warns-ai-safety-lagging-behind-development.png",
-      "external_url": "https://www.livemint.com/companies/people/too-late-to-balance-things-anthropic-s-first-investor-warns-of-ai-safety-risks-calls-it-russian-roulette-11797124818158.html"
     }
   ]
 }

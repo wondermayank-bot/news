@@ -1,5 +1,206 @@
 [
   {
+    "id": "briefing-study-2026-12-22",
+    "slug": "study-briefing-22-december-2026",
+    "kind": "briefing",
+    "category": "study-briefing",
+    "title": "Study Briefing: 3 exam and job updates for 22 December 2026",
+    "description": "Your 22 December 2026 study briefing: IBPS: Online Exam Call Letter for Direct Recruitment of Server…; IIT Mandi opens MBA in Data Science and AI…",
+    "quick": "Exam and job updates on 22 December 2026: IBPS: Online Exam Call Letter for Direct Recruitment of Server…; IIT Mandi opens MBA in Data Science and AI admissions; RBI Issues Final Directions on Control Functions.",
+    "points": [
+      "IBPS: Online Exam Call Letter for Direct Recruitment of Server…",
+      "IIT Mandi opens MBA in Data Science and AI admissions",
+      "RBI Issues Final Directions on Control Functions"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "ibps-online-exam-call-letter-for-direct-recruitment-of-server",
+        "title": "IBPS: Online Exam Call Letter for Direct Recruitment of Server…",
+        "description": "IBPS has published a new notice: Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis.…",
+        "category": "banking"
+      },
+      {
+        "slug": "iit-mandi-opens-mba-in-data-science-and-ai-admissions",
+        "title": "IIT Mandi opens MBA in Data Science and AI admissions",
+        "description": "IIT Mandi has started admissions for its interdisciplinary MBA program combining management with AI, machine learning, and NLP; applications close January 25.",
+        "category": "jee"
+      },
+      {
+        "slug": "rbi-issues-final-directions-on-control-functions",
+        "title": "RBI Issues Final Directions on Control Functions",
+        "description": "The Reserve Bank of India has released final amendment directions to consolidate control functions for various regulated financial entities.",
+        "category": "banking"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top exam and job updates on 22 December 2026?",
+        "a": "The top exam and job updates on 22 December 2026 are: IBPS: Online Exam Call Letter for Direct Recruitment of Server…; IIT Mandi opens MBA in Data Science and AI admissions; RBI Issues Final Directions on Control Functions."
+      },
+      {
+        "q": "When is the study briefing published?",
+        "a": "The ThunderStudy News study briefing is published every morning at 9:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "study news",
+      "exam updates today",
+      "govt exam notices",
+      "study briefing"
+    ],
+    "date": "2026-12-22T10:34:25.003Z",
+    "updated": "2026-12-22T10:34:25.003Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "385a9f7227",
+    "slug": "ibps-online-exam-call-letter-for-direct-recruitment-of-server",
+    "kind": "notice",
+    "category": "banking",
+    "title": "IBPS: Online Exam Call Letter for Direct Recruitment of Server…",
+    "description": "IBPS has published a new notice: Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis.…",
+    "quick": "IBPS has posted a new official notice titled \"Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis\". This page links to the official source so you can read the full details.",
+    "points": [
+      "Issued by: IBPS",
+      "Notice title: Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis",
+      "Always confirm dates, eligibility and fees on the official website."
+    ],
+    "body": [
+      "IBPS has published a new update on its official website: \"Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis\".",
+      "Candidates should open the official notice for complete details such as dates, eligibility and the application process. Exam and recruitment details can change, so check the official website regularly."
+    ],
+    "faq": [
+      {
+        "q": "Where can I read the official IBPS notice?",
+        "a": "Use the official source link on this page to open the notice on the IBPS website."
+      },
+      {
+        "q": "Who should check this IBPS notice?",
+        "a": "Students and candidates following IBPS exams or recruitment should read the notice, because it may affect dates, applications or results."
+      }
+    ],
+    "keywords": [
+      "banking",
+      "ibps",
+      "official notice",
+      "exam update"
+    ],
+    "date": "2026-12-22T10:34:24.003Z",
+    "updated": "2026-12-22T10:34:24.003Z",
+    "readMins": 1,
+    "model": "official-notice",
+    "source": {
+      "name": "IBPS",
+      "url": "https://www.ibps.in/index.php/careers/",
+      "title": "Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis",
+      "published": null,
+      "official": true
+    }
+  },
+  {
+    "id": "11f2894af4",
+    "slug": "iit-mandi-opens-mba-in-data-science-and-ai-admissions",
+    "kind": "news",
+    "category": "jee",
+    "title": "IIT Mandi opens MBA in Data Science and AI admissions",
+    "description": "IIT Mandi has started admissions for its interdisciplinary MBA program combining management with AI, machine learning, and NLP; applications close January 25.",
+    "quick": "IIT Mandi has begun accepting applications for its new MBA in Data Science and Artificial Intelligence program. The interdisciplinary curriculum merges management education with AI, machine learning, deep learning, and natural language processing. The deadline to apply is January 25.",
+    "points": [
+      "IIT Mandi launches MBA in Data Science and AI.",
+      "Program blends management with AI, ML, deep learning, NLP.",
+      "Applications open; deadline is January 25.",
+      "Admissions began December 22, 2026."
+    ],
+    "body": [
+      "IIT Mandi has started the admission process for its MBA in Data Science and Artificial Intelligence program. The program integrates management studies with advanced AI technologies.",
+      "The curriculum covers machine learning, deep learning, and natural language processing alongside core management subjects. Applications are being accepted until January 25.",
+      "This interdisciplinary offering aims to equip professionals with both business acumen and technical expertise in AI, addressing growing industry demand for data-driven leadership."
+    ],
+    "faq": [
+      {
+        "q": "When does the application deadline for IIT Mandi's MBA in Data Science and AI close?",
+        "a": "The deadline to apply is January 25."
+      },
+      {
+        "q": "What subjects are included in the MBA curriculum?",
+        "a": "The curriculum combines management education with AI, machine learning, deep learning, and natural language processing."
+      },
+      {
+        "q": "When did admissions open?",
+        "a": "Admissions began on December 22, 2026."
+      }
+    ],
+    "keywords": [
+      "iit mandi",
+      "mba data science",
+      "artificial intelligence",
+      "admissions",
+      "january 25 deadline"
+    ],
+    "date": "2026-12-22T10:32:24.003Z",
+    "updated": "2026-12-22T10:32:24.003Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/education/admissions/iit-mandi-begins-admission-for-mba-in-data-science-and-artificial-intelligence-program-apply-till-january-25-101797926619062.html",
+      "title": "IIT Mandi begins admission for MBA in Data Science and Artificial Intelligence program, apply till January 25",
+      "published": "2026-12-22T08:06:55.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "fdee4c2dfc",
+    "slug": "rbi-issues-final-directions-on-control-functions",
+    "kind": "news",
+    "category": "banking",
+    "title": "RBI Issues Final Directions on Control Functions",
+    "description": "The Reserve Bank of India has released final amendment directions to consolidate control functions for various regulated financial entities.",
+    "quick": "The Reserve Bank of India (RBI) has issued final amendment directions to harmonise and consolidate instructions on control functions. These rules apply to a wide range of regulated entities, including various types of banks, non-banking financial companies, and credit information companies, following a period of public and…",
+    "points": [
+      "RBI released final directions on December 22, 2026.",
+      "The rules consolidate instructions regarding control functions.",
+      "Directions apply to multiple regulated financial entities.",
+      "Final versions incorporate feedback from stakeholders and the public."
+    ],
+    "body": [
+      "The Reserve Bank of India has issued final amendment directions to harmonise and consolidate instructions on control functions. These updates follow a draft released on June 10, 2026, which sought input from the public and regulated entities.",
+      "The final directions apply to several institutions, including commercial, small finance, payments, local area, and regional rural banks. They also cover urban and rural co-operative banks, NBFCs, asset reconstruction companies, and credit information companies.",
+      "The RBI stated that the final modifications were made after examining the feedback received on the initial draft. A statement detailing this feedback is included in the annex of the directions."
+    ],
+    "faq": [
+      {
+        "q": "When were the draft directions first issued?",
+        "a": "The draft directions were issued on June 10, 2026."
+      },
+      {
+        "q": "Which entities are affected by these new directions?",
+        "a": "They apply to various regulated entities, including different types of banks, NBFCs, credit information companies, and asset reconstruction companies."
+      }
+    ],
+    "keywords": [
+      "rbi",
+      "control functions",
+      "banking regulations",
+      "financial entities",
+      "governance"
+    ],
+    "date": "2026-12-22T10:29:24.003Z",
+    "updated": "2026-12-22T10:29:24.003Z",
+    "readMins": 1,
+    "model": "google/gemma-4-31b-it:free",
+    "source": {
+      "name": "RBI",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236",
+      "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
+      "published": "2026-12-22T15:35:00.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "ae1bf4478f",
     "slug": "ibps-online-main-exam-call-letter-for-crp-csa-xvi",
     "kind": "notice",

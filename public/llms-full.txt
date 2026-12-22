@@ -1,5 +1,50 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Study Briefing: 3 exam and job updates for 22 December 2026
+URL: https://news.thunderstudy.online/study/study-briefing-22-december-2026/
+Published: 2026-12-22T10:34:25.003Z
+Topic: Study Briefing
+Quick answer: Exam and job updates on 22 December 2026: IBPS: Online Exam Call Letter for Direct Recruitment of Server…; IIT Mandi opens MBA in Data Science and AI admissions; RBI Issues Final Directions on Control Functions.
+Key points:
+- IBPS: Online Exam Call Letter for Direct Recruitment of Server…
+- IIT Mandi opens MBA in Data Science and AI admissions
+- RBI Issues Final Directions on Control Functions
+
+## IBPS: Online Exam Call Letter for Direct Recruitment of Server…
+URL: https://news.thunderstudy.online/study/ibps-online-exam-call-letter-for-direct-recruitment-of-server/
+Published: 2026-12-22T10:34:24.003Z
+Topic: Banking
+Quick answer: IBPS has posted a new official notice titled "Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis". This page links to the official source so you can read the full details.
+Key points:
+- Issued by: IBPS
+- Notice title: Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis
+- Always confirm dates, eligibility and fees on the official website.
+Original source: IBPS - https://www.ibps.in/index.php/careers/
+
+## IIT Mandi opens MBA in Data Science and AI admissions
+URL: https://news.thunderstudy.online/study/iit-mandi-opens-mba-in-data-science-and-ai-admissions/
+Published: 2026-12-22T10:32:24.003Z
+Topic: JEE
+Quick answer: IIT Mandi has begun accepting applications for its new MBA in Data Science and Artificial Intelligence program. The interdisciplinary curriculum merges management education with AI, machine learning, deep learning, and natural language processing. The deadline to apply is January 25.
+Key points:
+- IIT Mandi launches MBA in Data Science and AI.
+- Program blends management with AI, ML, deep learning, NLP.
+- Applications open; deadline is January 25.
+- Admissions began December 22, 2026.
+Original source: Hindustan Times - https://www.hindustantimes.com/education/admissions/iit-mandi-begins-admission-for-mba-in-data-science-and-artificial-intelligence-program-apply-till-january-25-101797926619062.html
+
+## RBI Issues Final Directions on Control Functions
+URL: https://news.thunderstudy.online/study/rbi-issues-final-directions-on-control-functions/
+Published: 2026-12-22T10:29:24.003Z
+Topic: Banking
+Quick answer: The Reserve Bank of India (RBI) has issued final amendment directions to harmonise and consolidate instructions on control functions. These rules apply to a wide range of regulated entities, including various types of banks, non-banking financial companies, and credit information companies, following a period of public and…
+Key points:
+- RBI released final directions on December 22, 2026.
+- The rules consolidate instructions regarding control functions.
+- Directions apply to multiple regulated financial entities.
+- Final versions incorporate feedback from stakeholders and the public.
+Original source: RBI - https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236
+
 ## IBPS: Online Main Exam Call Letter for CRP-CSA-XVI
 URL: https://news.thunderstudy.online/study/ibps-online-main-exam-call-letter-for-crp-csa-xvi/
 Published: 2026-12-20T09:37:32.027Z
@@ -638,51 +683,3 @@ Key points:
 - Notice title: RCF Recruitment of Various Posts Registration From 05-Dec-2026
 - Always confirm dates, eligibility and fees on the official website.
 Original source: IBPS - https://ibpsreg.ibps.in/rcfvpjul26/
-
-## IBPS: IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026
-URL: https://news.thunderstudy.online/study/ibps-ippb-recruitment-of-cyber-security-experts-registration-from-05/
-Published: 2026-12-09T04:56:12.068Z
-Topic: Banking
-Quick answer: IBPS has posted a new official notice titled "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026". This page links to the official source so you can read the full details.
-Key points:
-- Issued by: IBPS
-- Notice title: IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026
-- Always confirm dates, eligibility and fees on the official website.
-Original source: IBPS - https://ibpsreg.ibps.in/ippbcsenov26/
-
-## Himachal seeks Centre's aid for high-altitude hostels, KVs, RIE
-URL: https://news.thunderstudy.online/study/himachal-seeks-centres-aid-for-high-altitude-hostels-kvs-rie/
-Published: 2026-12-09T04:54:12.068Z
-Topic: More Exams
-Quick answer: Himachal Pradesh's Rohit Thakur has asked the central government to fund sports and boarding hostels in high-altitude areas, establish Kendriya Vidyalayas in four district headquarters, and set up a Regional Institute of Education.
-Key points:
-- Himachal requests central funding for high-altitude sports and boarding hostels.
-- Seeks Kendriya Vidyalayas in four district headquarters.
-- Asks for a Regional Institute of Education.
-- Request made by Rohit Thakur.
-Original source: Hindustan Times - https://www.hindustantimes.com/education/news/himachal-seeks-centres-aid-for-high-altitude-hostels-kvs-education-infrastructure-101796788514482.html
-
-## NEET SS 2026 admit cards released today on natboard.edu.in
-URL: https://news.thunderstudy.online/study/neet-ss-2026-admit-cards-released-today-on-natboard-edu-in/
-Published: 2026-12-08T04:33:34.693Z
-Topic: NEET
-Quick answer: The National Board of Examinations in Medical Sciences (NBEMS) released NEET SS 2026 admit cards on December 7. Candidates appearing for the super-specialty entrance exam can now download their hall tickets from natboard.edu.in after logging in with their credentials.
-Key points:
-- NBEMS issued NEET SS 2026 admit cards on December 7
-- Hall tickets available at natboard.edu.in
-- Candidates must log in to download
-- Exam is for medical super-specialty courses
-Original source: Hindustan Times - https://www.hindustantimes.com/education/competitive-exams/neet-ss-admit-card-2026-releasing-today-at-natboard-edu-in-here-s-how-to-download-hall-tickets-101796621495775.html
-
-## UK plans social media ban for under-16s, BBC outlines key questions
-URL: https://news.thunderstudy.online/news/uk-plans-social-media-ban-for-under-16s-bbc-outlines-key-questions/
-Published: 2026-12-08T01:46:41.594Z
-Topic: Technology
-Quick answer: BBC News published an explainer answering seven key questions about the UK's planned social media ban for users under 16, including when it takes effect, which platforms are covered, and how age verification will work.
-Key points:
-- UK government planning social media ban for under-16s
-- BBC answers seven key questions about the policy
-- Questions cover implementation timeline and scope
-- Age verification methods are addressed
-- Article published December 7, 2026
-Original source: BBC News - https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss
