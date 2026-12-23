@@ -1,28 +1,42 @@
 {
-  "at": "2026-12-23T06:26:58.577Z",
-  "section": "news",
-  "sectionName": "News",
-  "time": "6:00 AM IST",
-  "added": 2,
-  "sectionUrl": "https://news.thunderstudy.online/",
-  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-23-december-2026/",
+  "at": "2026-12-23T10:39:21.131Z",
+  "section": "study",
+  "sectionName": "Study News",
+  "time": "9:00 AM IST",
+  "added": 4,
+  "sectionUrl": "https://news.thunderstudy.online/study/",
+  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-23-december-2026/",
   "items": [
     {
-      "title": "Cold Moon peaks at 01:28 AM on Christmas Eve",
-      "url": "https://news.thunderstudy.online/news/cold-moon-peaks-at-01-28-am-on-christmas-eve/",
-      "category": "Science",
-      "official": false
+      "title": "IBPS: RCF Recruitment of Operator (Chemical) Trainee Registration From…",
+      "url": "https://news.thunderstudy.online/study/ibps-rcf-recruitment-of-operator-chemical-trainee-registration-from/",
+      "category": "Banking",
+      "official": true
     },
     {
-      "title": "MTDC opens tenders for private upgrade of 11 resorts",
-      "url": "https://news.thunderstudy.online/news/mtdc-opens-tenders-for-private-upgrade-of-11-resorts/",
-      "category": "India",
+      "title": "IBPS: NABARD Recruitment to the post of Assistant Manager Registration From…",
+      "url": "https://news.thunderstudy.online/study/ibps-nabard-recruitment-to-the-post-of-assistant-manager-registration/",
+      "category": "Banking",
+      "official": true
+    },
+    {
+      "title": "IBPS: IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager…",
+      "url": "https://news.thunderstudy.online/study/ibps-ippbl-recruitment-of-junior-associate-no-scale-and-assistant/",
+      "category": "Banking",
+      "official": true
+    },
+    {
+      "title": "Nilekani task force held 8-10 meetings with NTA on NEET reforms",
+      "url": "https://news.thunderstudy.online/study/nilekani-task-force-held-8-10-meetings-with-nta-on-neet-reforms/",
+      "category": "NEET",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/news/cold-moon-peaks-at-01-28-am-on-christmas-eve/",
-    "https://news.thunderstudy.online/news/mtdc-opens-tenders-for-private-upgrade-of-11-resorts/",
+    "https://news.thunderstudy.online/study/ibps-rcf-recruitment-of-operator-chemical-trainee-registration-from/",
+    "https://news.thunderstudy.online/study/ibps-nabard-recruitment-to-the-post-of-assistant-manager-registration/",
+    "https://news.thunderstudy.online/study/ibps-ippbl-recruitment-of-junior-associate-no-scale-and-assistant/",
+    "https://news.thunderstudy.online/study/nilekani-task-force-held-8-10-meetings-with-nta-on-neet-reforms/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",
