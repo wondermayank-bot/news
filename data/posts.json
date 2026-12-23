@@ -1,5 +1,149 @@
 [
   {
+    "id": "briefing-news-2026-12-23",
+    "slug": "daily-briefing-23-december-2026",
+    "kind": "briefing",
+    "category": "briefing",
+    "title": "Daily Briefing: 2 stories to know on 23 December 2026",
+    "description": "Your 23 December 2026 news briefing: Cold Moon peaks at 01:28 AM on Christmas Eve; MTDC opens tenders for private upgrade of 11 resorts.",
+    "quick": "Top stories on 23 December 2026: Cold Moon peaks at 01:28 AM on Christmas Eve; MTDC opens tenders for private upgrade of 11 resorts.",
+    "points": [
+      "Cold Moon peaks at 01:28 AM on Christmas Eve",
+      "MTDC opens tenders for private upgrade of 11 resorts"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "cold-moon-peaks-at-01-28-am-on-christmas-eve",
+        "title": "Cold Moon peaks at 01:28 AM on Christmas Eve",
+        "description": "December's Cold Moon will reach peak fullness at 01:28 AM UK time on Christmas Eve, offering a bright supermoon for early risers.",
+        "category": "science"
+      },
+      {
+        "slug": "mtdc-opens-tenders-for-private-upgrade-of-11-resorts",
+        "title": "MTDC opens tenders for private upgrade of 11 resorts",
+        "description": "Maharashtra Tourism Development Corporation invites private investors to upgrade 11 government resort properties into star-category facilities.",
+        "category": "india"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top news stories on 23 December 2026?",
+        "a": "The top stories on 23 December 2026 are: Cold Moon peaks at 01:28 AM on Christmas Eve; MTDC opens tenders for private upgrade of 11 resorts."
+      },
+      {
+        "q": "When is the daily briefing published?",
+        "a": "The ThunderStudy News daily briefing is published every morning at 6:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "daily news briefing",
+      "today headlines",
+      "india news today",
+      "top stories"
+    ],
+    "date": "2026-12-23T06:21:58.258Z",
+    "updated": "2026-12-23T06:21:58.258Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "0773806997",
+    "slug": "cold-moon-peaks-at-01-28-am-on-christmas-eve",
+    "kind": "news",
+    "category": "science",
+    "title": "Cold Moon peaks at 01:28 AM on Christmas Eve",
+    "description": "December's Cold Moon will reach peak fullness at 01:28 AM UK time on Christmas Eve, offering a bright supermoon for early risers.",
+    "quick": "The December full Moon, known as the Cold Moon, will reach its peak fullness at 01:28 AM UK time on Christmas Eve. This supermoon will be visible in the early morning sky, providing a bright lunar display for those awake at that hour.",
+    "points": [
+      "December's full Moon is called the Cold Moon.",
+      "Peak fullness occurs at 01:28 AM UK time on Christmas Eve.",
+      "The Moon will be a supermoon, appearing larger and brighter.",
+      "Visibility depends on local weather and clear skies."
+    ],
+    "body": [
+      "The December full Moon, traditionally named the Cold Moon, will reach its maximum illumination in the early hours of Christmas Eve. According to astronomical timing, peak fullness occurs at 01:28 AM in the United Kingdom.",
+      "This full Moon coincides with a supermoon, meaning the Moon is near its closest approach to Earth, making it appear slightly larger and brighter than usual. The event is purely astronomical and requires no special equipment to observe.",
+      "Early risers or those staying up late on Christmas Eve may notice an especially bright Moon in the sky, weather permitting. The timing offers a seasonal celestial sight during the holiday period."
+    ],
+    "faq": [
+      {
+        "q": "When will the Cold Moon reach peak fullness?",
+        "a": "The Cold Moon will reach peak fullness at 01:28 AM UK time on Christmas Eve."
+      },
+      {
+        "q": "What makes this full Moon a supermoon?",
+        "a": "A supermoon occurs when the full Moon coincides with the Moon's closest approach to Earth, making it appear larger and brighter."
+      }
+    ],
+    "keywords": [
+      "cold moon",
+      "supermoon",
+      "christmas eve",
+      "full moon",
+      "uk astronomy"
+    ],
+    "date": "2026-12-23T06:19:57.258Z",
+    "updated": "2026-12-23T06:19:57.258Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cw62pm50vpl6o?at_medium=RSS&at_campaign=rss",
+      "title": "Christmas Eve supermoon set to light up sky",
+      "published": "2026-12-23T06:06:07.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "675fe9ea7a",
+    "slug": "mtdc-opens-tenders-for-private-upgrade-of-11-resorts",
+    "kind": "news",
+    "category": "india",
+    "title": "MTDC opens tenders for private upgrade of 11 resorts",
+    "description": "Maharashtra Tourism Development Corporation invites private investors to upgrade 11 government resort properties into star-category facilities.",
+    "quick": "MTDC has opened tenders for private investors to upgrade 11 government resort properties. The plan aims to transform these MTDC resorts into star-category properties. Officials said suggestions from stakeholders, investors, and experts will be considered during the process.",
+    "points": [
+      "MTDC opens tenders for private investment in 11 resorts",
+      "Goal is to upgrade properties to star-category standards",
+      "Stakeholder and expert suggestions will be considered",
+      "11 government properties identified for upgradation"
+    ],
+    "body": [
+      "The Maharashtra Tourism Development Corporation has opened tenders inviting private investors to participate in the upgradation of 11 government-owned resort properties. The initiative aims to transform existing MTDC resorts into star-category facilities.",
+      "An official stated that suggestions from stakeholders, investors, and experts will be considered as part of the process. The move signals a shift toward public-private partnership in developing tourism infrastructure."
+    ],
+    "faq": [
+      {
+        "q": "How many MTDC properties are being offered for private upgrade?",
+        "a": "11 government resort properties are included in the tender."
+      },
+      {
+        "q": "What is the target standard for the upgraded resorts?",
+        "a": "The plan aims to transform the properties into star-category facilities."
+      }
+    ],
+    "keywords": [
+      "mtdc",
+      "maharashtra tourism",
+      "private investment",
+      "resort upgrade",
+      "public private partnership"
+    ],
+    "date": "2026-12-23T06:17:57.258Z",
+    "updated": "2026-12-23T06:17:57.258Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/the-plan-is-to-transform-mtdc-resorts-into-star-category-properties-suggestions-from-stakeholders-investors-and-experts-will-be-considered-an-official-said/article71847836.ece",
+      "title": "MTDC tenders opened to private investors for upgradation of 11 government properties",
+      "published": "2026-12-23T06:14:35.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-study-2026-12-22",
     "slug": "study-briefing-22-december-2026",
     "kind": "briefing",

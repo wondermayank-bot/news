@@ -1,35 +1,28 @@
 {
-  "at": "2026-12-22T10:42:21.684Z",
-  "section": "study",
-  "sectionName": "Study News",
-  "time": "9:00 AM IST",
-  "added": 3,
-  "sectionUrl": "https://news.thunderstudy.online/study/",
-  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-22-december-2026/",
+  "at": "2026-12-23T06:26:58.577Z",
+  "section": "news",
+  "sectionName": "News",
+  "time": "6:00 AM IST",
+  "added": 2,
+  "sectionUrl": "https://news.thunderstudy.online/",
+  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-23-december-2026/",
   "items": [
     {
-      "title": "IBPS: Online Exam Call Letter for Direct Recruitment of Server…",
-      "url": "https://news.thunderstudy.online/study/ibps-online-exam-call-letter-for-direct-recruitment-of-server/",
-      "category": "Banking",
-      "official": true
-    },
-    {
-      "title": "IIT Mandi opens MBA in Data Science and AI admissions",
-      "url": "https://news.thunderstudy.online/study/iit-mandi-opens-mba-in-data-science-and-ai-admissions/",
-      "category": "JEE",
+      "title": "Cold Moon peaks at 01:28 AM on Christmas Eve",
+      "url": "https://news.thunderstudy.online/news/cold-moon-peaks-at-01-28-am-on-christmas-eve/",
+      "category": "Science",
       "official": false
     },
     {
-      "title": "RBI Issues Final Directions on Control Functions",
-      "url": "https://news.thunderstudy.online/study/rbi-issues-final-directions-on-control-functions/",
-      "category": "Banking",
+      "title": "MTDC opens tenders for private upgrade of 11 resorts",
+      "url": "https://news.thunderstudy.online/news/mtdc-opens-tenders-for-private-upgrade-of-11-resorts/",
+      "category": "India",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/ibps-online-exam-call-letter-for-direct-recruitment-of-server/",
-    "https://news.thunderstudy.online/study/iit-mandi-opens-mba-in-data-science-and-ai-admissions/",
-    "https://news.thunderstudy.online/study/rbi-issues-final-directions-on-control-functions/",
+    "https://news.thunderstudy.online/news/cold-moon-peaks-at-01-28-am-on-christmas-eve/",
+    "https://news.thunderstudy.online/news/mtdc-opens-tenders-for-private-upgrade-of-11-resorts/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",
