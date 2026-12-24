@@ -1,42 +1,35 @@
 {
-  "at": "2026-12-23T10:39:21.131Z",
+  "at": "2026-12-24T10:53:29.865Z",
   "section": "study",
   "sectionName": "Study News",
   "time": "9:00 AM IST",
-  "added": 4,
+  "added": 3,
   "sectionUrl": "https://news.thunderstudy.online/study/",
-  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-23-december-2026/",
+  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-24-december-2026/",
   "items": [
     {
-      "title": "IBPS: RCF Recruitment of Operator (Chemical) Trainee Registration From…",
-      "url": "https://news.thunderstudy.online/study/ibps-rcf-recruitment-of-operator-chemical-trainee-registration-from/",
+      "title": "IBPS: Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
+      "url": "https://news.thunderstudy.online/study/ibps-corrigendum-dated-23-12-2026-in-connection-with-crp-csa-xvi/",
       "category": "Banking",
       "official": true
     },
     {
-      "title": "IBPS: NABARD Recruitment to the post of Assistant Manager Registration From…",
-      "url": "https://news.thunderstudy.online/study/ibps-nabard-recruitment-to-the-post-of-assistant-manager-registration/",
+      "title": "IBPS: Updated Vacancies as on 23.12.2026 for Common Recruitment Process for…",
+      "url": "https://news.thunderstudy.online/study/ibps-updated-vacancies-as-on-23-12-2026-for-common-recruitment-process/",
       "category": "Banking",
       "official": true
     },
     {
-      "title": "IBPS: IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager…",
-      "url": "https://news.thunderstudy.online/study/ibps-ippbl-recruitment-of-junior-associate-no-scale-and-assistant/",
+      "title": "IBPS: RCF Recruitment of Various Posts Registration From 19-Dec-26",
+      "url": "https://news.thunderstudy.online/study/ibps-rcf-recruitment-of-various-posts-registration-from-19-dec-26/",
       "category": "Banking",
       "official": true
-    },
-    {
-      "title": "Nilekani task force held 8-10 meetings with NTA on NEET reforms",
-      "url": "https://news.thunderstudy.online/study/nilekani-task-force-held-8-10-meetings-with-nta-on-neet-reforms/",
-      "category": "NEET",
-      "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/ibps-rcf-recruitment-of-operator-chemical-trainee-registration-from/",
-    "https://news.thunderstudy.online/study/ibps-nabard-recruitment-to-the-post-of-assistant-manager-registration/",
-    "https://news.thunderstudy.online/study/ibps-ippbl-recruitment-of-junior-associate-no-scale-and-assistant/",
-    "https://news.thunderstudy.online/study/nilekani-task-force-held-8-10-meetings-with-nta-on-neet-reforms/",
+    "https://news.thunderstudy.online/study/ibps-corrigendum-dated-23-12-2026-in-connection-with-crp-csa-xvi/",
+    "https://news.thunderstudy.online/study/ibps-updated-vacancies-as-on-23-12-2026-for-common-recruitment-process/",
+    "https://news.thunderstudy.online/study/ibps-rcf-recruitment-of-various-posts-registration-from-19-dec-26/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",

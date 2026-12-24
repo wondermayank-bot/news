@@ -1,5 +1,48 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Study Briefing: 3 exam and job updates for 24 December 2026
+URL: https://news.thunderstudy.online/study/study-briefing-24-december-2026/
+Published: 2026-12-24T10:45:37.244Z
+Topic: Study Briefing
+Quick answer: Exam and job updates on 24 December 2026: IBPS: Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI; IBPS: Updated Vacancies as on 23.12.2026 for Common Recruitment Process for…; IBPS: RCF Recruitment of Various Posts Registration From 19-Dec-26.
+Key points:
+- IBPS: Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI
+- IBPS: Updated Vacancies as on 23.12.2026 for Common Recruitment Process for…
+- IBPS: RCF Recruitment of Various Posts Registration From 19-Dec-26
+
+## IBPS: Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI
+URL: https://news.thunderstudy.online/study/ibps-corrigendum-dated-23-12-2026-in-connection-with-crp-csa-xvi/
+Published: 2026-12-24T10:45:36.244Z
+Topic: Banking
+Quick answer: IBPS has posted a new official notice titled "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI". This page links to the official source so you can read the full details.
+Key points:
+- Issued by: IBPS
+- Notice title: Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI
+- Always confirm dates, eligibility and fees on the official website.
+Original source: IBPS - https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf
+
+## IBPS: Updated Vacancies as on 23.12.2026 for Common Recruitment Process for…
+URL: https://news.thunderstudy.online/study/ibps-updated-vacancies-as-on-23-12-2026-for-common-recruitment-process/
+Published: 2026-12-24T10:44:36.244Z
+Topic: Banking
+Quick answer: IBPS has posted a new official notice titled "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI". This page links to the official source so you can read the full details.
+Key points:
+- Issued by: IBPS
+- Notice title: Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI
+- Always confirm dates, eligibility and fees on the official website.
+Original source: IBPS - https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf
+
+## IBPS: RCF Recruitment of Various Posts Registration From 19-Dec-26
+URL: https://news.thunderstudy.online/study/ibps-rcf-recruitment-of-various-posts-registration-from-19-dec-26/
+Published: 2026-12-24T10:43:36.244Z
+Topic: Banking
+Quick answer: IBPS has posted a new official notice titled "RCF Recruitment of Various Posts Registration From 19-Dec-26". This page links to the official source so you can read the full details.
+Key points:
+- Issued by: IBPS
+- Notice title: RCF Recruitment of Various Posts Registration From 19-Dec-26
+- Always confirm dates, eligibility and fees on the official website.
+Original source: IBPS - https://ibpsreg.ibps.in/rcflvapdec26/
+
 ## Study Briefing: 4 exam and job updates for 23 December 2026
 URL: https://news.thunderstudy.online/study/study-briefing-23-december-2026/
 Published: 2026-12-23T10:35:18.079Z
@@ -637,48 +680,3 @@ Quick answer: Exam and job updates on 11 December 2026: CBSE releases CTET Decem
 Key points:
 - CBSE releases CTET December 2026 admit card for Dec 12-13 exams
 - IIT Kharagpur partners BSNL for private 5G smart campus
-
-## CBSE releases CTET December 2026 admit card for Dec 12-13 exams
-URL: https://news.thunderstudy.online/study/cbse-releases-ctet-december-2026-admit-card-for-dec-12-13-exams/
-Published: 2026-12-11T05:04:11.982Z
-Topic: CBSE
-Quick answer: The Central Board of Secondary Education has released admit cards for the CTET December 2026 examination. The test is scheduled for December 12 and 13, 2026. Candidates can download their hall tickets from the official website ctet.nic.in.
-Key points:
-- CTET December 2026 admit cards released on December 10, 2026
-- Examination scheduled for December 12 and 13, 2026
-- Hall tickets available for download at ctet.nic.in
-- Central Board of Secondary Education conducts the test
-Original source: India TV News - https://www.indiatvnews.com/education/news/cbse-ctet-december-admit-card-2026-out-at-ctet-nic-in-check-exam-dates-paper-pattern-guidelines-2026-12-10-1061532
-
-## IIT Kharagpur partners BSNL for private 5G smart campus
-URL: https://news.thunderstudy.online/study/iit-kharagpur-partners-bsnl-for-private-5g-smart-campus/
-Published: 2026-12-11T05:03:11.982Z
-Topic: JEE
-Quick answer: IIT Kharagpur and BSNL have agreed to jointly develop a private 5G-enabled smart campus. The project includes expanding the optical fiber cable backbone and deploying an integrated CCTV surveillance network to strengthen digital connectivity across the institute.
-Key points:
-- IIT Kharagpur and BSNL partner for private 5G smart campus
-- Project includes optical fiber backbone expansion
-- Integrated CCTV surveillance network to be deployed
-- Aim is to bolster digital connectivity
-Original source: Hindustan Times - https://www.hindustantimes.com/education/news/iit-kharagpur-bsnl-join-hands-to-build-private-5g-enabled-smart-campus-101796961424250.html
-
-## Daily Briefing: 2 stories to know on 11 December 2026
-URL: https://news.thunderstudy.online/news/daily-briefing-11-december-2026/
-Published: 2026-12-11T02:12:14.844Z
-Topic: Daily Briefing
-Quick answer: Top stories on 11 December 2026: Nvidia to retain ownership of AI systems sold to foreign cloud firms; Uzbek Sindarov, 21, crowned 19th World Chess Champion.
-Key points:
-- Nvidia to retain ownership of AI systems sold to foreign cloud firms
-- Uzbek Sindarov, 21, crowned 19th World Chess Champion
-
-## Nvidia to retain ownership of AI systems sold to foreign cloud firms
-URL: https://news.thunderstudy.online/news/nvidia-to-retain-ownership-of-ai-systems-sold-to-foreign-cloud-firms/
-Published: 2026-12-11T02:12:13.844Z
-Topic: Business
-Quick answer: Nvidia CEO Jensen Huang informed US lawmakers that the company will retain ownership of AI computers provided to overseas cloud companies and conduct physical inspections to verify their location and usage, tightening control over its hardware deployment abroad.
-Key points:
-- Nvidia keeps ownership of AI systems sold to foreign cloud firms
-- Physical inspections will verify hardware location and usage
-- CEO Jensen Huang announced policy to US lawmakers
-- Move tightens control over overseas chip deployment
-Original source: Mint - https://www.livemint.com/companies/news/jensen-huang-plans-to-tighten-nvidias-grip-on-ai-chips-what-changes-and-why-indias-yotta-neysa-could-face-hurdles-11796952882533.html
