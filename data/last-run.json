@@ -1,35 +1,35 @@
 {
-  "at": "2026-12-24T10:53:29.865Z",
+  "at": "2026-12-25T11:00:35.400Z",
   "section": "study",
   "sectionName": "Study News",
   "time": "9:00 AM IST",
   "added": 3,
   "sectionUrl": "https://news.thunderstudy.online/study/",
-  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-24-december-2026/",
+  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-25-december-2026/",
   "items": [
     {
-      "title": "IBPS: Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
-      "url": "https://news.thunderstudy.online/study/ibps-corrigendum-dated-23-12-2026-in-connection-with-crp-csa-xvi/",
+      "title": "IBPS: Canara Bank Engagement to the posts of Internal Ombudsman and Chief…",
+      "url": "https://news.thunderstudy.online/study/ibps-canara-bank-engagement-to-the-posts-of-internal-ombudsman-and-chief/",
       "category": "Banking",
       "official": true
     },
     {
-      "title": "IBPS: Updated Vacancies as on 23.12.2026 for Common Recruitment Process for…",
-      "url": "https://news.thunderstudy.online/study/ibps-updated-vacancies-as-on-23-12-2026-for-common-recruitment-process/",
+      "title": "IBPS: RCF Recruitment for the post of Officer (Finance) E1 Grade…",
+      "url": "https://news.thunderstudy.online/study/ibps-rcf-recruitment-for-the-post-of-officer-finance-e1-grade/",
       "category": "Banking",
       "official": true
     },
     {
-      "title": "IBPS: RCF Recruitment of Various Posts Registration From 19-Dec-26",
-      "url": "https://news.thunderstudy.online/study/ibps-rcf-recruitment-of-various-posts-registration-from-19-dec-26/",
-      "category": "Banking",
-      "official": true
+      "title": "CBSE to start registration for classes 9 and 11 on December 28",
+      "url": "https://news.thunderstudy.online/study/cbse-to-start-registration-for-classes-9-and-11-on-december-28/",
+      "category": "CBSE",
+      "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/ibps-corrigendum-dated-23-12-2026-in-connection-with-crp-csa-xvi/",
-    "https://news.thunderstudy.online/study/ibps-updated-vacancies-as-on-23-12-2026-for-common-recruitment-process/",
-    "https://news.thunderstudy.online/study/ibps-rcf-recruitment-of-various-posts-registration-from-19-dec-26/",
+    "https://news.thunderstudy.online/study/ibps-canara-bank-engagement-to-the-posts-of-internal-ombudsman-and-chief/",
+    "https://news.thunderstudy.online/study/ibps-rcf-recruitment-for-the-post-of-officer-finance-e1-grade/",
+    "https://news.thunderstudy.online/study/cbse-to-start-registration-for-classes-9-and-11-on-december-28/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",
