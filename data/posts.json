@@ -1,5 +1,52 @@
 [
   {
+    "id": "0369b388d0",
+    "slug": "pondicherry-university-to-introduce-five-online-degrees",
+    "kind": "news",
+    "category": "more",
+    "title": "Pondicherry University to introduce five online degrees",
+    "description": "Pondicherry University plans to launch five new online degree programs in January 2027 through its Centre for Distance and Online Education.",
+    "quick": "Pondicherry University will introduce five online degree programs starting in January 2027. This initiative is being led by the university's Centre for Distance and Online Education, which was previously known as the Directorate of Distance Education.",
+    "points": [
+      "Five new online degrees will launch in January 2027.",
+      "The programs are managed by the Centre for Distance and Online Education.",
+      "The CDOE was formerly called the Directorate of Distance Education."
+    ],
+    "body": [
+      "Pondicherry University has announced plans to roll out five online degree courses. These programs are scheduled to begin in January 2027.",
+      "The launch is being handled by the Centre for Distance and Online Education (CDOE). This department was previously known as the Directorate of Distance Education.",
+      "This development represents a new phase for the university's distance learning division as it expands its digital offerings."
+    ],
+    "faq": [
+      {
+        "q": "When will the new online degrees start?",
+        "a": "The five online degrees are set to launch in January 2027."
+      },
+      {
+        "q": "Which department is responsible for these online courses?",
+        "a": "The Centre for Distance and Online Education (CDOE) is managing the launch."
+      }
+    ],
+    "keywords": [
+      "pondicherry university",
+      "online degrees",
+      "distance education",
+      "cdoe",
+      "higher education"
+    ],
+    "date": "2026-12-27T10:35:02.978Z",
+    "updated": "2026-12-27T10:35:02.978Z",
+    "readMins": 1,
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/education/pondicherry-university-to-launch-five-online-degrees-in-january-2027/article71861315.ece",
+      "title": "Pondicherry University to launch five online degrees in January 2027",
+      "published": "2026-12-27T05:14:42.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-study-2026-12-25",
     "slug": "study-briefing-25-december-2026",
     "kind": "briefing",

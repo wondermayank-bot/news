@@ -1,5 +1,16 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Pondicherry University to introduce five online degrees
+URL: https://news.thunderstudy.online/study/pondicherry-university-to-introduce-five-online-degrees/
+Published: 2026-12-27T10:35:02.978Z
+Topic: More Exams
+Quick answer: Pondicherry University will introduce five online degree programs starting in January 2027. This initiative is being led by the university's Centre for Distance and Online Education, which was previously known as the Directorate of Distance Education.
+Key points:
+- Five new online degrees will launch in January 2027.
+- The programs are managed by the Centre for Distance and Online Education.
+- The CDOE was formerly called the Directorate of Distance Education.
+Original source: The Hindu - https://www.thehindu.com/education/pondicherry-university-to-launch-five-online-degrees-in-january-2027/article71861315.ece
+
 ## Study Briefing: 3 exam and job updates for 25 December 2026
 URL: https://news.thunderstudy.online/study/study-briefing-25-december-2026/
 Published: 2026-12-25T10:54:15.105Z
@@ -668,16 +679,3 @@ Key points:
 - Focused on not losing himself culturally
 - Published in The Hindu on December 12, 2026
 Original source: The Hindu - https://www.thehindu.com/education/havish-annamaraju-on-his-experiences-of-studying-in-the-university-of-new-south-wales-sydney-australia/article71788718.ece
-
-## Anthropic's first investor warns AI safety lagging behind development
-URL: https://news.thunderstudy.online/news/anthropics-first-investor-warns-ai-safety-lagging-behind-development/
-Published: 2026-12-13T02:09:45.488Z
-Topic: Business
-Quick answer: Anthropic's first major investor Jaan Tallinn warns that AI companies are prioritizing market pressure over safety research. He calls for pausing training of more capable models until researchers better understand the risks, describing the current approach as Russian roulette.
-Key points:
-- Jaan Tallinn is Anthropic's first major investor
-- He says market pressure outruns AI safety research
-- Tallinn calls for pause on training advanced models
-- He compares current AI development to Russian roulette
-- Wants safety research to catch up with capabilities
-Original source: Mint - https://www.livemint.com/companies/people/too-late-to-balance-things-anthropic-s-first-investor-warns-of-ai-safety-risks-calls-it-russian-roulette-11797124818158.html

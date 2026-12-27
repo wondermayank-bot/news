@@ -9,6 +9,25 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/study/pondicherry-university-to-introduce-five-online-degrees/",
+      "url": "https://news.thunderstudy.online/study/pondicherry-university-to-introduce-five-online-degrees/",
+      "title": "Pondicherry University to introduce five online degrees",
+      "summary": "Pondicherry University plans to launch five new online degree programs in January 2027 through its Centre for Distance and Online Education.",
+      "content_text": "Pondicherry University will introduce five online degree programs starting in January 2027. This initiative is being led by the university's Centre for Distance and Online Education, which was previously known as the Directorate of Distance Education.\n- Five new online degrees will launch in January 2027.\n- The programs are managed by the Centre for Distance and Online Education.\n- The CDOE was formerly called the Directorate of Distance Education.",
+      "date_published": "2026-12-27T10:35:02.978Z",
+      "date_modified": "2026-12-27T10:35:02.978Z",
+      "tags": [
+        "More Exams",
+        "pondicherry university",
+        "online degrees",
+        "distance education",
+        "cdoe",
+        "higher education"
+      ],
+      "image": "https://news.thunderstudy.online/og/pondicherry-university-to-introduce-five-online-degrees.png",
+      "external_url": "https://www.thehindu.com/education/pondicherry-university-to-launch-five-online-degrees-in-january-2027/article71861315.ece"
+    },
+    {
       "id": "https://news.thunderstudy.online/study/study-briefing-25-december-2026/",
       "url": "https://news.thunderstudy.online/study/study-briefing-25-december-2026/",
       "title": "Study Briefing: 3 exam and job updates for 25 December 2026",
@@ -721,26 +740,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/italy-joins-global-crackdown-on-childrens-social-media-use.png",
       "external_url": "https://www.thehindu.com/sci-tech/technology/italy-joins-global-crackdown-on-childrens-social-media-use/article71825570.ece"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/jharkhand-student-with-disability-admitted-to-iit-delhi-computer-science/",
-      "url": "https://news.thunderstudy.online/study/jharkhand-student-with-disability-admitted-to-iit-delhi-computer-science/",
-      "title": "Jharkhand student with disability admitted to IIT Delhi computer science",
-      "summary": "Lakhan Mahali from rural Jharkhand secured IIT Delhi admission in 2025 despite a condition causing pain during extended writing.",
-      "content_text": "Lakhan Mahali, from a low-income family in rural Jharkhand, gained admission to IIT Delhi's computer science program in 2025. He has a disability that makes extended writing painful.\n- Lakhan Mahali is from rural Jharkhand\n- He comes from a low-income family\n- Admitted to IIT Delhi in 2025\n- Studies computer science\n- Has a condition causing pain when writing for long periods",
-      "date_published": "2026-12-16T14:35:26.974Z",
-      "date_modified": "2026-12-16T14:35:26.974Z",
-      "tags": [
-        "JEE",
-        "iit delhi",
-        "jharkhand",
-        "disability",
-        "computer science",
-        "jee",
-        "low-income"
-      ],
-      "image": "https://news.thunderstudy.online/og/jharkhand-student-with-disability-admitted-to-iit-delhi-computer-science.png",
-      "external_url": "https://www.hindustantimes.com/education/success-stories/from-rural-jharkhand-to-iit-delhi-how-lakhan-mahali-overcame-disability-to-secure-admission-to-computer-science-101797420001782.html"
     }
   ]
 }

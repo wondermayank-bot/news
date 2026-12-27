@@ -1,35 +1,21 @@
 {
-  "at": "2026-12-25T11:00:35.400Z",
+  "at": "2026-12-27T10:41:22.527Z",
   "section": "study",
   "sectionName": "Study News",
   "time": "9:00 AM IST",
-  "added": 3,
+  "added": 1,
   "sectionUrl": "https://news.thunderstudy.online/study/",
-  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-25-december-2026/",
+  "briefingUrl": null,
   "items": [
     {
-      "title": "IBPS: Canara Bank Engagement to the posts of Internal Ombudsman and Chief…",
-      "url": "https://news.thunderstudy.online/study/ibps-canara-bank-engagement-to-the-posts-of-internal-ombudsman-and-chief/",
-      "category": "Banking",
-      "official": true
-    },
-    {
-      "title": "IBPS: RCF Recruitment for the post of Officer (Finance) E1 Grade…",
-      "url": "https://news.thunderstudy.online/study/ibps-rcf-recruitment-for-the-post-of-officer-finance-e1-grade/",
-      "category": "Banking",
-      "official": true
-    },
-    {
-      "title": "CBSE to start registration for classes 9 and 11 on December 28",
-      "url": "https://news.thunderstudy.online/study/cbse-to-start-registration-for-classes-9-and-11-on-december-28/",
-      "category": "CBSE",
+      "title": "Pondicherry University to introduce five online degrees",
+      "url": "https://news.thunderstudy.online/study/pondicherry-university-to-introduce-five-online-degrees/",
+      "category": "More Exams",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/ibps-canara-bank-engagement-to-the-posts-of-internal-ombudsman-and-chief/",
-    "https://news.thunderstudy.online/study/ibps-rcf-recruitment-for-the-post-of-officer-finance-e1-grade/",
-    "https://news.thunderstudy.online/study/cbse-to-start-registration-for-classes-9-and-11-on-december-28/",
+    "https://news.thunderstudy.online/study/pondicherry-university-to-introduce-five-online-degrees/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",
