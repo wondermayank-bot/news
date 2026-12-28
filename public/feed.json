@@ -9,6 +9,25 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/news/bbc-sport-publishes-daily-quiz-set-for-readers/",
+      "url": "https://news.thunderstudy.online/news/bbc-sport-publishes-daily-quiz-set-for-readers/",
+      "title": "BBC Sport publishes daily quiz set for readers",
+      "summary": "BBC Sport has published its quizzes for the day, including Who Am I?, Five in Five and Brainteaser, inviting readers to test their sporting knowledge.",
+      "content_text": "BBC Sport has published a set of quizzes for the day, including Who Am I?, Five in Five and Brainteaser. The page asks readers to test their ball knowledge against these three challenges. No answers, scores or further details were included in the listing.\n- BBC Sport published the quizzes on 28 December 2026.\n- The set includes Who Am I?, Five in Five and Brainteaser.\n- Readers are invited to test their ball knowledge.\n- The listing appeared in the sports section.",
+      "date_published": "2026-12-28T07:04:58.827Z",
+      "date_modified": "2026-12-28T07:04:58.827Z",
+      "tags": [
+        "Sports",
+        "bbc sport quizzes",
+        "who am i quiz",
+        "five in five",
+        "brainteaser",
+        "sports quiz"
+      ],
+      "image": "https://news.thunderstudy.online/og/bbc-sport-publishes-daily-quiz-set-for-readers.png",
+      "external_url": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "id": "https://news.thunderstudy.online/study/pondicherry-university-to-introduce-five-online-degrees/",
       "url": "https://news.thunderstudy.online/study/pondicherry-university-to-introduce-five-online-degrees/",
       "title": "Pondicherry University to introduce five online degrees",
@@ -720,26 +739,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/rising-food-prices-strain-families-despite-3-6-inflation.png",
       "external_url": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/italy-joins-global-crackdown-on-childrens-social-media-use/",
-      "url": "https://news.thunderstudy.online/news/italy-joins-global-crackdown-on-childrens-social-media-use/",
-      "title": "Italy joins global crackdown on children's social media use",
-      "summary": "Italy joins international regulatory efforts targeting children's social media use, increasing pressure on platforms like TikTok, YouTube, Instagram and…",
-      "content_text": "Italy has joined a worldwide regulatory crackdown on children's social media usage. The move increases pressure on major platforms including TikTok, YouTube, Instagram and Facebook as governments globally scrutinize their impact on young users.\n- Italy joins global regulatory action on children's social media use\n- Move adds to growing pressure on major social media platforms\n- TikTok, YouTube, Instagram and Facebook specifically named in summary\n- Part of international trend scrutinizing platforms' impact on youth",
-      "date_published": "2026-12-17T06:17:42.448Z",
-      "date_modified": "2026-12-17T06:17:42.448Z",
-      "tags": [
-        "Technology",
-        "italy",
-        "social media regulation",
-        "children online safety",
-        "tiktok",
-        "youtube",
-        "meta"
-      ],
-      "image": "https://news.thunderstudy.online/og/italy-joins-global-crackdown-on-childrens-social-media-use.png",
-      "external_url": "https://www.thehindu.com/sci-tech/technology/italy-joins-global-crackdown-on-childrens-social-media-use/article71825570.ece"
     }
   ]
 }

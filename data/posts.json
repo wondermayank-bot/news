@@ -1,5 +1,57 @@
 [
   {
+    "id": "a5e7135afb",
+    "slug": "bbc-sport-publishes-daily-quiz-set-for-readers",
+    "kind": "news",
+    "category": "sports",
+    "title": "BBC Sport publishes daily quiz set for readers",
+    "description": "BBC Sport has published its quizzes for the day, including Who Am I?, Five in Five and Brainteaser, inviting readers to test their sporting knowledge.",
+    "quick": "BBC Sport has published a set of quizzes for the day, including Who Am I?, Five in Five and Brainteaser. The page asks readers to test their ball knowledge against these three challenges. No answers, scores or further details were included in the listing.",
+    "points": [
+      "BBC Sport published the quizzes on 28 December 2026.",
+      "The set includes Who Am I?, Five in Five and Brainteaser.",
+      "Readers are invited to test their ball knowledge.",
+      "The listing appeared in the sports section."
+    ],
+    "body": [
+      "BBC Sport has published a set of quizzes for the day, listed under its sports section. The page carries the headline \"Who am I? Plus today's other quizzes\" and was published on 28 December 2026.",
+      "The quizzes named are Who Am I?, Five in Five and Brainteaser. Readers are invited to test their ball knowledge against these three challenges.",
+      "The listing gives no further detail on the questions, answers or scoring. Readers who want to take part will need to visit the BBC Sport page itself."
+    ],
+    "faq": [
+      {
+        "q": "What quizzes has BBC Sport published?",
+        "a": "BBC Sport has published Who Am I?, Five in Five and Brainteaser."
+      },
+      {
+        "q": "When were the BBC Sport quizzes published?",
+        "a": "The listing was published on 28 December 2026."
+      },
+      {
+        "q": "What are the quizzes about?",
+        "a": "The source says readers can test their ball knowledge against the three quizzes."
+      }
+    ],
+    "keywords": [
+      "bbc sport quizzes",
+      "who am i quiz",
+      "five in five",
+      "brainteaser",
+      "sports quiz"
+    ],
+    "date": "2026-12-28T07:04:58.827Z",
+    "updated": "2026-12-28T07:04:58.827Z",
+    "readMins": 1,
+    "model": "particle-ai/particle-1:free",
+    "source": {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=RSS&at_campaign=rss",
+      "title": "Who am I? Plus today's other quizzes",
+      "published": "2026-12-28T06:38:24.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "0369b388d0",
     "slug": "pondicherry-university-to-introduce-five-online-degrees",
     "kind": "news",

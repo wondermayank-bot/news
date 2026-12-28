@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-27T10:41:22.527Z",
-  "section": "study",
-  "sectionName": "Study News",
-  "time": "9:00 AM IST",
+  "at": "2026-12-28T07:17:37.344Z",
+  "section": "news",
+  "sectionName": "News",
+  "time": "6:00 AM IST",
   "added": 1,
-  "sectionUrl": "https://news.thunderstudy.online/study/",
+  "sectionUrl": "https://news.thunderstudy.online/",
   "briefingUrl": null,
   "items": [
     {
-      "title": "Pondicherry University to introduce five online degrees",
-      "url": "https://news.thunderstudy.online/study/pondicherry-university-to-introduce-five-online-degrees/",
-      "category": "More Exams",
+      "title": "BBC Sport publishes daily quiz set for readers",
+      "url": "https://news.thunderstudy.online/news/bbc-sport-publishes-daily-quiz-set-for-readers/",
+      "category": "Sports",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/pondicherry-university-to-introduce-five-online-degrees/",
+    "https://news.thunderstudy.online/news/bbc-sport-publishes-daily-quiz-set-for-readers/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",
