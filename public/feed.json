@@ -9,6 +9,26 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/study/thirumavalavan-questions-dmk-over-neet-assurance-before-delimitation/",
+      "url": "https://news.thunderstudy.online/study/thirumavalavan-questions-dmk-over-neet-assurance-before-delimitation/",
+      "title": "Thirumavalavan Questions DMK Over NEET Assurance Before Delimitation Vote",
+      "summary": "VCK leader Thol. Thirumavalavan has asked why the DMK did not secure an assurance from Amit Shah to scrap NEET before voting for the delimitation Bill.",
+      "content_text": "VCK leader Thol. Thirumavalavan has questioned why the DMK backed the delimitation Bill without first getting an assurance from Union Home Minister Amit Shah that NEET would be scrapped. He raised the question in Chennai, according to a Deccan Chronicle report.\n- Thol. Thirumavalavan asked why the DMK did not seek an assurance on scrapping NEET.\n- He said the assurance should have come from Union Home Minister Amit Shah.\n- His question concerns the DMK's vote in favour of the delimitation Bill.\n- The VCK leader raised the issue in Chennai, the report said.",
+      "date_published": "2026-12-28T11:56:54.184Z",
+      "date_modified": "2026-12-28T11:56:54.184Z",
+      "tags": [
+        "NEET",
+        "neet",
+        "dmk",
+        "thirumavalavan",
+        "vck",
+        "delimitation bill",
+        "amit shah"
+      ],
+      "image": "https://news.thunderstudy.online/og/thirumavalavan-questions-dmk-over-neet-assurance-before-delimitation.png",
+      "external_url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/dmk-did-not-insist-on-scrapping-of-neet-before-backing-delimitation-thiruma-2017942"
+    },
+    {
       "id": "https://news.thunderstudy.online/news/bbc-sport-publishes-daily-quiz-set-for-readers/",
       "url": "https://news.thunderstudy.online/news/bbc-sport-publishes-daily-quiz-set-for-readers/",
       "title": "BBC Sport publishes daily quiz set for readers",
@@ -720,25 +740,6 @@
         "top stories"
       ],
       "image": "https://news.thunderstudy.online/og/daily-briefing-17-december-2026.png"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/rising-food-prices-strain-families-despite-3-6-inflation/",
-      "url": "https://news.thunderstudy.online/news/rising-food-prices-strain-families-despite-3-6-inflation/",
-      "title": "Rising food prices strain families despite 3.6% inflation",
-      "summary": "UK inflation holds at 3.6% but Coventry residents report relying on food banks as grocery costs climb",
-      "content_text": "UK inflation remains at 3.6% yet rising food prices are deepening financial pressure on households. In Coventry, residents say they still depend on food banks to feed themselves despite the official inflation rate.\n- UK inflation rate stays at 3.6%\n- Food prices continue rising despite overall inflation figure\n- Coventry residents report ongoing reliance on food banks\n- Families face deeper pressure from grocery costs",
-      "date_published": "2026-12-17T06:18:42.448Z",
-      "date_modified": "2026-12-17T06:18:42.448Z",
-      "tags": [
-        "Business",
-        "food prices",
-        "inflation",
-        "food banks",
-        "cost of living",
-        "coventry"
-      ],
-      "image": "https://news.thunderstudy.online/og/rising-food-prices-strain-families-despite-3-6-inflation.png",
-      "external_url": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

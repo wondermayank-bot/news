@@ -1,5 +1,58 @@
 [
   {
+    "id": "aad86718b8",
+    "slug": "thirumavalavan-questions-dmk-over-neet-assurance-before-delimitation",
+    "kind": "news",
+    "category": "neet",
+    "title": "Thirumavalavan Questions DMK Over NEET Assurance Before Delimitation Vote",
+    "description": "VCK leader Thol. Thirumavalavan has asked why the DMK did not secure an assurance from Amit Shah to scrap NEET before voting for the delimitation Bill.",
+    "quick": "VCK leader Thol. Thirumavalavan has questioned why the DMK backed the delimitation Bill without first getting an assurance from Union Home Minister Amit Shah that NEET would be scrapped. He raised the question in Chennai, according to a Deccan Chronicle report.",
+    "points": [
+      "Thol. Thirumavalavan asked why the DMK did not seek an assurance on scrapping NEET.",
+      "He said the assurance should have come from Union Home Minister Amit Shah.",
+      "His question concerns the DMK's vote in favour of the delimitation Bill.",
+      "The VCK leader raised the issue in Chennai, the report said."
+    ],
+    "body": [
+      "VCK leader Thol. Thirumavalavan has asked why the DMK did not obtain an assurance from Union Home Minister Amit Shah to scrap NEET before voting in favour of the delimitation Bill. He raised the question in Chennai, according to a Deccan Chronicle report.",
+      "The report places his remarks in the context of the DMK's support for the delimitation Bill. It also refers to Tamilaga Vetri Kazhagam ministers, though the source summary does not give further detail on that point.",
+      "The question touches on NEET, the medical entrance examination that has been a long-running political issue in Tamil Nadu. Readers following state politics and exam policy may watch whether the DMK responds to the VCK leader's remarks."
+    ],
+    "faq": [
+      {
+        "q": "What did Thirumavalavan ask about NEET and the delimitation Bill?",
+        "a": "He asked why the DMK did not get an assurance from Union Home Minister Amit Shah to scrap NEET before voting for the delimitation Bill."
+      },
+      {
+        "q": "Who is Thol. Thirumavalavan?",
+        "a": "He is the leader of the VCK, who raised the question in Chennai according to the report."
+      },
+      {
+        "q": "Where was the question raised?",
+        "a": "The report says he raised it in Chennai."
+      }
+    ],
+    "keywords": [
+      "neet",
+      "dmk",
+      "thirumavalavan",
+      "vck",
+      "delimitation bill",
+      "amit shah"
+    ],
+    "date": "2026-12-28T11:56:54.184Z",
+    "updated": "2026-12-28T11:56:54.184Z",
+    "readMins": 2,
+    "model": "particle-ai/particle-1:free",
+    "source": {
+      "name": "Deccan Chronicle",
+      "url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/dmk-did-not-insist-on-scrapping-of-neet-before-backing-delimitation-thiruma-2017942",
+      "title": "DMK Did Not Insist On Scrapping Of NEET Before Backing Delimitation: Thiruma",
+      "published": "2026-12-27T19:07:40Z",
+      "official": false
+    }
+  },
+  {
     "id": "a5e7135afb",
     "slug": "bbc-sport-publishes-daily-quiz-set-for-readers",
     "kind": "news",

@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-28T07:17:37.344Z",
-  "section": "news",
-  "sectionName": "News",
-  "time": "6:00 AM IST",
+  "at": "2026-12-28T12:09:24.362Z",
+  "section": "study",
+  "sectionName": "Study News",
+  "time": "9:00 AM IST",
   "added": 1,
-  "sectionUrl": "https://news.thunderstudy.online/",
+  "sectionUrl": "https://news.thunderstudy.online/study/",
   "briefingUrl": null,
   "items": [
     {
-      "title": "BBC Sport publishes daily quiz set for readers",
-      "url": "https://news.thunderstudy.online/news/bbc-sport-publishes-daily-quiz-set-for-readers/",
-      "category": "Sports",
+      "title": "Thirumavalavan Questions DMK Over NEET Assurance Before Delimitation Vote",
+      "url": "https://news.thunderstudy.online/study/thirumavalavan-questions-dmk-over-neet-assurance-before-delimitation/",
+      "category": "NEET",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/news/bbc-sport-publishes-daily-quiz-set-for-readers/",
+    "https://news.thunderstudy.online/study/thirumavalavan-questions-dmk-over-neet-assurance-before-delimitation/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",
