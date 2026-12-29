@@ -9,6 +9,26 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/news/k-jayakumar-former-kerala-chief-secretary-cremated-with-state-honours/",
+      "url": "https://news.thunderstudy.online/news/k-jayakumar-former-kerala-chief-secretary-cremated-with-state-honours/",
+      "title": "K. Jayakumar, former Kerala Chief Secretary, cremated with State honours",
+      "summary": "K. Jayakumar, former Kerala Chief Secretary and TDB president, was cremated with full State honours as ministers, leaders, writers and the public paid their…",
+      "content_text": "K. Jayakumar, a former Chief Secretary of Kerala and president of the TDB, was cremated with full State honours. Ministers, political leaders, religious and social leaders, writers, cultural personalities and members of the public gathered at his residence and at the crematorium to pay their last respects.\n- K. Jayakumar was a former Chief Secretary of Kerala.\n- He also served as president of the TDB.\n- His cremation was held with full State honours.\n- Crowds gathered at his residence and at the crematorium.\n- Those paying respects included ministers, political leaders, writers and cultural figures.",
+      "date_published": "2026-12-29T07:26:32.323Z",
+      "date_modified": "2026-12-29T07:26:32.323Z",
+      "tags": [
+        "India",
+        "k jayakumar",
+        "kerala chief secretary",
+        "tdb president",
+        "state honours",
+        "cremation",
+        "kerala"
+      ],
+      "image": "https://news.thunderstudy.online/og/k-jayakumar-former-kerala-chief-secretary-cremated-with-state-honours.png",
+      "external_url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-former-keralam-chief-secretary-and-tdb-president-cremated-with-full-state-honours/article71867836.ece"
+    },
+    {
       "id": "https://news.thunderstudy.online/study/thirumavalavan-questions-dmk-over-neet-assurance-before-delimitation/",
       "url": "https://news.thunderstudy.online/study/thirumavalavan-questions-dmk-over-neet-assurance-before-delimitation/",
       "title": "Thirumavalavan Questions DMK Over NEET Assurance Before Delimitation Vote",
@@ -723,23 +743,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/migrant-workers-son-wins-iit-roorkee-gold-medal-pursues-us-doctorate.png",
       "external_url": "https://www.hindustantimes.com/education/success-stories/meet-rahul-kumar-migrant-worker-s-son-iit-roorkee-gold-medallists-journey-to-doctoral-research-in-us-university-101797500818430.html"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/daily-briefing-17-december-2026/",
-      "url": "https://news.thunderstudy.online/news/daily-briefing-17-december-2026/",
-      "title": "Daily Briefing: 2 stories to know on 17 December 2026",
-      "summary": "Your 17 December 2026 news briefing: Rising food prices strain families despite 3.6% inflation; Italy joins global crackdown on children's social media use.",
-      "content_text": "Top stories on 17 December 2026: Rising food prices strain families despite 3.6% inflation; Italy joins global crackdown on children's social media use.\n- Rising food prices strain families despite 3.6% inflation\n- Italy joins global crackdown on children's social media use",
-      "date_published": "2026-12-17T06:18:43.448Z",
-      "date_modified": "2026-12-17T06:18:43.448Z",
-      "tags": [
-        "Daily Briefing",
-        "daily news briefing",
-        "today headlines",
-        "india news today",
-        "top stories"
-      ],
-      "image": "https://news.thunderstudy.online/og/daily-briefing-17-december-2026.png"
     }
   ]
 }

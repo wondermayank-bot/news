@@ -1,5 +1,59 @@
 [
   {
+    "id": "dfe0e13998",
+    "slug": "k-jayakumar-former-kerala-chief-secretary-cremated-with-state-honours",
+    "kind": "news",
+    "category": "india",
+    "title": "K. Jayakumar, former Kerala Chief Secretary, cremated with State honours",
+    "description": "K. Jayakumar, former Kerala Chief Secretary and TDB president, was cremated with full State honours as ministers, leaders, writers and the public paid their…",
+    "quick": "K. Jayakumar, a former Chief Secretary of Kerala and president of the TDB, was cremated with full State honours. Ministers, political leaders, religious and social leaders, writers, cultural personalities and members of the public gathered at his residence and at the crematorium to pay their last respects.",
+    "points": [
+      "K. Jayakumar was a former Chief Secretary of Kerala.",
+      "He also served as president of the TDB.",
+      "His cremation was held with full State honours.",
+      "Crowds gathered at his residence and at the crematorium.",
+      "Those paying respects included ministers, political leaders, writers and cultural figures."
+    ],
+    "body": [
+      "K. Jayakumar, who served as Chief Secretary of Kerala and later as president of the TDB, was cremated with full State honours, The Hindu reported. The funeral drew a large gathering of people from different walks of life.",
+      "According to the report, ministers, political leaders, religious and social leaders, writers, cultural personalities and members of the public assembled at his residence and at the crematorium to pay their last respects.",
+      "Jayakumar's career spanned the top administrative post in the State as well as the leadership of the TDB. The State honours at his cremation reflect his standing in public life."
+    ],
+    "faq": [
+      {
+        "q": "Who was K. Jayakumar?",
+        "a": "He was a former Chief Secretary of Kerala and served as president of the TDB."
+      },
+      {
+        "q": "How was K. Jayakumar's funeral held?",
+        "a": "He was cremated with full State honours, with people gathering at his residence and at the crematorium."
+      },
+      {
+        "q": "Who attended the cremation?",
+        "a": "Ministers, political leaders, religious and social leaders, writers, cultural personalities and members of the public."
+      }
+    ],
+    "keywords": [
+      "k jayakumar",
+      "kerala chief secretary",
+      "tdb president",
+      "state honours",
+      "cremation",
+      "kerala"
+    ],
+    "date": "2026-12-29T07:26:32.323Z",
+    "updated": "2026-12-29T07:26:32.323Z",
+    "readMins": 1,
+    "model": "particle-ai/particle-1:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-former-keralam-chief-secretary-and-tdb-president-cremated-with-full-state-honours/article71867836.ece",
+      "title": "K. Jayakumar, former Keralam Chief Secretary and TDB president, cremated with full State honours",
+      "published": "2026-12-29T07:24:16.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "aad86718b8",
     "slug": "thirumavalavan-questions-dmk-over-neet-assurance-before-delimitation",
     "kind": "news",
