@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-29T07:38:39.539Z",
-  "section": "news",
-  "sectionName": "News",
-  "time": "6:00 AM IST",
+  "at": "2026-12-29T11:34:35.134Z",
+  "section": "study",
+  "sectionName": "Study News",
+  "time": "9:00 AM IST",
   "added": 1,
-  "sectionUrl": "https://news.thunderstudy.online/",
+  "sectionUrl": "https://news.thunderstudy.online/study/",
   "briefingUrl": null,
   "items": [
     {
-      "title": "K. Jayakumar, former Kerala Chief Secretary, cremated with State honours",
-      "url": "https://news.thunderstudy.online/news/k-jayakumar-former-kerala-chief-secretary-cremated-with-state-honours/",
-      "category": "India",
+      "title": "CBSE CTET December answer key expected this week",
+      "url": "https://news.thunderstudy.online/study/cbse-ctet-december-answer-key-expected-this-week/",
+      "category": "CBSE",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/news/k-jayakumar-former-kerala-chief-secretary-cremated-with-state-honours/",
+    "https://news.thunderstudy.online/study/cbse-ctet-december-answer-key-expected-this-week/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",
