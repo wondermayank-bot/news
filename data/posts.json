@@ -1,5 +1,211 @@
 [
   {
+    "id": "briefing-news-2026-12-30",
+    "slug": "daily-briefing-30-december-2026",
+    "kind": "briefing",
+    "category": "briefing",
+    "title": "Daily Briefing: 3 stories to know on 30 December 2026",
+    "description": "Your 30 December 2026 news briefing: Google says hacker accessed code from two AI models; Speaker Birla to Name MPs Disrupting Obituary References; 2026…",
+    "quick": "Top stories on 30 December 2026: Google says hacker accessed code from two AI models; Speaker Birla to Name MPs Disrupting Obituary References; 2026 marked by floods, earthquakes, Ebola, heatwaves globally.",
+    "points": [
+      "Google says hacker accessed code from two AI models",
+      "Speaker Birla to Name MPs Disrupting Obituary References",
+      "2026 marked by floods, earthquakes, Ebola, heatwaves globally"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "google-says-hacker-accessed-code-from-two-ai-models",
+        "title": "Google says hacker accessed code from two AI models",
+        "description": "Google confirms a hacker accessed code from two of its AI models but did not clarify if model weights were copied.",
+        "category": "technology"
+      },
+      {
+        "slug": "speaker-birla-to-name-mps-disrupting-obituary-references",
+        "title": "Speaker Birla to Name MPs Disrupting Obituary References",
+        "description": "Speaker Om Birla says he will name MPs who disrupt the House during obituary references, as Parliament's Winter Session continues into its seventh day.",
+        "category": "india"
+      },
+      {
+        "slug": "2026-marked-by-floods-earthquakes-ebola-heatwaves-globally",
+        "title": "2026 marked by floods, earthquakes, Ebola, heatwaves globally",
+        "description": "A year-end review highlights major 2026 disasters including Nepal floods, Venezuela earthquakes, Congo Ebola outbreak, European heatwaves, and fatal…",
+        "category": "world"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top news stories on 30 December 2026?",
+        "a": "The top stories on 30 December 2026 are: Google says hacker accessed code from two AI models; Speaker Birla to Name MPs Disrupting Obituary References; 2026 marked by floods, earthquakes, Ebola, heatwaves globally."
+      },
+      {
+        "q": "When is the daily briefing published?",
+        "a": "The ThunderStudy News daily briefing is published every morning at 6:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "daily news briefing",
+      "today headlines",
+      "india news today",
+      "top stories"
+    ],
+    "date": "2026-12-30T06:57:25.513Z",
+    "updated": "2026-12-30T06:57:25.513Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "1502a67526",
+    "slug": "google-says-hacker-accessed-code-from-two-ai-models",
+    "kind": "news",
+    "category": "technology",
+    "title": "Google says hacker accessed code from two AI models",
+    "description": "Google confirms a hacker accessed code from two of its AI models but did not clarify if model weights were copied.",
+    "quick": "Google disclosed that a hacker gained access to code from two of its artificial intelligence models. The company did not specify which models were affected or whether the underlying model weights were also copied in the breach.",
+    "points": [
+      "Hacker accessed code from two Google AI models",
+      "Google confirmed the security breach",
+      "Company did not disclose which models were affected",
+      "Google did not address if model weights were copied"
+    ],
+    "body": [
+      "Google has acknowledged that a hacker accessed code from two of its artificial intelligence models. The company made the disclosure without naming the specific models involved.",
+      "In its statement, Google did not address whether the underlying model weights were copied during the intrusion. No further details about the scope or timing of the breach were provided."
+    ],
+    "faq": [
+      {
+        "q": "Which AI models were affected by the hack?",
+        "a": "Google did not disclose which models were accessed."
+      },
+      {
+        "q": "Were the model weights copied in the breach?",
+        "a": "Google did not address whether underlying model weights were copied."
+      }
+    ],
+    "keywords": [
+      "google",
+      "hacker",
+      "ai models",
+      "code breach",
+      "cybersecurity"
+    ],
+    "date": "2026-12-30T06:57:24.513Z",
+    "updated": "2026-12-30T06:57:24.513Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/technology/google-says-hacker-accessed-code-from-two-ai-models/article71871462.ece",
+      "title": "Google says hacker accessed code from two AI models",
+      "published": "2026-12-30T05:54:05.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "1914b1d600",
+    "slug": "speaker-birla-to-name-mps-disrupting-obituary-references",
+    "kind": "news",
+    "category": "india",
+    "title": "Speaker Birla to Name MPs Disrupting Obituary References",
+    "description": "Speaker Om Birla says he will name MPs who disrupt the House during obituary references, as Parliament's Winter Session continues into its seventh day.",
+    "quick": "On day seven of Parliament's Winter Session, Speaker Om Birla said he would name MPs who disrupt the House during obituary references. The government also told Parliament that very strong El Niño conditions, likely to last till March-May 2027, could hit wheat, mustard and lentil crops this Rabi season.",
+    "points": [
+      "Speaker Om Birla said MPs who disrupt the House during obituary references will be named.",
+      "The remark came on day seven of Parliament's Winter Session.",
+      "The government told Parliament that very strong El Niño conditions are likely to persist till March-May 2027.",
+      "Wheat, mustard and lentil crops may be affected this Rabi season, the government said."
+    ],
+    "body": [
+      "Speaker Om Birla said on Wednesday that he would name MPs who disrupt the House during obituary references. The statement came as Parliament's Winter Session entered its seventh day.",
+      "Separately, the government informed Parliament that very strong El Niño conditions are likely to persist till March-May 2027. It said wheat, mustard and lentil crops may be hit this Rabi season.",
+      "The remarks on obituary references concern the customary tributes paid to former members, a part of the sitting that the Speaker indicated should be kept free of disruption. The El Niño update matters to farmers and to readers tracking food crop output in the coming Rabi season."
+    ],
+    "faq": [
+      {
+        "q": "What did Speaker Om Birla say about disruptions in Parliament?",
+        "a": "He said he would name MPs who disrupt the House during obituary references."
+      },
+      {
+        "q": "Which crops may be affected by El Niño this Rabi season?",
+        "a": "The government told Parliament that wheat, mustard and lentil crops may be hit."
+      },
+      {
+        "q": "How long are El Niño conditions expected to last?",
+        "a": "The government said very strong El Niño conditions are likely to persist till March-May 2027."
+      }
+    ],
+    "keywords": [
+      "parliament winter session",
+      "om birla",
+      "obituary references",
+      "el nino",
+      "rabi crops",
+      "wheat mustard lentil"
+    ],
+    "date": "2026-12-30T06:54:24.513Z",
+    "updated": "2026-12-30T06:54:24.513Z",
+    "readMins": 2,
+    "model": "particle-ai/particle-1:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-30-2026/article71871175.ece",
+      "title": "Parliament Winter Session Day 7 LIVE: Will name MPs who disrupt House during obituary references, says Speaker Om Birla",
+      "published": "2026-12-30T06:43:56.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "86cd7586de",
+    "slug": "2026-marked-by-floods-earthquakes-ebola-heatwaves-globally",
+    "kind": "news",
+    "category": "world",
+    "title": "2026 marked by floods, earthquakes, Ebola, heatwaves globally",
+    "description": "A year-end review highlights major 2026 disasters including Nepal floods, Venezuela earthquakes, Congo Ebola outbreak, European heatwaves, and fatal…",
+    "quick": "In 2026, catastrophic floods hit Nepal, earthquakes killed thousands in Venezuela, an Ebola outbreak occurred in Congo, deadly heatwaves struck Europe, and multiple industrial and transport accidents caused fatalities worldwide, according to a year-end review.",
+    "points": [
+      "Catastrophic floods devastated Nepal in 2026.",
+      "Earthquakes in Venezuela killed thousands.",
+      "Ebola outbreak reported in Congo.",
+      "Deadly heatwaves affected Europe.",
+      "Fatal industrial and transport accidents occurred globally."
+    ],
+    "body": [
+      "The year 2026 witnessed a series of major disasters across multiple continents. Catastrophic floods struck Nepal, while powerful earthquakes in Venezuela claimed thousands of lives.",
+      "An Ebola outbreak emerged in Congo, and Europe experienced deadly heatwaves. Additionally, several industrial and transport accidents turned fatal, adding to the global toll.",
+      "The review underscores the widespread impact of natural and human-made calamities on communities worldwide during the year."
+    ],
+    "faq": [
+      {
+        "q": "What major disasters occurred in 2026?",
+        "a": "Major 2026 disasters included catastrophic floods in Nepal, deadly earthquakes in Venezuela, an Ebola outbreak in Congo, severe heatwaves in Europe, and fatal industrial and transport accidents globally."
+      },
+      {
+        "q": "How many people died in the Venezuela earthquakes?",
+        "a": "The source states earthquakes in Venezuela killed thousands but does not provide an exact death toll."
+      }
+    ],
+    "keywords": [
+      "2026 disasters",
+      "nepal floods",
+      "venezuela earthquakes",
+      "congo ebola",
+      "europe heatwaves",
+      "industrial accidents"
+    ],
+    "date": "2026-12-30T06:53:24.513Z",
+    "updated": "2026-12-30T06:53:24.513Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/world-disasters-accidents-natural-calamities-2026/article71871151.ece",
+      "title": "Disasters that shook the world in 2026",
+      "published": "2026-12-30T06:32:58.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "c5429db81a",
     "slug": "cbse-ctet-december-answer-key-expected-this-week",
     "kind": "news",

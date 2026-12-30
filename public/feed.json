@@ -9,6 +9,82 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/news/daily-briefing-30-december-2026/",
+      "url": "https://news.thunderstudy.online/news/daily-briefing-30-december-2026/",
+      "title": "Daily Briefing: 3 stories to know on 30 December 2026",
+      "summary": "Your 30 December 2026 news briefing: Google says hacker accessed code from two AI models; Speaker Birla to Name MPs Disrupting Obituary References; 2026…",
+      "content_text": "Top stories on 30 December 2026: Google says hacker accessed code from two AI models; Speaker Birla to Name MPs Disrupting Obituary References; 2026 marked by floods, earthquakes, Ebola, heatwaves globally.\n- Google says hacker accessed code from two AI models\n- Speaker Birla to Name MPs Disrupting Obituary References\n- 2026 marked by floods, earthquakes, Ebola, heatwaves globally",
+      "date_published": "2026-12-30T06:57:25.513Z",
+      "date_modified": "2026-12-30T06:57:25.513Z",
+      "tags": [
+        "Daily Briefing",
+        "daily news briefing",
+        "today headlines",
+        "india news today",
+        "top stories"
+      ],
+      "image": "https://news.thunderstudy.online/og/daily-briefing-30-december-2026.png"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/google-says-hacker-accessed-code-from-two-ai-models/",
+      "url": "https://news.thunderstudy.online/news/google-says-hacker-accessed-code-from-two-ai-models/",
+      "title": "Google says hacker accessed code from two AI models",
+      "summary": "Google confirms a hacker accessed code from two of its AI models but did not clarify if model weights were copied.",
+      "content_text": "Google disclosed that a hacker gained access to code from two of its artificial intelligence models. The company did not specify which models were affected or whether the underlying model weights were also copied in the breach.\n- Hacker accessed code from two Google AI models\n- Google confirmed the security breach\n- Company did not disclose which models were affected\n- Google did not address if model weights were copied",
+      "date_published": "2026-12-30T06:57:24.513Z",
+      "date_modified": "2026-12-30T06:57:24.513Z",
+      "tags": [
+        "Technology",
+        "google",
+        "hacker",
+        "ai models",
+        "code breach",
+        "cybersecurity"
+      ],
+      "image": "https://news.thunderstudy.online/og/google-says-hacker-accessed-code-from-two-ai-models.png",
+      "external_url": "https://www.thehindu.com/sci-tech/technology/google-says-hacker-accessed-code-from-two-ai-models/article71871462.ece"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/speaker-birla-to-name-mps-disrupting-obituary-references/",
+      "url": "https://news.thunderstudy.online/news/speaker-birla-to-name-mps-disrupting-obituary-references/",
+      "title": "Speaker Birla to Name MPs Disrupting Obituary References",
+      "summary": "Speaker Om Birla says he will name MPs who disrupt the House during obituary references, as Parliament's Winter Session continues into its seventh day.",
+      "content_text": "On day seven of Parliament's Winter Session, Speaker Om Birla said he would name MPs who disrupt the House during obituary references. The government also told Parliament that very strong El Niño conditions, likely to last till March-May 2027, could hit wheat, mustard and lentil crops this Rabi season.\n- Speaker Om Birla said MPs who disrupt the House during obituary references will be named.\n- The remark came on day seven of Parliament's Winter Session.\n- The government told Parliament that very strong El Niño conditions are likely to persist till March-May 2027.\n- Wheat, mustard and lentil crops may be affected this Rabi season, the government said.",
+      "date_published": "2026-12-30T06:54:24.513Z",
+      "date_modified": "2026-12-30T06:54:24.513Z",
+      "tags": [
+        "India",
+        "parliament winter session",
+        "om birla",
+        "obituary references",
+        "el nino",
+        "rabi crops",
+        "wheat mustard lentil"
+      ],
+      "image": "https://news.thunderstudy.online/og/speaker-birla-to-name-mps-disrupting-obituary-references.png",
+      "external_url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-30-2026/article71871175.ece"
+    },
+    {
+      "id": "https://news.thunderstudy.online/news/2026-marked-by-floods-earthquakes-ebola-heatwaves-globally/",
+      "url": "https://news.thunderstudy.online/news/2026-marked-by-floods-earthquakes-ebola-heatwaves-globally/",
+      "title": "2026 marked by floods, earthquakes, Ebola, heatwaves globally",
+      "summary": "A year-end review highlights major 2026 disasters including Nepal floods, Venezuela earthquakes, Congo Ebola outbreak, European heatwaves, and fatal…",
+      "content_text": "In 2026, catastrophic floods hit Nepal, earthquakes killed thousands in Venezuela, an Ebola outbreak occurred in Congo, deadly heatwaves struck Europe, and multiple industrial and transport accidents caused fatalities worldwide, according to a year-end review.\n- Catastrophic floods devastated Nepal in 2026.\n- Earthquakes in Venezuela killed thousands.\n- Ebola outbreak reported in Congo.\n- Deadly heatwaves affected Europe.\n- Fatal industrial and transport accidents occurred globally.",
+      "date_published": "2026-12-30T06:53:24.513Z",
+      "date_modified": "2026-12-30T06:53:24.513Z",
+      "tags": [
+        "World",
+        "2026 disasters",
+        "nepal floods",
+        "venezuela earthquakes",
+        "congo ebola",
+        "europe heatwaves",
+        "industrial accidents"
+      ],
+      "image": "https://news.thunderstudy.online/og/2026-marked-by-floods-earthquakes-ebola-heatwaves-globally.png",
+      "external_url": "https://www.thehindu.com/news/international/world-disasters-accidents-natural-calamities-2026/article71871151.ece"
+    },
+    {
       "id": "https://news.thunderstudy.online/study/cbse-ctet-december-answer-key-expected-this-week/",
       "url": "https://news.thunderstudy.online/study/cbse-ctet-december-answer-key-expected-this-week/",
       "title": "CBSE CTET December answer key expected this week",
@@ -667,82 +743,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/ibps-crnssbl-recruitment-of-junior-officers-clerical-grade-registration.png",
       "external_url": "https://ibpsreg.ibps.in/crnssbloct26/"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/daily-briefing-18-december-2026/",
-      "url": "https://news.thunderstudy.online/news/daily-briefing-18-december-2026/",
-      "title": "Daily Briefing: 3 stories to know on 18 December 2026",
-      "summary": "Your 18 December 2026 news briefing: Google requires sign-in to view multiple search result pages; Netflix secures U.S. broadcast rights for 2030 and 2034…",
-      "content_text": "Top stories on 18 December 2026: Google requires sign-in to view multiple search result pages; Netflix secures U.S. broadcast rights for 2030 and 2034 World Cups; Five women forced to do sit-ups for collecting wood in Madhya Pradesh; CM….\n- Google requires sign-in to view multiple search result pages\n- Netflix secures U.S. broadcast rights for 2030 and 2034 World Cups\n- Five women forced to do sit-ups for collecting wood in Madhya Pradesh; CM…",
-      "date_published": "2026-12-18T05:43:03.844Z",
-      "date_modified": "2026-12-18T05:43:03.844Z",
-      "tags": [
-        "Daily Briefing",
-        "daily news briefing",
-        "today headlines",
-        "india news today",
-        "top stories"
-      ],
-      "image": "https://news.thunderstudy.online/og/daily-briefing-18-december-2026.png"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/google-requires-sign-in-to-view-multiple-search-result-pages/",
-      "url": "https://news.thunderstudy.online/news/google-requires-sign-in-to-view-multiple-search-result-pages/",
-      "title": "Google requires sign-in to view multiple search result pages",
-      "summary": "Google now blocks users from browsing beyond the first page of search results unless they sign into a Google account.",
-      "content_text": "Google has started requiring users to sign into their Google accounts to view more than the first page of search results. A notice now blocks the screen when users attempt to navigate to subsequent pages, preventing access until authentication is completed.\n- Google blocks access to search result pages beyond the first\n- Users must sign into a Google account to continue browsing\n- A notice appears blocking the screen until sign-in completes\n- Change affects all users attempting multi-page searches",
-      "date_published": "2026-12-18T05:43:02.844Z",
-      "date_modified": "2026-12-18T05:43:02.844Z",
-      "tags": [
-        "Technology",
-        "google search",
-        "sign-in required",
-        "search results",
-        "authentication",
-        "google account"
-      ],
-      "image": "https://news.thunderstudy.online/og/google-requires-sign-in-to-view-multiple-search-result-pages.png",
-      "external_url": "https://www.thehindu.com/sci-tech/technology/google-makes-users-sign-in-to-view-more-search-results/article71829851.ece"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/netflix-secures-u-s-broadcast-rights-for-2030-and-2034-world-cups/",
-      "url": "https://news.thunderstudy.online/news/netflix-secures-u-s-broadcast-rights-for-2030-and-2034-world-cups/",
-      "title": "Netflix secures U.S. broadcast rights for 2030 and 2034 World Cups",
-      "summary": "FIFA awards Netflix U.S. broadcast rights for the 2030 and 2034 men's World Cups with a bid valued up to $4 billion, exceeding rivals by about $700 million.",
-      "content_text": "FIFA announced that Netflix won the U.S. broadcast rights for the 2030 and 2034 men's World Cups. The streaming service's bid was valued between $3.75 billion and $4 billion, approximately $700 million higher than competing offers.\n- Netflix wins U.S. broadcast rights for 2030 and 2034 men's World Cups\n- Winning bid valued between $3.75 billion and $4 billion\n- Bid exceeds rival offers by nearly $700 million\n- FIFA announced the decision on December 18, 2026",
-      "date_published": "2026-12-18T05:41:02.844Z",
-      "date_modified": "2026-12-18T05:41:02.844Z",
-      "tags": [
-        "Sports",
-        "netflix",
-        "fifa",
-        "world cup",
-        "broadcast rights",
-        "2030",
-        "2034"
-      ],
-      "image": "https://news.thunderstudy.online/og/netflix-secures-u-s-broadcast-rights-for-2030-and-2034-world-cups.png",
-      "external_url": "https://www.thehindu.com/sport/football/fifa-announces-netflix-wins-us-broadcast-rights-to-the-2030-and-2034-mens-world-cups/article71829894.ece"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/five-women-forced-to-do-sit-ups-for-collecting-wood-in-madhya-pradesh-cm/",
-      "url": "https://news.thunderstudy.online/news/five-women-forced-to-do-sit-ups-for-collecting-wood-in-madhya-pradesh-cm/",
-      "title": "Five women forced to do sit-ups for collecting wood in Madhya Pradesh; CM…",
-      "summary": "Madhya Pradesh Chief Minister orders investigation after video shows five women punished with sit-ups for collecting firewood; forest department assigns probe…",
-      "content_text": "A video circulated showing five women in Madhya Pradesh being forced to do sit-ups as punishment for collecting wood. The state Chief Minister ordered a probe, and the forest department directed Sub-Divisional Forest Officer Vinita Kurve of Baihar to investigate the incident.\n- Five women punished with sit-ups for collecting wood in Madhya Pradesh\n- Video of incident circulated on social media\n- Chief Minister ordered investigation into the matter\n- Forest department assigned probe to SDFO Vinita Kurve of Baihar",
-      "date_published": "2026-12-18T05:40:02.844Z",
-      "date_modified": "2026-12-18T05:40:02.844Z",
-      "tags": [
-        "India",
-        "madhya pradesh",
-        "women punished",
-        "sit-ups",
-        "collecting wood",
-        "cm probe",
-        "forest department"
-      ],
-      "image": "https://news.thunderstudy.online/og/five-women-forced-to-do-sit-ups-for-collecting-wood-in-madhya-pradesh-cm.png",
-      "external_url": "https://www.thehindu.com/news/national/madhya-pradesh/five-women-made-to-do-sit-ups-for-collecting-wood-in-mp-cm-orders-probe/article71829945.ece"
     }
   ]
 }

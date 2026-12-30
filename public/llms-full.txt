@@ -1,5 +1,52 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Daily Briefing: 3 stories to know on 30 December 2026
+URL: https://news.thunderstudy.online/news/daily-briefing-30-december-2026/
+Published: 2026-12-30T06:57:25.513Z
+Topic: Daily Briefing
+Quick answer: Top stories on 30 December 2026: Google says hacker accessed code from two AI models; Speaker Birla to Name MPs Disrupting Obituary References; 2026 marked by floods, earthquakes, Ebola, heatwaves globally.
+Key points:
+- Google says hacker accessed code from two AI models
+- Speaker Birla to Name MPs Disrupting Obituary References
+- 2026 marked by floods, earthquakes, Ebola, heatwaves globally
+
+## Google says hacker accessed code from two AI models
+URL: https://news.thunderstudy.online/news/google-says-hacker-accessed-code-from-two-ai-models/
+Published: 2026-12-30T06:57:24.513Z
+Topic: Technology
+Quick answer: Google disclosed that a hacker gained access to code from two of its artificial intelligence models. The company did not specify which models were affected or whether the underlying model weights were also copied in the breach.
+Key points:
+- Hacker accessed code from two Google AI models
+- Google confirmed the security breach
+- Company did not disclose which models were affected
+- Google did not address if model weights were copied
+Original source: The Hindu - https://www.thehindu.com/sci-tech/technology/google-says-hacker-accessed-code-from-two-ai-models/article71871462.ece
+
+## Speaker Birla to Name MPs Disrupting Obituary References
+URL: https://news.thunderstudy.online/news/speaker-birla-to-name-mps-disrupting-obituary-references/
+Published: 2026-12-30T06:54:24.513Z
+Topic: India
+Quick answer: On day seven of Parliament's Winter Session, Speaker Om Birla said he would name MPs who disrupt the House during obituary references. The government also told Parliament that very strong El Niño conditions, likely to last till March-May 2027, could hit wheat, mustard and lentil crops this Rabi season.
+Key points:
+- Speaker Om Birla said MPs who disrupt the House during obituary references will be named.
+- The remark came on day seven of Parliament's Winter Session.
+- The government told Parliament that very strong El Niño conditions are likely to persist till March-May 2027.
+- Wheat, mustard and lentil crops may be affected this Rabi season, the government said.
+Original source: The Hindu - https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-30-2026/article71871175.ece
+
+## 2026 marked by floods, earthquakes, Ebola, heatwaves globally
+URL: https://news.thunderstudy.online/news/2026-marked-by-floods-earthquakes-ebola-heatwaves-globally/
+Published: 2026-12-30T06:53:24.513Z
+Topic: World
+Quick answer: In 2026, catastrophic floods hit Nepal, earthquakes killed thousands in Venezuela, an Ebola outbreak occurred in Congo, deadly heatwaves struck Europe, and multiple industrial and transport accidents caused fatalities worldwide, according to a year-end review.
+Key points:
+- Catastrophic floods devastated Nepal in 2026.
+- Earthquakes in Venezuela killed thousands.
+- Ebola outbreak reported in Congo.
+- Deadly heatwaves affected Europe.
+- Fatal industrial and transport accidents occurred globally.
+Original source: The Hindu - https://www.thehindu.com/news/international/world-disasters-accidents-natural-calamities-2026/article71871151.ece
+
 ## CBSE CTET December answer key expected this week
 URL: https://news.thunderstudy.online/study/cbse-ctet-december-answer-key-expected-this-week/
 Published: 2026-12-29T11:20:21.725Z
@@ -636,50 +683,3 @@ Quick answer: Exam and job updates on 14 December 2026: SBI Careers: GM & CHIEF 
 Key points:
 - SBI Careers: GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE
 - CGBSE may reschedule Class 12 exams due to JEE Main clash
-
-## SBI Careers: GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE
-URL: https://news.thunderstudy.online/study/sbi-careers-gm-and-chief-ai-officer-interview-schedule/
-Published: 2026-12-14T05:15:09.746Z
-Topic: Banking
-Quick answer: SBI Careers has posted a new official notice titled "GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE". This page links to the official source so you can read the full details.
-Key points:
-- Issued by: SBI Careers
-- Notice title: GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE
-- Always confirm dates, eligibility and fees on the official website.
-Original source: SBI Careers - https://sbi.co.in/documents/77530/57941334/01122026_SCO_30_INT_SCH_GM+AI.pdf/49cbfade-c58e-82bf-ada9-9ed6a7ff3675?t=1796104653682
-
-## CGBSE may reschedule Class 12 exams due to JEE Main clash
-URL: https://news.thunderstudy.online/study/cgbse-may-reschedule-class-12-exams-due-to-jee-main-clash/
-Published: 2026-12-14T05:14:09.746Z
-Topic: JEE
-Quick answer: The Chhattisgarh Board of Secondary Education is likely to revise its Class 12 exam schedule for April 3-7, 2027, because those dates conflict with JEE Main Session 2. The board has not yet announced new dates.
-Key points:
-- CGBSE Class 12 exams in April 2027 may be rescheduled.
-- Overlap with JEE Main Session 2 prompts change.
-- Affected exams originally set for April 3-7, 2027.
-- Revised schedule not yet released.
-- Board has not confirmed new dates.
-Original source: Times of India - https://timesofindia.indiatimes.com/education/news/cgbse-class-12-board-exams-2027-chhattisgarh-board-likely-to-revise-dates-due-to-jee-main-session-2-clash/articleshow/136699996.cms
-
-## US Labor Department rejects Nasscom objections to H-1B wage rule
-URL: https://news.thunderstudy.online/news/us-labor-department-rejects-nasscom-objections-to-h-1b-wage-rule/
-Published: 2026-12-14T02:15:26.220Z
-Topic: Business
-Quick answer: The US Department of Labor has rejected objections from Indian IT industry body Nasscom to a proposed rule that would significantly increase minimum wage requirements for H-1B visa holders. The department stated that the rule's benefits outweigh the compliance costs for employers.
-Key points:
-- US Labor Department dismissed Nasscom's objections
-- Rule would raise H-1B minimum wages significantly
-- Department says benefits outweigh employer costs
-- Nasscom represents Indian IT industry interests
-Original source: Mint - https://www.livemint.com/companies/us-labor-department-dismisses-nasscom-s-h-1b-wage-increase-objections-11797146206962.html
-
-## Study Briefing: 4 exam and job updates for 13 December 2026
-URL: https://news.thunderstudy.online/study/study-briefing-13-december-2026/
-Published: 2026-12-13T05:32:56.978Z
-Topic: Study Briefing
-Quick answer: Exam and job updates on 13 December 2026: SBI Careers: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW); SBI Careers: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW); SBI Careers: INTERVIEW SCHEDULE; Indian student reflects on adapting to study in Australia.
-Key points:
-- SBI Careers: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)
-- SBI Careers: APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW)
-- SBI Careers: INTERVIEW SCHEDULE
-- Indian student reflects on adapting to study in Australia

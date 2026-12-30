@@ -1,21 +1,35 @@
 {
-  "at": "2026-12-29T11:34:35.134Z",
-  "section": "study",
-  "sectionName": "Study News",
-  "time": "9:00 AM IST",
-  "added": 1,
-  "sectionUrl": "https://news.thunderstudy.online/study/",
-  "briefingUrl": null,
+  "at": "2026-12-30T07:02:13.357Z",
+  "section": "news",
+  "sectionName": "News",
+  "time": "6:00 AM IST",
+  "added": 3,
+  "sectionUrl": "https://news.thunderstudy.online/",
+  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-30-december-2026/",
   "items": [
     {
-      "title": "CBSE CTET December answer key expected this week",
-      "url": "https://news.thunderstudy.online/study/cbse-ctet-december-answer-key-expected-this-week/",
-      "category": "CBSE",
+      "title": "Google says hacker accessed code from two AI models",
+      "url": "https://news.thunderstudy.online/news/google-says-hacker-accessed-code-from-two-ai-models/",
+      "category": "Technology",
+      "official": false
+    },
+    {
+      "title": "Speaker Birla to Name MPs Disrupting Obituary References",
+      "url": "https://news.thunderstudy.online/news/speaker-birla-to-name-mps-disrupting-obituary-references/",
+      "category": "India",
+      "official": false
+    },
+    {
+      "title": "2026 marked by floods, earthquakes, Ebola, heatwaves globally",
+      "url": "https://news.thunderstudy.online/news/2026-marked-by-floods-earthquakes-ebola-heatwaves-globally/",
+      "category": "World",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/cbse-ctet-december-answer-key-expected-this-week/",
+    "https://news.thunderstudy.online/news/google-says-hacker-accessed-code-from-two-ai-models/",
+    "https://news.thunderstudy.online/news/speaker-birla-to-name-mps-disrupting-obituary-references/",
+    "https://news.thunderstudy.online/news/2026-marked-by-floods-earthquakes-ebola-heatwaves-globally/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",
