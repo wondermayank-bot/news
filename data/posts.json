@@ -1,5 +1,150 @@
 [
   {
+    "id": "briefing-study-2026-12-30",
+    "slug": "study-briefing-30-december-2026",
+    "kind": "briefing",
+    "category": "study-briefing",
+    "title": "Study Briefing: 2 exam and job updates for 30 December 2026",
+    "description": "Your 30 December 2026 study briefing: CBSE 2027: Students confused over improvement vs compartment exams; RBI 14-day repo auction sees ₹84,625 crore bids at…",
+    "quick": "Exam and job updates on 30 December 2026: CBSE 2027: Students confused over improvement vs compartment exams; RBI 14-day repo auction sees ₹84,625 crore bids at 6.01% rate.",
+    "points": [
+      "CBSE 2027: Students confused over improvement vs compartment exams",
+      "RBI 14-day repo auction sees ₹84,625 crore bids at 6.01% rate"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "cbse-2027-students-confused-over-improvement-vs-compartment-exams",
+        "title": "CBSE 2027: Students confused over improvement vs compartment exams",
+        "description": "As CBSE 2027 board exams near, students remain unclear about the difference between improvement and compartment examinations.",
+        "category": "cbse"
+      },
+      {
+        "slug": "rbi-14-day-repo-auction-sees-84-625-crore-bids-at-6-01-rate",
+        "title": "RBI 14-day repo auction sees ₹84,625 crore bids at 6.01% rate",
+        "description": "RBI's 14-day variable rate repo auction on December 30 allotted ₹84,625 crore at 6.01% cut-off rate against ₹1.5 lakh crore notified amount.",
+        "category": "banking"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top exam and job updates on 30 December 2026?",
+        "a": "The top exam and job updates on 30 December 2026 are: CBSE 2027: Students confused over improvement vs compartment exams; RBI 14-day repo auction sees ₹84,625 crore bids at 6.01% rate."
+      },
+      {
+        "q": "When is the study briefing published?",
+        "a": "The ThunderStudy News study briefing is published every morning at 9:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "study news",
+      "exam updates today",
+      "govt exam notices",
+      "study briefing"
+    ],
+    "date": "2026-12-30T11:00:00.832Z",
+    "updated": "2026-12-30T11:00:00.832Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "61587f5797",
+    "slug": "cbse-2027-students-confused-over-improvement-vs-compartment-exams",
+    "kind": "news",
+    "category": "cbse",
+    "title": "CBSE 2027: Students confused over improvement vs compartment exams",
+    "description": "As CBSE 2027 board exams near, students remain unclear about the difference between improvement and compartment examinations.",
+    "quick": "With CBSE 2027 board exams approaching, students are confused about the distinction between improvement and compartment exams. Both offer additional chances after main exams, but the specific differences remain unclear to many.",
+    "points": [
+      "CBSE 2027 board exams are approaching",
+      "Students confused about improvement vs compartment exams",
+      "Both exams provide additional opportunities after main exams"
+    ],
+    "body": [
+      "As the CBSE Board Exams 2027 draw near, students are uncertain about the difference between improvement and compartment examinations. The confusion persists despite both options giving students another chance after the main exams.",
+      "The board has not clarified the specific distinctions between the two exam types in recent communications, leaving many students unsure which option applies to their situation."
+    ],
+    "faq": [
+      {
+        "q": "What is the difference between CBSE improvement and compartment exams?",
+        "a": "The source does not specify the differences, only that students are confused about them and both provide additional opportunities after main exams."
+      },
+      {
+        "q": "When do CBSE 2027 board exams start?",
+        "a": "The source states the exams are about to start but does not give an exact date."
+      }
+    ],
+    "keywords": [
+      "cbse 2027",
+      "improvement exam",
+      "compartment exam",
+      "board exams",
+      "students"
+    ],
+    "date": "2026-12-30T10:56:59.832Z",
+    "updated": "2026-12-30T10:56:59.832Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "Times Now",
+      "url": "https://www.timesnownews.com/education/cbse-boards-2027-difference-between-improvement-and-compartment-exams-article-156736170",
+      "title": "CBSE Boards 2027: Difference Between Improvement And Compartment Exams",
+      "published": "2026-12-29T06:14:50Z",
+      "official": false
+    }
+  },
+  {
+    "id": "8b372e023c",
+    "slug": "rbi-14-day-repo-auction-sees-84-625-crore-bids-at-6-01-rate",
+    "kind": "news",
+    "category": "banking",
+    "title": "RBI 14-day repo auction sees ₹84,625 crore bids at 6.01% rate",
+    "description": "RBI's 14-day variable rate repo auction on December 30 allotted ₹84,625 crore at 6.01% cut-off rate against ₹1.5 lakh crore notified amount.",
+    "quick": "The Reserve Bank of India conducted a 14-day variable rate repo auction on December 30, 2026. Banks bid for ₹84,625 crore against a notified amount of ₹1.5 lakh crore. The full bid amount was allotted at a cut-off and weighted average rate of 6.01%.",
+    "points": [
+      "14-day VRR auction held on December 30, 2026",
+      "Notified amount was ₹1.5 lakh crore",
+      "Bids received totalled ₹84,625 crore",
+      "Full amount allotted at 6.01% cut-off rate",
+      "Weighted average rate also 6.01%"
+    ],
+    "body": [
+      "The Reserve Bank of India held a 14-day variable rate repo auction on December 30, 2026. The central bank had notified an amount of ₹1.5 lakh crore for the operation.",
+      "Banks submitted bids worth ₹84,625 crore, which was less than the notified amount. The RBI allotted the entire bid amount at a cut-off rate of 6.01%.",
+      "The weighted average rate matched the cut-off rate at 6.01%. No partial allotment was required as all bids at the cut-off rate were fully accepted."
+    ],
+    "faq": [
+      {
+        "q": "What was the cut-off rate for the 14-day VRR auction on December 30, 2026?",
+        "a": "The cut-off rate was 6.01%."
+      },
+      {
+        "q": "How much liquidity was injected through this auction?",
+        "a": "₹84,625 crore was allotted to banks."
+      }
+    ],
+    "keywords": [
+      "rbi",
+      "repo auction",
+      "variable rate repo",
+      "liquidity",
+      "banking",
+      "monetary policy"
+    ],
+    "date": "2026-12-30T10:54:59.832Z",
+    "updated": "2026-12-30T10:54:59.832Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "RBI",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285",
+      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 30, 2026",
+      "published": "2026-12-30T10:20:00.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-news-2026-12-30",
     "slug": "daily-briefing-30-december-2026",
     "kind": "briefing",

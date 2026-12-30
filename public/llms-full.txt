@@ -1,5 +1,38 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Study Briefing: 2 exam and job updates for 30 December 2026
+URL: https://news.thunderstudy.online/study/study-briefing-30-december-2026/
+Published: 2026-12-30T11:00:00.832Z
+Topic: Study Briefing
+Quick answer: Exam and job updates on 30 December 2026: CBSE 2027: Students confused over improvement vs compartment exams; RBI 14-day repo auction sees ₹84,625 crore bids at 6.01% rate.
+Key points:
+- CBSE 2027: Students confused over improvement vs compartment exams
+- RBI 14-day repo auction sees ₹84,625 crore bids at 6.01% rate
+
+## CBSE 2027: Students confused over improvement vs compartment exams
+URL: https://news.thunderstudy.online/study/cbse-2027-students-confused-over-improvement-vs-compartment-exams/
+Published: 2026-12-30T10:56:59.832Z
+Topic: CBSE
+Quick answer: With CBSE 2027 board exams approaching, students are confused about the distinction between improvement and compartment exams. Both offer additional chances after main exams, but the specific differences remain unclear to many.
+Key points:
+- CBSE 2027 board exams are approaching
+- Students confused about improvement vs compartment exams
+- Both exams provide additional opportunities after main exams
+Original source: Times Now - https://www.timesnownews.com/education/cbse-boards-2027-difference-between-improvement-and-compartment-exams-article-156736170
+
+## RBI 14-day repo auction sees ₹84,625 crore bids at 6.01% rate
+URL: https://news.thunderstudy.online/study/rbi-14-day-repo-auction-sees-84-625-crore-bids-at-6-01-rate/
+Published: 2026-12-30T10:54:59.832Z
+Topic: Banking
+Quick answer: The Reserve Bank of India conducted a 14-day variable rate repo auction on December 30, 2026. Banks bid for ₹84,625 crore against a notified amount of ₹1.5 lakh crore. The full bid amount was allotted at a cut-off and weighted average rate of 6.01%.
+Key points:
+- 14-day VRR auction held on December 30, 2026
+- Notified amount was ₹1.5 lakh crore
+- Bids received totalled ₹84,625 crore
+- Full amount allotted at 6.01% cut-off rate
+- Weighted average rate also 6.01%
+Original source: RBI - https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285
+
 ## Daily Briefing: 3 stories to know on 30 December 2026
 URL: https://news.thunderstudy.online/news/daily-briefing-30-december-2026/
 Published: 2026-12-30T06:57:25.513Z
@@ -650,36 +683,3 @@ Quick answer: Top stories on 15 December 2026: Families clash with police near B
 Key points:
 - Families clash with police near Bengal mine where workers trapped
 - Colombia cuts diplomatic ties with Cuba and Nicaragua
-
-## Families clash with police near Bengal mine where workers trapped
-URL: https://news.thunderstudy.online/news/families-clash-with-police-near-bengal-mine-where-workers-trapped/
-Published: 2026-12-15T02:10:12.464Z
-Topic: India
-Quick answer: Families of workers trapped in a mine at Chinakuri near Asansol clashed with police while demanding answers. Authorities imposed prohibitory orders to prevent large gatherings. Relatives accuse mine operators of neglecting safety precautions.
-Key points:
-- Workers trapped in Chinakuri mine near Asansol
-- Families protest and clash with police
-- Prohibitory orders ban large gatherings
-- Operators accused of safety failures
-Original source: The Hindu - https://www.thehindu.com/news/national/west-bengal/sleepless-night-anxious-wait-families-keep-vigil-as-48-workers-remain-trapped-in-asansol-mine/article71812671.ece
-
-## Colombia cuts diplomatic ties with Cuba and Nicaragua
-URL: https://news.thunderstudy.online/news/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/
-Published: 2026-12-15T02:09:12.464Z
-Topic: World
-Quick answer: Colombia's president announced the severing of diplomatic relations with Cuba and Nicaragua, citing alleged human rights violations in both leftist-led nations. Cuban and Nicaraguan diplomatic personnel were given a 24-hour deadline to depart Colombia.
-Key points:
-- Colombia severs diplomatic relations with Cuba and Nicaragua
-- President cites alleged human rights violations in both countries
-- Cuban and Nicaraguan diplomats ordered to leave within 24 hours
-- Cuba and Nicaragua described as leftist-led governments
-Original source: The Hindu - https://www.thehindu.com/news/international/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-president/article71816367.ece
-
-## Study Briefing: 2 exam and job updates for 14 December 2026
-URL: https://news.thunderstudy.online/study/study-briefing-14-december-2026/
-Published: 2026-12-14T05:15:10.746Z
-Topic: Study Briefing
-Quick answer: Exam and job updates on 14 December 2026: SBI Careers: GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE; CGBSE may reschedule Class 12 exams due to JEE Main clash.
-Key points:
-- SBI Careers: GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE
-- CGBSE may reschedule Class 12 exams due to JEE Main clash

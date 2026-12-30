@@ -1,35 +1,28 @@
 {
-  "at": "2026-12-30T07:02:13.357Z",
-  "section": "news",
-  "sectionName": "News",
-  "time": "6:00 AM IST",
-  "added": 3,
-  "sectionUrl": "https://news.thunderstudy.online/",
-  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-30-december-2026/",
+  "at": "2026-12-30T11:08:25.203Z",
+  "section": "study",
+  "sectionName": "Study News",
+  "time": "9:00 AM IST",
+  "added": 2,
+  "sectionUrl": "https://news.thunderstudy.online/study/",
+  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-30-december-2026/",
   "items": [
     {
-      "title": "Google says hacker accessed code from two AI models",
-      "url": "https://news.thunderstudy.online/news/google-says-hacker-accessed-code-from-two-ai-models/",
-      "category": "Technology",
+      "title": "CBSE 2027: Students confused over improvement vs compartment exams",
+      "url": "https://news.thunderstudy.online/study/cbse-2027-students-confused-over-improvement-vs-compartment-exams/",
+      "category": "CBSE",
       "official": false
     },
     {
-      "title": "Speaker Birla to Name MPs Disrupting Obituary References",
-      "url": "https://news.thunderstudy.online/news/speaker-birla-to-name-mps-disrupting-obituary-references/",
-      "category": "India",
-      "official": false
-    },
-    {
-      "title": "2026 marked by floods, earthquakes, Ebola, heatwaves globally",
-      "url": "https://news.thunderstudy.online/news/2026-marked-by-floods-earthquakes-ebola-heatwaves-globally/",
-      "category": "World",
+      "title": "RBI 14-day repo auction sees ₹84,625 crore bids at 6.01% rate",
+      "url": "https://news.thunderstudy.online/study/rbi-14-day-repo-auction-sees-84-625-crore-bids-at-6-01-rate/",
+      "category": "Banking",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/news/google-says-hacker-accessed-code-from-two-ai-models/",
-    "https://news.thunderstudy.online/news/speaker-birla-to-name-mps-disrupting-obituary-references/",
-    "https://news.thunderstudy.online/news/2026-marked-by-floods-earthquakes-ebola-heatwaves-globally/",
+    "https://news.thunderstudy.online/study/cbse-2027-students-confused-over-improvement-vs-compartment-exams/",
+    "https://news.thunderstudy.online/study/rbi-14-day-repo-auction-sees-84-625-crore-bids-at-6-01-rate/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",
