@@ -1,35 +1,42 @@
 {
-  "at": "2026-12-31T07:05:08.378Z",
-  "section": "news",
-  "sectionName": "News",
-  "time": "6:00 AM IST",
-  "added": 3,
-  "sectionUrl": "https://news.thunderstudy.online/",
-  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-31-december-2026/",
+  "at": "2026-12-31T11:24:33.673Z",
+  "section": "study",
+  "sectionName": "Study News",
+  "time": "9:00 AM IST",
+  "added": 4,
+  "sectionUrl": "https://news.thunderstudy.online/study/",
+  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-31-december-2026/",
   "items": [
     {
-      "title": "England batter Asa Tribe avoids vision loss after Christmas Eve surgery",
-      "url": "https://news.thunderstudy.online/news/england-batter-asa-tribe-avoids-vision-loss-after-christmas-eve-surgery/",
-      "category": "Sports",
-      "official": false
+      "title": "IBPS: NABFID Recruitment of Officers (Senior Analyst Grade) On Full Term…",
+      "url": "https://news.thunderstudy.online/study/ibps-nabfid-recruitment-of-officers-senior-analyst-grade-on-full-term/",
+      "category": "Banking",
+      "official": true
     },
     {
-      "title": "Government says serving CEC on delimitation panel is long-standing norm",
-      "url": "https://news.thunderstudy.online/news/government-says-serving-cec-on-delimitation-panel-is-long-standing-norm/",
-      "category": "India",
-      "official": false
+      "title": "IBPS: NABFID Recruitment of Officers (Senior Analyst Grade) on Fixed Term…",
+      "url": "https://news.thunderstudy.online/study/ibps-nabfid-recruitment-of-officers-senior-analyst-grade-on-fixed-term/",
+      "category": "Banking",
+      "official": true
     },
     {
-      "title": "Russia-Ukraine New Year ceasefire appears to hold",
-      "url": "https://news.thunderstudy.online/news/russia-ukraine-new-year-ceasefire-appears-to-hold/",
-      "category": "World",
+      "title": "IBPS: OICL Recruitment of 596 Administrative Officers (Scale-I) Registration…",
+      "url": "https://news.thunderstudy.online/study/ibps-oicl-recruitment-of-596-administrative-officers-scale-i/",
+      "category": "Banking",
+      "official": true
+    },
+    {
+      "title": "CBSE Class 10 gets two board exams, NEET UG re-conducted in 2026",
+      "url": "https://news.thunderstudy.online/study/cbse-class-10-gets-two-board-exams-neet-ug-re-conducted-in-2026/",
+      "category": "CBSE",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/news/england-batter-asa-tribe-avoids-vision-loss-after-christmas-eve-surgery/",
-    "https://news.thunderstudy.online/news/government-says-serving-cec-on-delimitation-panel-is-long-standing-norm/",
-    "https://news.thunderstudy.online/news/russia-ukraine-new-year-ceasefire-appears-to-hold/",
+    "https://news.thunderstudy.online/study/ibps-nabfid-recruitment-of-officers-senior-analyst-grade-on-full-term/",
+    "https://news.thunderstudy.online/study/ibps-nabfid-recruitment-of-officers-senior-analyst-grade-on-fixed-term/",
+    "https://news.thunderstudy.online/study/ibps-oicl-recruitment-of-596-administrative-officers-scale-i/",
+    "https://news.thunderstudy.online/study/cbse-class-10-gets-two-board-exams-neet-ug-re-conducted-in-2026/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",
