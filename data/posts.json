@@ -1,5 +1,202 @@
 [
   {
+    "id": "briefing-news-2026-12-31",
+    "slug": "daily-briefing-31-december-2026",
+    "kind": "briefing",
+    "category": "briefing",
+    "title": "Daily Briefing: 3 stories to know on 31 December 2026",
+    "description": "Your 31 December 2026 news briefing: England batter Asa Tribe avoids vision loss after Christmas Eve surgery; Government says serving CEC on delimitation…",
+    "quick": "Top stories on 31 December 2026: England batter Asa Tribe avoids vision loss after Christmas Eve surgery; Government says serving CEC on delimitation panel is long-standing norm; Russia-Ukraine New Year ceasefire appears to hold.",
+    "points": [
+      "England batter Asa Tribe avoids vision loss after Christmas Eve surgery",
+      "Government says serving CEC on delimitation panel is long-standing norm",
+      "Russia-Ukraine New Year ceasefire appears to hold"
+    ],
+    "body": [],
+    "items": [
+      {
+        "slug": "england-batter-asa-tribe-avoids-vision-loss-after-christmas-eve-surgery",
+        "title": "England batter Asa Tribe avoids vision loss after Christmas Eve surgery",
+        "description": "England cricketer Asa Tribe reveals emergency surgery on Christmas Eve prevented potential sight loss in his right eye.",
+        "category": "sports"
+      },
+      {
+        "slug": "government-says-serving-cec-on-delimitation-panel-is-long-standing-norm",
+        "title": "Government says serving CEC on delimitation panel is long-standing norm",
+        "description": "Government sources state including the Chief Election Commissioner in delimitation panels has been standard practice since Independence, as a new panel is…",
+        "category": "india"
+      },
+      {
+        "slug": "russia-ukraine-new-year-ceasefire-appears-to-hold",
+        "title": "Russia-Ukraine New Year ceasefire appears to hold",
+        "description": "A New Year ceasefire between Russia and Ukraine appears to be holding until the evening of 1 January following deadly strikes from both sides.",
+        "category": "world"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the top news stories on 31 December 2026?",
+        "a": "The top stories on 31 December 2026 are: England batter Asa Tribe avoids vision loss after Christmas Eve surgery; Government says serving CEC on delimitation panel is long-standing norm; Russia-Ukraine New Year ceasefire appears to hold."
+      },
+      {
+        "q": "When is the daily briefing published?",
+        "a": "The ThunderStudy News daily briefing is published every morning at 6:00 AM IST."
+      }
+    ],
+    "keywords": [
+      "daily news briefing",
+      "today headlines",
+      "india news today",
+      "top stories"
+    ],
+    "date": "2026-12-31T06:59:21.216Z",
+    "updated": "2026-12-31T06:59:21.216Z",
+    "readMins": 2,
+    "model": "compiled",
+    "source": null
+  },
+  {
+    "id": "c9d6a8d725",
+    "slug": "england-batter-asa-tribe-avoids-vision-loss-after-christmas-eve-surgery",
+    "kind": "news",
+    "category": "sports",
+    "title": "England batter Asa Tribe avoids vision loss after Christmas Eve surgery",
+    "description": "England cricketer Asa Tribe reveals emergency surgery on Christmas Eve prevented potential sight loss in his right eye.",
+    "quick": "England batter Asa Tribe underwent emergency surgery on Christmas Eve. He says the operation prevented him from losing some sight in his right eye. The cricketer disclosed the medical issue publicly on December 31.",
+    "points": [
+      "Asa Tribe is an England batter",
+      "He had emergency surgery on Christmas Eve",
+      "Surgery prevented potential sight loss in right eye",
+      "He revealed this information on December 31"
+    ],
+    "body": [
+      "England batter Asa Tribe underwent emergency surgery on Christmas Eve to address an eye condition. The cricketer stated that without the operation, he could have lost some sight in his right eye.",
+      "Tribe made the disclosure on December 31, revealing the seriousness of the medical situation. The surgery took place on December 24, and the player credited it with preserving his vision."
+    ],
+    "faq": [
+      {
+        "q": "What happened to Asa Tribe's eye?",
+        "a": "He could have lost some sight in his right eye without emergency surgery."
+      },
+      {
+        "q": "When did Asa Tribe have the surgery?",
+        "a": "The emergency surgery took place on Christmas Eve."
+      }
+    ],
+    "keywords": [
+      "asa tribe",
+      "england cricket",
+      "eye surgery",
+      "christmas eve",
+      "vision loss"
+    ],
+    "date": "2026-12-31T06:58:20.216Z",
+    "updated": "2026-12-31T06:58:20.216Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
+      "title": "Tribe could have lost some sight in right eye without Christmas operation",
+      "published": "2026-12-31T06:23:35.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "05c04198d2",
+    "slug": "government-says-serving-cec-on-delimitation-panel-is-long-standing-norm",
+    "kind": "news",
+    "category": "india",
+    "title": "Government says serving CEC on delimitation panel is long-standing norm",
+    "description": "Government sources state including the Chief Election Commissioner in delimitation panels has been standard practice since Independence, as a new panel is…",
+    "quick": "Government sources said having a serving Chief Election Commissioner on delimitation panels has been the norm since Independence. An official notification named retired Supreme Court judge Satish Chandra Sharma as chairperson of the new panel, with CEC Gyanesh Kumar as ex-officio member.",
+    "points": [
+      "Serving CEC on delimitation panel called norm since 1947",
+      "Retired SC judge Satish Chandra Sharma named panel chairperson",
+      "CEC Gyanesh Kumar appointed as ex-officio member",
+      "Official notification confirms panel composition"
+    ],
+    "body": [
+      "Government sources stated that including a serving Chief Election Commissioner in delimitation panels has been standard practice since Independence. The remark comes as a new delimitation panel is constituted.",
+      "An official notification named retired Supreme Court judge Satish Chandra Sharma as the chairperson of the panel. Chief Election Commissioner Gyanesh Kumar will serve as an ex-officio member of the body."
+    ],
+    "faq": [
+      {
+        "q": "Who will chair the new delimitation panel?",
+        "a": "Retired Supreme Court judge Satish Chandra Sharma will chair the panel."
+      },
+      {
+        "q": "What role will the CEC have in the panel?",
+        "a": "CEC Gyanesh Kumar will serve as an ex-officio member of the delimitation panel."
+      }
+    ],
+    "keywords": [
+      "delimitation panel",
+      "chief election commissioner",
+      "satish chandra sharma",
+      "gyanesh kumar",
+      "government sources"
+    ],
+    "date": "2026-12-31T06:57:20.216Z",
+    "updated": "2026-12-31T06:57:20.216Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/serving-cec-on-delimitation-panel-has-been-norm-since-independence-say-government-sources/article71875653.ece",
+      "title": "Serving CEC on delimitation panel has been norm since Independence, say government sources",
+      "published": "2026-12-31T06:53:23.000Z",
+      "official": false
+    }
+  },
+  {
+    "id": "201de138a4",
+    "slug": "russia-ukraine-new-year-ceasefire-appears-to-hold",
+    "kind": "news",
+    "category": "world",
+    "title": "Russia-Ukraine New Year ceasefire appears to hold",
+    "description": "A New Year ceasefire between Russia and Ukraine appears to be holding until the evening of 1 January following deadly strikes from both sides.",
+    "quick": "A New Year ceasefire between Russia and Ukraine appears to be holding as of 31 December. The truce is scheduled to last until the evening of 1 January and comes after deadly strikes were carried out by both sides in the conflict.",
+    "points": [
+      "Ceasefire between Russia and Ukraine began for New Year",
+      "Truce appears to be holding as of 31 December",
+      "Ceasefire scheduled to last until evening of 1 January",
+      "Follows deadly strikes from both Russia and Ukraine"
+    ],
+    "body": [
+      "A New Year ceasefire between Russia and Ukraine appears to be holding as of 31 December. The truce began amid the ongoing conflict between the two nations.",
+      "According to reports, the ceasefire is due to remain in place until the evening of 1 January. It follows deadly strikes carried out by both sides prior to the truce.",
+      "The temporary halt in fighting offers a brief pause in hostilities during the New Year period. Whether the ceasefire extends beyond 1 January remains uncertain."
+    ],
+    "faq": [
+      {
+        "q": "When does the Russia-Ukraine New Year ceasefire end?",
+        "a": "The ceasefire is scheduled to remain in place until the evening of 1 January."
+      },
+      {
+        "q": "What led to the New Year ceasefire between Russia and Ukraine?",
+        "a": "The truce follows deadly strikes carried out by both Russia and Ukraine."
+      }
+    ],
+    "keywords": [
+      "russia ukraine ceasefire",
+      "new year truce",
+      "russia ukraine conflict",
+      "ceasefire 2026"
+    ],
+    "date": "2026-12-31T06:56:20.216Z",
+    "updated": "2026-12-31T06:56:20.216Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "title": "New year ceasefire between Russia and Ukraine appears to hold",
+      "published": "2026-12-31T06:49:42.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-study-2026-12-30",
     "slug": "study-briefing-30-december-2026",
     "kind": "briefing",

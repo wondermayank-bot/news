@@ -1,28 +1,35 @@
 {
-  "at": "2026-12-30T11:08:25.203Z",
-  "section": "study",
-  "sectionName": "Study News",
-  "time": "9:00 AM IST",
-  "added": 2,
-  "sectionUrl": "https://news.thunderstudy.online/study/",
-  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-30-december-2026/",
+  "at": "2026-12-31T07:05:08.378Z",
+  "section": "news",
+  "sectionName": "News",
+  "time": "6:00 AM IST",
+  "added": 3,
+  "sectionUrl": "https://news.thunderstudy.online/",
+  "briefingUrl": "https://news.thunderstudy.online/news/daily-briefing-31-december-2026/",
   "items": [
     {
-      "title": "CBSE 2027: Students confused over improvement vs compartment exams",
-      "url": "https://news.thunderstudy.online/study/cbse-2027-students-confused-over-improvement-vs-compartment-exams/",
-      "category": "CBSE",
+      "title": "England batter Asa Tribe avoids vision loss after Christmas Eve surgery",
+      "url": "https://news.thunderstudy.online/news/england-batter-asa-tribe-avoids-vision-loss-after-christmas-eve-surgery/",
+      "category": "Sports",
       "official": false
     },
     {
-      "title": "RBI 14-day repo auction sees ₹84,625 crore bids at 6.01% rate",
-      "url": "https://news.thunderstudy.online/study/rbi-14-day-repo-auction-sees-84-625-crore-bids-at-6-01-rate/",
-      "category": "Banking",
+      "title": "Government says serving CEC on delimitation panel is long-standing norm",
+      "url": "https://news.thunderstudy.online/news/government-says-serving-cec-on-delimitation-panel-is-long-standing-norm/",
+      "category": "India",
+      "official": false
+    },
+    {
+      "title": "Russia-Ukraine New Year ceasefire appears to hold",
+      "url": "https://news.thunderstudy.online/news/russia-ukraine-new-year-ceasefire-appears-to-hold/",
+      "category": "World",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/cbse-2027-students-confused-over-improvement-vs-compartment-exams/",
-    "https://news.thunderstudy.online/study/rbi-14-day-repo-auction-sees-84-625-crore-bids-at-6-01-rate/",
+    "https://news.thunderstudy.online/news/england-batter-asa-tribe-avoids-vision-loss-after-christmas-eve-surgery/",
+    "https://news.thunderstudy.online/news/government-says-serving-cec-on-delimitation-panel-is-long-standing-norm/",
+    "https://news.thunderstudy.online/news/russia-ukraine-new-year-ceasefire-appears-to-hold/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",

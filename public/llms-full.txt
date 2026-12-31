@@ -1,5 +1,51 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Daily Briefing: 3 stories to know on 31 December 2026
+URL: https://news.thunderstudy.online/news/daily-briefing-31-december-2026/
+Published: 2026-12-31T06:59:21.216Z
+Topic: Daily Briefing
+Quick answer: Top stories on 31 December 2026: England batter Asa Tribe avoids vision loss after Christmas Eve surgery; Government says serving CEC on delimitation panel is long-standing norm; Russia-Ukraine New Year ceasefire appears to hold.
+Key points:
+- England batter Asa Tribe avoids vision loss after Christmas Eve surgery
+- Government says serving CEC on delimitation panel is long-standing norm
+- Russia-Ukraine New Year ceasefire appears to hold
+
+## England batter Asa Tribe avoids vision loss after Christmas Eve surgery
+URL: https://news.thunderstudy.online/news/england-batter-asa-tribe-avoids-vision-loss-after-christmas-eve-surgery/
+Published: 2026-12-31T06:58:20.216Z
+Topic: Sports
+Quick answer: England batter Asa Tribe underwent emergency surgery on Christmas Eve. He says the operation prevented him from losing some sight in his right eye. The cricketer disclosed the medical issue publicly on December 31.
+Key points:
+- Asa Tribe is an England batter
+- He had emergency surgery on Christmas Eve
+- Surgery prevented potential sight loss in right eye
+- He revealed this information on December 31
+Original source: BBC Sport - https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss
+
+## Government says serving CEC on delimitation panel is long-standing norm
+URL: https://news.thunderstudy.online/news/government-says-serving-cec-on-delimitation-panel-is-long-standing-norm/
+Published: 2026-12-31T06:57:20.216Z
+Topic: India
+Quick answer: Government sources said having a serving Chief Election Commissioner on delimitation panels has been the norm since Independence. An official notification named retired Supreme Court judge Satish Chandra Sharma as chairperson of the new panel, with CEC Gyanesh Kumar as ex-officio member.
+Key points:
+- Serving CEC on delimitation panel called norm since 1947
+- Retired SC judge Satish Chandra Sharma named panel chairperson
+- CEC Gyanesh Kumar appointed as ex-officio member
+- Official notification confirms panel composition
+Original source: The Hindu - https://www.thehindu.com/news/national/serving-cec-on-delimitation-panel-has-been-norm-since-independence-say-government-sources/article71875653.ece
+
+## Russia-Ukraine New Year ceasefire appears to hold
+URL: https://news.thunderstudy.online/news/russia-ukraine-new-year-ceasefire-appears-to-hold/
+Published: 2026-12-31T06:56:20.216Z
+Topic: World
+Quick answer: A New Year ceasefire between Russia and Ukraine appears to be holding as of 31 December. The truce is scheduled to last until the evening of 1 January and comes after deadly strikes were carried out by both sides in the conflict.
+Key points:
+- Ceasefire between Russia and Ukraine began for New Year
+- Truce appears to be holding as of 31 December
+- Ceasefire scheduled to last until evening of 1 January
+- Follows deadly strikes from both Russia and Ukraine
+Original source: BBC News - https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss
+
 ## Study Briefing: 2 exam and job updates for 30 December 2026
 URL: https://news.thunderstudy.online/study/study-briefing-30-december-2026/
 Published: 2026-12-30T11:00:00.832Z
@@ -637,49 +683,3 @@ Key points:
 - Sunday recorded the lowest overall daily average
 - Sunday captured highest share of late-night travel
 Original source: The Hindu - https://www.thehindu.com/sci-tech/technology/how-india-ubered-2026-delhi-ncr-ubers-busiest-market-in-india/article71821710.ece
-
-## ISRO tests Gaganyaan main parachute with new reefing system
-URL: https://news.thunderstudy.online/news/isro-tests-gaganyaan-main-parachute-with-new-reefing-system/
-Published: 2026-12-16T11:47:45.584Z
-Topic: Science
-Quick answer: ISRO conducted a test in Sheopur, Madhya Pradesh, to validate the main parachute design for the Gaganyaan mission. The test introduced a two-stage reefing configuration in a parachute system for the first time in India, according to the space agency.
-Key points:
-- ISRO tested Gaganyaan main parachute design in Sheopur, Madhya Pradesh
-- Test used two-stage reefing configuration for first time in India
-- Space agency said test validates parachute system for human spaceflight
-Original source: The Hindu - https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece
-
-## LSG buys Siddharth Joon for ₹19.75 crore, record for uncapped player
-URL: https://news.thunderstudy.online/news/lsg-buys-siddharth-joon-for-19-75-crore-record-for-uncapped-player/
-Published: 2026-12-16T11:46:45.584Z
-Topic: Sports
-Quick answer: At the IPL 2027 mini-auction, Lucknow Super Giants bought wicketkeeper Siddharth Joon for ₹19.75 crore, setting a new record for the most expensive uncapped player in IPL history. Earlier, Mumbai Indians acquired Matheesha Pathirana for ₹28 crore, the highest bid ever in IPL history.
-Key points:
-- LSG signs Siddharth Joon for ₹19.75 crore at IPL 2027 mini-auction
-- Joon becomes most expensive uncapped player in IPL history
-- Joon is a wicketkeeper
-- Mumbai Indians bought Matheesha Pathirana for ₹28 crore earlier
-- Pathirana's bid is highest in IPL history
-Original source: The Hindu - https://www.thehindu.com/sport/cricket/indian-premier-league-2027-mini-auction-live-updates-december-16-2026/article71820743.ece
-
-## Supreme Court seeks cybersecurity details for NEET digital exams
-URL: https://news.thunderstudy.online/study/supreme-court-seeks-cybersecurity-details-for-neet-digital-exams/
-Published: 2026-12-15T05:07:59.493Z
-Topic: NEET
-Quick answer: The Supreme Court hearing the NEET paper leak case asked the National Testing Agency to detail cybersecurity measures for digital exams, especially for storing question papers. The court emphasized reforms must be implemented, not just remain on paper.
-Key points:
-- Supreme Court hearing NEET paper leak case
-- Court seeks cybersecurity details for digital exams
-- Focus on question paper storage security
-- NTA listed exam reforms
-- Court says reforms must be implemented
-Original source: Hindustan Times - https://www.hindustantimes.com/education/news/neet-paper-leak-case-nta-lists-exam-reforms-sc-says-it-must-not-remain-on-paper-101797310072004.html
-
-## Daily Briefing: 2 stories to know on 15 December 2026
-URL: https://news.thunderstudy.online/news/daily-briefing-15-december-2026/
-Published: 2026-12-15T02:10:13.464Z
-Topic: Daily Briefing
-Quick answer: Top stories on 15 December 2026: Families clash with police near Bengal mine where workers trapped; Colombia cuts diplomatic ties with Cuba and Nicaragua.
-Key points:
-- Families clash with police near Bengal mine where workers trapped
-- Colombia cuts diplomatic ties with Cuba and Nicaragua
