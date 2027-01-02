@@ -1,5 +1,17 @@
 # ThunderStudy News: recent stories (full text index)
 
+## Farming and environment sectors look to 2027 after testing year
+URL: https://news.thunderstudy.online/news/farming-and-environment-sectors-look-to-2027-after-testing-year/
+Published: 2027-01-02T06:50:21.253Z
+Topic: Science
+Quick answer: Farming and environment sectors are looking ahead to 2027 after what the BBC describes as a testing year. Some people working in these areas have set out their hopes and expectations for the coming year, though the report does not detail specific plans or outcomes.
+Key points:
+- BBC News published the report in its science section on 2 January 2027.
+- The report says the farming and environment sectors have endured a testing year.
+- Some people in those sectors have shared hopes and expectations for 2027.
+- The source does not name individuals, give figures or describe specific outcomes.
+Original source: BBC News - https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss
+
 ## Study Briefing: 4 exam and job updates for 1 January 2027
 URL: https://news.thunderstudy.online/study/study-briefing-1-january-2027/
 Published: 2027-01-01T11:33:58.455Z
@@ -665,15 +677,3 @@ Key points:
 - A notice appears blocking the screen until sign-in completes
 - Change affects all users attempting multi-page searches
 Original source: The Hindu - https://www.thehindu.com/sci-tech/technology/google-makes-users-sign-in-to-view-more-search-results/article71829851.ece
-
-## Netflix secures U.S. broadcast rights for 2030 and 2034 World Cups
-URL: https://news.thunderstudy.online/news/netflix-secures-u-s-broadcast-rights-for-2030-and-2034-world-cups/
-Published: 2026-12-18T05:41:02.844Z
-Topic: Sports
-Quick answer: FIFA announced that Netflix won the U.S. broadcast rights for the 2030 and 2034 men's World Cups. The streaming service's bid was valued between $3.75 billion and $4 billion, approximately $700 million higher than competing offers.
-Key points:
-- Netflix wins U.S. broadcast rights for 2030 and 2034 men's World Cups
-- Winning bid valued between $3.75 billion and $4 billion
-- Bid exceeds rival offers by nearly $700 million
-- FIFA announced the decision on December 18, 2026
-Original source: The Hindu - https://www.thehindu.com/sport/football/fifa-announces-netflix-wins-us-broadcast-rights-to-the-2030-and-2034-mens-world-cups/article71829894.ece

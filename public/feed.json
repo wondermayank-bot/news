@@ -9,6 +9,25 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/news/farming-and-environment-sectors-look-to-2027-after-testing-year/",
+      "url": "https://news.thunderstudy.online/news/farming-and-environment-sectors-look-to-2027-after-testing-year/",
+      "title": "Farming and environment sectors look to 2027 after testing year",
+      "summary": "After a testing year, some in the farming and environment sectors have set out their hopes and expectations for 2027, BBC News reports.",
+      "content_text": "Farming and environment sectors are looking ahead to 2027 after what the BBC describes as a testing year. Some people working in these areas have set out their hopes and expectations for the coming year, though the report does not detail specific plans or outcomes.\n- BBC News published the report in its science section on 2 January 2027.\n- The report says the farming and environment sectors have endured a testing year.\n- Some people in those sectors have shared hopes and expectations for 2027.\n- The source does not name individuals, give figures or describe specific outcomes.",
+      "date_published": "2027-01-02T06:50:21.253Z",
+      "date_modified": "2027-01-02T06:50:21.253Z",
+      "tags": [
+        "Science",
+        "farming",
+        "environment",
+        "2027",
+        "agriculture",
+        "sector outlook"
+      ],
+      "image": "https://news.thunderstudy.online/og/farming-and-environment-sectors-look-to-2027-after-testing-year.png",
+      "external_url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "id": "https://news.thunderstudy.online/study/study-briefing-1-january-2027/",
       "url": "https://news.thunderstudy.online/study/study-briefing-1-january-2027/",
       "title": "Study Briefing: 4 exam and job updates for 1 January 2027",
@@ -723,23 +742,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/nilekani-task-force-held-8-10-meetings-with-nta-on-neet-reforms.png",
       "external_url": "https://www.hindustantimes.com/education/news/nandannilekani-led-task-force-met-nta-officials-over-8-times-since-july-discussion-on-mode-and-error-free-neet-101797930765227.html"
-    },
-    {
-      "id": "https://news.thunderstudy.online/news/daily-briefing-23-december-2026/",
-      "url": "https://news.thunderstudy.online/news/daily-briefing-23-december-2026/",
-      "title": "Daily Briefing: 2 stories to know on 23 December 2026",
-      "summary": "Your 23 December 2026 news briefing: Cold Moon peaks at 01:28 AM on Christmas Eve; MTDC opens tenders for private upgrade of 11 resorts.",
-      "content_text": "Top stories on 23 December 2026: Cold Moon peaks at 01:28 AM on Christmas Eve; MTDC opens tenders for private upgrade of 11 resorts.\n- Cold Moon peaks at 01:28 AM on Christmas Eve\n- MTDC opens tenders for private upgrade of 11 resorts",
-      "date_published": "2026-12-23T06:21:58.258Z",
-      "date_modified": "2026-12-23T06:21:58.258Z",
-      "tags": [
-        "Daily Briefing",
-        "daily news briefing",
-        "today headlines",
-        "india news today",
-        "top stories"
-      ],
-      "image": "https://news.thunderstudy.online/og/daily-briefing-23-december-2026.png"
     }
   ]
 }

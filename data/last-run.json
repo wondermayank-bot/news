@@ -1,42 +1,21 @@
 {
-  "at": "2027-01-01T11:36:59.273Z",
-  "section": "study",
-  "sectionName": "Study News",
-  "time": "9:00 AM IST",
-  "added": 4,
-  "sectionUrl": "https://news.thunderstudy.online/study/",
-  "briefingUrl": "https://news.thunderstudy.online/study/study-briefing-1-january-2027/",
+  "at": "2027-01-02T06:59:54.205Z",
+  "section": "news",
+  "sectionName": "News",
+  "time": "6:00 AM IST",
+  "added": 1,
+  "sectionUrl": "https://news.thunderstudy.online/",
+  "briefingUrl": null,
   "items": [
     {
-      "title": "IBPS: Advertisement for Direct Recruitment of Professor & Deputy Manager…",
-      "url": "https://news.thunderstudy.online/study/ibps-advertisement-for-direct-recruitment-of-professor-and-deputy/",
-      "category": "Banking",
-      "official": true
-    },
-    {
-      "title": "IBPS: Advertisement for appointment of Executive Secretary to Director &…",
-      "url": "https://news.thunderstudy.online/study/ibps-advertisement-for-appointment-of-executive-secretary-to-director/",
-      "category": "Banking",
-      "official": true
-    },
-    {
-      "title": "IBPS: Apply Online for Various Posts in IBPS",
-      "url": "https://news.thunderstudy.online/study/ibps-apply-online-for-various-posts-in-ibps/",
-      "category": "Banking",
-      "official": true
-    },
-    {
-      "title": "Kerala recognises FYUGP degrees for PSC recruitment",
-      "url": "https://news.thunderstudy.online/study/kerala-recognises-fyugp-degrees-for-psc-recruitment/",
-      "category": "More Exams",
+      "title": "Farming and environment sectors look to 2027 after testing year",
+      "url": "https://news.thunderstudy.online/news/farming-and-environment-sectors-look-to-2027-after-testing-year/",
+      "category": "Science",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/study/ibps-advertisement-for-direct-recruitment-of-professor-and-deputy/",
-    "https://news.thunderstudy.online/study/ibps-advertisement-for-appointment-of-executive-secretary-to-director/",
-    "https://news.thunderstudy.online/study/ibps-apply-online-for-various-posts-in-ibps/",
-    "https://news.thunderstudy.online/study/kerala-recognises-fyugp-degrees-for-psc-recruitment/",
+    "https://news.thunderstudy.online/news/farming-and-environment-sectors-look-to-2027-after-testing-year/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",

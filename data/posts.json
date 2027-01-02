@@ -1,5 +1,56 @@
 [
   {
+    "id": "e252903331",
+    "slug": "farming-and-environment-sectors-look-to-2027-after-testing-year",
+    "kind": "news",
+    "category": "science",
+    "title": "Farming and environment sectors look to 2027 after testing year",
+    "description": "After a testing year, some in the farming and environment sectors have set out their hopes and expectations for 2027, BBC News reports.",
+    "quick": "Farming and environment sectors are looking ahead to 2027 after what the BBC describes as a testing year. Some people working in these areas have set out their hopes and expectations for the coming year, though the report does not detail specific plans or outcomes.",
+    "points": [
+      "BBC News published the report in its science section on 2 January 2027.",
+      "The report says the farming and environment sectors have endured a testing year.",
+      "Some people in those sectors have shared hopes and expectations for 2027.",
+      "The source does not name individuals, give figures or describe specific outcomes."
+    ],
+    "body": [
+      "BBC News has published a science report looking at what may lie ahead for farming and the environment in 2027. The report says the sectors have been through a testing year, and that some of those working in them have set out their hopes and expectations for the year ahead.",
+      "The source does not name the people involved, give figures, or describe specific plans or outcomes. Readers in these sectors may find the report a useful marker of the questions being asked about the year ahead, but it offers no detailed forecasts."
+    ],
+    "faq": [
+      {
+        "q": "What happened to farming and the environment in 2026?",
+        "a": "The source describes it only as a testing year for the sectors and does not give further details."
+      },
+      {
+        "q": "What are the hopes for farming in 2027?",
+        "a": "Some people in the sectors have set out hopes and expectations for 2027, but the source does not list them."
+      },
+      {
+        "q": "When was the report published?",
+        "a": "BBC News published it in its science section on 2 January 2027."
+      }
+    ],
+    "keywords": [
+      "farming",
+      "environment",
+      "2027",
+      "agriculture",
+      "sector outlook"
+    ],
+    "date": "2027-01-02T06:50:21.253Z",
+    "updated": "2027-01-02T06:50:21.253Z",
+    "readMins": 1,
+    "model": "particle-ai/particle-1:free",
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
+      "title": "Turbulent times for farming and environment - but what's ahead?",
+      "published": "2027-01-02T06:50:25.000Z",
+      "official": false
+    }
+  },
+  {
     "id": "briefing-study-2027-01-01",
     "slug": "study-briefing-1-january-2027",
     "kind": "briefing",
