@@ -1,5 +1,52 @@
 [
   {
+    "id": "773b0728b9",
+    "slug": "cbse-invites-teachers-for-japanese-government-scholarship-2027",
+    "kind": "news",
+    "category": "cbse",
+    "title": "CBSE Invites Teachers for Japanese Government Scholarship 2027",
+    "description": "CBSE issues circular for Japanese Government Teacher Training Scholarship 2027; selected teachers research Japanese education system for 18 months starting…",
+    "quick": "CBSE has issued a circular to all CBSE-affiliated schools inviting teachers to apply for the Japanese Government Teacher Training Scholarship 2027. Selected teachers will conduct research on Japan's education system for 18 months beginning September or October 2027.",
+    "points": [
+      "CBSE issued circular to affiliated schools about Japanese scholarship",
+      "Teachers will research Japanese education system for 18 months",
+      "Programme starts September or October 2027",
+      "Open to teachers from CBSE-affiliated schools"
+    ],
+    "body": [
+      "The Central Board of Secondary Education has issued a circular to principals and heads of all CBSE-affiliated schools regarding the Japanese Government Teacher Training Scholarship Programme 2027. The board is inviting teachers to apply for this opportunity.",
+      "According to the circular, selected teachers will undertake research on the Japanese education system for a period of 18 months. The programme is scheduled to begin in September or October 2027."
+    ],
+    "faq": [
+      {
+        "q": "Who can apply for the Japanese Government Scholarship 2027?",
+        "a": "Teachers from CBSE-affiliated schools can apply as the circular was issued to all principals and heads of these schools."
+      },
+      {
+        "q": "What does the scholarship programme involve?",
+        "a": "Selected teachers will conduct research on the Japanese education system for 18 months starting September or October 2027."
+      }
+    ],
+    "keywords": [
+      "cbse",
+      "japanese government scholarship",
+      "teacher training",
+      "2027",
+      "education research"
+    ],
+    "date": "2027-01-02T10:34:50.543Z",
+    "updated": "2027-01-02T10:34:50.543Z",
+    "readMins": 1,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "source": {
+      "name": "NDTV.com",
+      "url": "https://www.ndtv.com/education/cbse-invites-teachers-to-apply-for-japanese-government-scholarship-programme-2027-check-details-12538801",
+      "title": "CBSE Invites Teachers To Apply For Japanese Government Scholarship 2027",
+      "published": "2027-01-01T12:35:32Z",
+      "official": false
+    }
+  },
+  {
     "id": "e252903331",
     "slug": "farming-and-environment-sectors-look-to-2027-after-testing-year",
     "kind": "news",

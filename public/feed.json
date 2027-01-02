@@ -9,6 +9,25 @@
   "favicon": "https://news.thunderstudy.online/favicon.svg",
   "items": [
     {
+      "id": "https://news.thunderstudy.online/study/cbse-invites-teachers-for-japanese-government-scholarship-2027/",
+      "url": "https://news.thunderstudy.online/study/cbse-invites-teachers-for-japanese-government-scholarship-2027/",
+      "title": "CBSE Invites Teachers for Japanese Government Scholarship 2027",
+      "summary": "CBSE issues circular for Japanese Government Teacher Training Scholarship 2027; selected teachers research Japanese education system for 18 months starting…",
+      "content_text": "CBSE has issued a circular to all CBSE-affiliated schools inviting teachers to apply for the Japanese Government Teacher Training Scholarship 2027. Selected teachers will conduct research on Japan's education system for 18 months beginning September or October 2027.\n- CBSE issued circular to affiliated schools about Japanese scholarship\n- Teachers will research Japanese education system for 18 months\n- Programme starts September or October 2027\n- Open to teachers from CBSE-affiliated schools",
+      "date_published": "2027-01-02T10:34:50.543Z",
+      "date_modified": "2027-01-02T10:34:50.543Z",
+      "tags": [
+        "CBSE",
+        "cbse",
+        "japanese government scholarship",
+        "teacher training",
+        "2027",
+        "education research"
+      ],
+      "image": "https://news.thunderstudy.online/og/cbse-invites-teachers-for-japanese-government-scholarship-2027.png",
+      "external_url": "https://www.ndtv.com/education/cbse-invites-teachers-to-apply-for-japanese-government-scholarship-programme-2027-check-details-12538801"
+    },
+    {
       "id": "https://news.thunderstudy.online/news/farming-and-environment-sectors-look-to-2027-after-testing-year/",
       "url": "https://news.thunderstudy.online/news/farming-and-environment-sectors-look-to-2027-after-testing-year/",
       "title": "Farming and environment sectors look to 2027 after testing year",
@@ -723,25 +742,6 @@
       ],
       "image": "https://news.thunderstudy.online/og/ibps-ippbl-recruitment-of-junior-associate-no-scale-and-assistant.png",
       "external_url": "https://ibpsreg.ibps.in/ippblmay26/"
-    },
-    {
-      "id": "https://news.thunderstudy.online/study/nilekani-task-force-held-8-10-meetings-with-nta-on-neet-reforms/",
-      "url": "https://news.thunderstudy.online/study/nilekani-task-force-held-8-10-meetings-with-nta-on-neet-reforms/",
-      "title": "Nilekani task force held 8-10 meetings with NTA on NEET reforms",
-      "summary": "A task force led by Nandan Nilekani met National Testing Agency officials multiple times since July to discuss NEET exam mode and error-free conduct.",
-      "content_text": "A task force headed by Nandan Nilekani met National Testing Agency officials eight to ten times over the past five months to discuss the mode of conducting NEET and ensuring an error-free examination process, sources confirmed on Tuesday.\n- Task force led by Nandan Nilekani\n- Met NTA officials 8-10 times since July\n- Discussed NEET exam mode and error prevention\n- Sources confirmed meetings on Tuesday",
-      "date_published": "2026-12-23T10:31:17.079Z",
-      "date_modified": "2026-12-23T10:31:17.079Z",
-      "tags": [
-        "NEET",
-        "neet",
-        "nandan nilekani",
-        "national testing agency",
-        "exam reforms",
-        "medical entrance"
-      ],
-      "image": "https://news.thunderstudy.online/og/nilekani-task-force-held-8-10-meetings-with-nta-on-neet-reforms.png",
-      "external_url": "https://www.hindustantimes.com/education/news/nandannilekani-led-task-force-met-nta-officials-over-8-times-since-july-discussion-on-mode-and-error-free-neet-101797930765227.html"
     }
   ]
 }

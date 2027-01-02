@@ -1,21 +1,21 @@
 {
-  "at": "2027-01-02T06:59:54.205Z",
-  "section": "news",
-  "sectionName": "News",
-  "time": "6:00 AM IST",
+  "at": "2027-01-02T10:45:25.744Z",
+  "section": "study",
+  "sectionName": "Study News",
+  "time": "9:00 AM IST",
   "added": 1,
-  "sectionUrl": "https://news.thunderstudy.online/",
+  "sectionUrl": "https://news.thunderstudy.online/study/",
   "briefingUrl": null,
   "items": [
     {
-      "title": "Farming and environment sectors look to 2027 after testing year",
-      "url": "https://news.thunderstudy.online/news/farming-and-environment-sectors-look-to-2027-after-testing-year/",
-      "category": "Science",
+      "title": "CBSE Invites Teachers for Japanese Government Scholarship 2027",
+      "url": "https://news.thunderstudy.online/study/cbse-invites-teachers-for-japanese-government-scholarship-2027/",
+      "category": "CBSE",
       "official": false
     }
   ],
   "urls": [
-    "https://news.thunderstudy.online/news/farming-and-environment-sectors-look-to-2027-after-testing-year/",
+    "https://news.thunderstudy.online/study/cbse-invites-teachers-for-japanese-government-scholarship-2027/",
     "https://news.thunderstudy.online/",
     "https://news.thunderstudy.online/study/",
     "https://news.thunderstudy.online/sitemap.xml",

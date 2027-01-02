@@ -1,5 +1,17 @@
 # ThunderStudy News: recent stories (full text index)
 
+## CBSE Invites Teachers for Japanese Government Scholarship 2027
+URL: https://news.thunderstudy.online/study/cbse-invites-teachers-for-japanese-government-scholarship-2027/
+Published: 2027-01-02T10:34:50.543Z
+Topic: CBSE
+Quick answer: CBSE has issued a circular to all CBSE-affiliated schools inviting teachers to apply for the Japanese Government Teacher Training Scholarship 2027. Selected teachers will conduct research on Japan's education system for 18 months beginning September or October 2027.
+Key points:
+- CBSE issued circular to affiliated schools about Japanese scholarship
+- Teachers will research Japanese education system for 18 months
+- Programme starts September or October 2027
+- Open to teachers from CBSE-affiliated schools
+Original source: NDTV.com - https://www.ndtv.com/education/cbse-invites-teachers-to-apply-for-japanese-government-scholarship-programme-2027-check-details-12538801
+
 ## Farming and environment sectors look to 2027 after testing year
 URL: https://news.thunderstudy.online/news/farming-and-environment-sectors-look-to-2027-after-testing-year/
 Published: 2027-01-02T06:50:21.253Z
@@ -665,15 +677,3 @@ Key points:
 - Google requires sign-in to view multiple search result pages
 - Netflix secures U.S. broadcast rights for 2030 and 2034 World Cups
 - Five women forced to do sit-ups for collecting wood in Madhya Pradesh; CM…
-
-## Google requires sign-in to view multiple search result pages
-URL: https://news.thunderstudy.online/news/google-requires-sign-in-to-view-multiple-search-result-pages/
-Published: 2026-12-18T05:43:02.844Z
-Topic: Technology
-Quick answer: Google has started requiring users to sign into their Google accounts to view more than the first page of search results. A notice now blocks the screen when users attempt to navigate to subsequent pages, preventing access until authentication is completed.
-Key points:
-- Google blocks access to search result pages beyond the first
-- Users must sign into a Google account to continue browsing
-- A notice appears blocking the screen until sign-in completes
-- Change affects all users attempting multi-page searches
-Original source: The Hindu - https://www.thehindu.com/sci-tech/technology/google-makes-users-sign-in-to-view-more-search-results/article71829851.ece
